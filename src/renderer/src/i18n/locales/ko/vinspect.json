@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "텍스트",
+    "shape": "도형",
+    "region": "영역 효과",
+    "subtitle": "자막",
+    "transform": "변형",
+    "textLook": "배경 및 윤곽선",
+    "textAnim": "애니메이션",
+    "crop": "자르기 및 모양",
+    "speedAudio": "속도 및 오디오",
+    "effects": "효과",
+    "transitions": "전환",
+    "project": "프로젝트",
+    "background": "배경",
+    "frame": "프레임 스타일",
+    "camera": "카메라",
+    "audio": "오디오",
+    "subtitleStyle": "자막 스타일"
+  },
+  "common": {
+    "none": "없음"
+  },
+  "kf": {
+    "add": "재생 헤드 위치에 키프레임 추가",
+    "remove": "재생 헤드 위치의 키프레임 제거",
+    "prev": "이전 키프레임",
+    "next": "다음 키프레임",
+    "easing": "키프레임 이징",
+    "selected": "선택한 키프레임 이징",
+    "delete": "키프레임 삭제",
+    "deselect": "닫기"
+  },
+  "easing": {
+    "linear": "선형",
+    "easeIn": "이즈 인",
+    "easeOut": "이즈 아웃",
+    "easeInOut": "이즈 인/아웃",
+    "hold": "유지",
+    "back": "백",
+    "elastic": "탄성",
+    "bounce": "바운스"
+  },
+  "transform": {
+    "x": "위치 X",
+    "y": "위치 Y",
+    "scale": "크기",
+    "rotation": "회전",
+    "opacity": "불투명도",
+    "layout": "레이아웃",
+    "fit": "맞춤",
+    "fill": "채우기",
+    "reset": "변형 초기화",
+    "pip": {
+      "tl": "화면 속 화면, 왼쪽 위",
+      "tr": "화면 속 화면, 오른쪽 위",
+      "bl": "화면 속 화면, 왼쪽 아래",
+      "br": "화면 속 화면, 오른쪽 아래"
+    }
+  },
+  "crop": {
+    "left": "왼쪽 자르기",
+    "right": "오른쪽 자르기",
+    "top": "위쪽 자르기",
+    "bottom": "아래쪽 자르기",
+    "radius": "모서리 반경",
+    "reset": "자르기 초기화"
+  },
+  "speed": {
+    "speed": "속도",
+    "presets": "속도 프리셋",
+    "volume": "볼륨",
+    "mute": "음소거",
+    "fadeIn": "페이드 인",
+    "fadeOut": "페이드 아웃"
+  },
+  "effects": {
+    "empty": "아직 효과가 없습니다. 아래에서 추가하세요.",
+    "add": "효과 추가",
+    "addPlaceholder": "+ 효과 추가…",
+    "amount": "강도",
+    "enable": "{{name}} 사용",
+    "up": "위로 이동",
+    "down": "아래로 이동",
+    "remove": "효과 제거",
+    "kind": {
+      "blur": "흐림",
+      "pixelate": "픽셀화",
+      "brightness": "밝기",
+      "contrast": "대비",
+      "saturation": "채도",
+      "hue": "색조",
+      "grayscale": "흑백",
+      "sepia": "세피아",
+      "vignette": "비네트",
+      "invert": "반전"
+    }
+  },
+  "transitions": {
+    "in": "시작 전환",
+    "out": "끝 전환",
+    "duration": "길이",
+    "kind": {
+      "crossfade": "크로스페이드",
+      "dipBlack": "검정으로 디졸브",
+      "dipWhite": "흰색으로 디졸브",
+      "slideLeft": "왼쪽으로 슬라이드",
+      "slideRight": "오른쪽으로 슬라이드",
+      "slideUp": "위로 슬라이드",
+      "slideDown": "아래로 슬라이드",
+      "wipeLeft": "왼쪽으로 와이프",
+      "wipeRight": "오른쪽으로 와이프",
+      "wipeUp": "위로 와이프",
+      "wipeDown": "아래로 와이프",
+      "zoomIn": "확대",
+      "zoomOut": "축소",
+      "blur": "흐림"
+    }
+  },
+  "text": {
+    "content": "텍스트",
+    "placeholder": "텍스트를 입력하세요",
+    "font": "글꼴",
+    "size": "크기",
+    "weight": "굵기",
+    "weights": {
+      "300": "Light",
+      "400": "Regular",
+      "500": "Medium",
+      "600": "Semibold",
+      "700": "Bold",
+      "800": "Extra bold",
+      "900": "Black"
+    },
+    "italic": "기울임꼴",
+    "align": "정렬",
+    "aligns": {
+      "left": "왼쪽 정렬",
+      "center": "가운데 정렬",
+      "right": "오른쪽 정렬"
+    },
+    "color": "색상",
+    "lineHeight": "줄 높이",
+    "letterSpacing": "자간",
+    "maxWidth": "최대 너비"
+  },
+  "look": {
+    "background": "배경",
+    "padding": "안쪽 여백",
+    "radius": "반경",
+    "stroke": "윤곽선",
+    "strokeWidth": "윤곽선 두께",
+    "shadow": "그림자",
+    "shadowColor": "그림자 색상",
+    "blur": "흐림",
+    "offsetX": "X 오프셋",
+    "offsetY": "Y 오프셋"
+  },
+  "textAnim": {
+    "in": "시작 애니메이션",
+    "out": "끝 애니메이션",
+    "duration": "길이",
+    "kind": {
+      "none": "없음",
+      "fade": "페이드",
+      "slideUp": "위로 슬라이드",
+      "slideDown": "아래로 슬라이드",
+      "slideLeft": "왼쪽으로 슬라이드",
+      "slideRight": "오른쪽으로 슬라이드",
+      "pop": "팝",
+      "typewriter": "타자기",
+      "wipe": "와이프",
+      "blurIn": "흐림에서 나타나기",
+      "scaleIn": "확대되며 나타나기"
+    }
+  },
+  "shape": {
+    "kind": "도형",
+    "kinds": {
+      "rect": "사각형",
+      "ellipse": "타원",
+      "line": "선",
+      "arrow": "화살표"
+    },
+    "width": "너비",
+    "height": "높이",
+    "fill": "채우기",
+    "stroke": "선",
+    "strokeWidth": "선 두께",
+    "radius": "모서리 반경"
+  },
+  "region": {
+    "effect": "효과",
+    "effects": {
+      "blur": "흐림",
+      "pixelate": "픽셀화",
+      "spotlight": "스포트라이트",
+      "magnify": "돋보기"
+    },
+    "strength": "강도",
+    "area": "영역",
+    "rect": {
+      "x": "왼쪽",
+      "y": "위쪽",
+      "width": "너비",
+      "height": "높이"
+    }
+  },
+  "subtitle": {
+    "text": "자막 텍스트",
+    "placeholder": "자막 내용",
+    "styleHint": "모든 자막의 글꼴, 색상, 위치는 클립을 선택하지 않았을 때 표시되는 자막 스타일에서 설정합니다."
+  },
+  "multi": {
+    "title": "클립 {{count}}개 선택됨",
+    "hint": "변경 사항이 모두에 적용됩니다"
+  },
+  "project": {
+    "banner": "프로젝트",
+    "bannerHint": "클립을 선택하여 편집하세요",
+    "name": "이름",
+    "size": "캔버스",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "사용자 지정"
+    },
+    "width": "너비",
+    "height": "높이",
+    "fps": "프레임 속도",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "배경 프리셋",
+    "preset": {
+      "brand": "Glint 블루에서 바이올렛",
+      "ocean": "블루에서 시안",
+      "night": "미드나이트 블루",
+      "sunset": "석양",
+      "teal": "딥 틸",
+      "mist": "안개",
+      "ink": "잉크",
+      "white": "화이트",
+      "accent": "Glint 블루"
+    },
+    "kind": "배경 유형",
+    "kinds": {
+      "color": "색상",
+      "gradient": "그라데이션",
+      "image": "이미지",
+      "blur": "흐림"
+    },
+    "color": "색상",
+    "from": "시작",
+    "to": "끝",
+    "angle": "각도",
+    "noImage": "선택한 이미지가 없습니다.",
+    "chooseImage": "이미지 선택…",
+    "imageError": "해당 파일을 배경 이미지로 사용할 수 없습니다.",
+    "blurAmount": "흐림 정도"
+  },
+  "frame": {
+    "presets": "프레임 프리셋",
+    "preset": {
+      "none": "없음",
+      "soft": "부드럽게",
+      "floating": "플로팅"
+    },
+    "inset": "안쪽 프레임",
+    "padding": "안쪽 여백",
+    "radius": "모서리 반경",
+    "shadow": "그림자"
+  },
+  "camera": {
+    "zoom": "확대/축소",
+    "x": "중심 X",
+    "y": "중심 Y",
+    "auto": "자동 확대",
+    "autoZoom": "확대 수준",
+    "autoButton": "커서 기준 자동 확대",
+    "remove": "확대 제거",
+    "autoHint": "커서가 머무는 곳을 확대하고 커서를 따라갑니다. 현재 카메라 애니메이션을 대체합니다.",
+    "noCursor": "자동 확대에는 타임라인에 커서 트랙이 있는 화면 녹화가 필요합니다.",
+    "noSamples": "이 클립 안에는 커서 트랙의 움직임이 없습니다.",
+    "noDwell": "커서가 확대할 만큼 충분히 오래 머물지 않았습니다.",
+    "applied": "자동 확대를 적용했습니다.",
+    "readError": "커서 트랙을 읽을 수 없습니다."
+  },
+  "audio": {
+    "master": "마스터 볼륨",
+    "ducking": "자동 덕킹",
+    "duckingHint": "다른 오디오(음성)가 재생되는 동안 음악 트랙 볼륨을 낮춥니다.",
+    "amount": "강도",
+    "musicTracks": "음악 트랙",
+    "noAudioTracks": "아직 오디오 트랙이 없습니다.",
+    "attack": "어택",
+    "release": "릴리스"
+  },
+  "subStyle": {
+    "position": "위치",
+    "top": "위",
+    "bottom": "아래",
+    "margin": "여백"
+  }
+}

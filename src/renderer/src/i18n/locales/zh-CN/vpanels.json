@@ -1,0 +1,180 @@
+{
+  "panels": {
+    "text": "文字",
+    "elements": "元素",
+    "transitions": "转场",
+    "effects": "效果"
+  },
+  "common": {
+    "noResults": "没有与“{{query}}”匹配的内容。"
+  },
+  "text": {
+    "helper": "在播放头处添加文字图层或动画模板。将鼠标悬停在卡片上可预览，也可将其拖到预览窗口或时间轴上。",
+    "addText": "添加文字",
+    "heading": "标题",
+    "subheading": "副标题",
+    "body": "正文",
+    "headingText": "添加标题",
+    "subheadingText": "添加副标题",
+    "bodyText": "添加一小段正文",
+    "sample": "Aa",
+    "quickHint": "在播放头处添加{{name}}",
+    "search": "搜索模板",
+    "addHint": "在播放头处添加“{{name}}”（或将其拖到预览窗口或时间轴上）",
+    "categories": {
+      "title": "标题",
+      "lowerThird": "字幕条",
+      "callout": "标注",
+      "social": "社交",
+      "caption": "说明文字"
+    }
+  },
+  "templates": {
+    "bigTitle": "大标题",
+    "titleSubtitle": "标题 + 副标题",
+    "minimalTitle": "极简",
+    "cinematicTitle": "电影感",
+    "lowerThird": "字幕条",
+    "lowerThirdBoxed": "方框字幕条",
+    "calloutArrow": "箭头标注",
+    "tag": "标签",
+    "quote": "引言",
+    "chapterCard": "章节卡",
+    "endCard": "片尾卡",
+    "stepBadge": "步骤徽标",
+    "countdown": "倒计时",
+    "captionBar": "字幕栏",
+    "highlightBox": "高亮框",
+    "socialHandle": "社交账号"
+  },
+  "elements": {
+    "helper": "形状、贴纸和区域效果。点击即可在播放头处添加，然后在预览窗口中移动和调整大小。",
+    "shapes": "形状",
+    "stickers": "贴纸",
+    "steps": "步骤编号",
+    "stepHint": "添加步骤编号 {{n}}",
+    "regions": "区域效果",
+    "regionsHelper": "对框内下方的所有内容生效：隐藏隐私信息或引导视线。",
+    "addHint": "在播放头处添加“{{name}}”",
+    "calloutText": "看这里",
+    "subscribeText": "订阅",
+    "items": {
+      "rect": "矩形",
+      "roundedRect": "圆角矩形",
+      "ellipse": "圆形",
+      "line": "线条",
+      "arrow": "箭头",
+      "highlight": "高亮框",
+      "callout": "对话气泡",
+      "subscribe": "订阅按钮",
+      "region-blur": "模糊区域",
+      "region-pixelate": "像素化区域",
+      "region-spotlight": "聚光灯",
+      "region-magnify": "放大镜"
+    }
+  },
+  "transitions": {
+    "helper": "为所选片段的开头选择转场。将鼠标悬停在卡片上可预览。",
+    "duration": "时长",
+    "seconds": "{{value}} 秒",
+    "applyAll": "将{{name}}应用到所有剪切点",
+    "applyAllHint": "为视频轨道上所有紧接在其他片段之后的片段设置{{name}}",
+    "applyHint": "将“{{name}}”应用到所选片段（或将其拖到时间轴上的片段）",
+    "selectFirst": "在时间轴上选择一个或多个片段，然后点击转场以应用。",
+    "noCuts": "视频轨道上的片段之间还没有剪切点。",
+    "appliedAll_other": "已将{{name}}应用到 {{count}} 个剪切点。",
+    "kinds": {
+      "crossfade": "交叉淡化",
+      "dipBlack": "淡入黑场",
+      "dipWhite": "淡入白场",
+      "slideLeft": "向左滑动",
+      "slideRight": "向右滑动",
+      "slideUp": "向上滑动",
+      "slideDown": "向下滑动",
+      "wipeLeft": "向左擦除",
+      "wipeRight": "向右擦除",
+      "wipeUp": "向上擦除",
+      "wipeDown": "向下擦除",
+      "zoomIn": "放大",
+      "zoomOut": "缩小",
+      "blur": "模糊"
+    }
+  },
+  "effects": {
+    "helper": "为所选片段添加效果和滤镜。可在检查器中微调或移除。",
+    "search": "搜索效果",
+    "selectFirst": "选择视频、图片、文字或形状片段以添加效果。",
+    "added_other": "已将{{name}}添加到 {{count}} 个片段。",
+    "addHint": "将“{{name}}”添加到所选片段",
+    "looksTitle": "滤镜",
+    "effectsTitle": "效果",
+    "looks": {
+      "vivid": {
+        "name": "鲜艳",
+        "desc": "更浓烈的色彩和对比度。"
+      },
+      "blackWhite": {
+        "name": "黑白",
+        "desc": "经典黑白，带一点对比度。"
+      },
+      "vintage": {
+        "name": "复古",
+        "desc": "温暖的棕褐色调，边角变暗。"
+      },
+      "cinematic": {
+        "name": "电影感",
+        "desc": "低饱和色彩、深邃对比度和暗角。"
+      },
+      "bright": {
+        "name": "明亮",
+        "desc": "提亮暗部画面，同时不会发白。"
+      },
+      "dreamy": {
+        "name": "梦幻",
+        "desc": "柔焦并带有淡淡的光晕。"
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "模糊",
+        "desc": "柔化整个片段。"
+      },
+      "pixelate": {
+        "name": "像素化",
+        "desc": "将片段变成大块的方形像素。"
+      },
+      "brightness": {
+        "name": "亮度",
+        "desc": "使片段更亮或更暗。"
+      },
+      "contrast": {
+        "name": "对比度",
+        "desc": "增强明暗之间的差异。"
+      },
+      "saturation": {
+        "name": "饱和度",
+        "desc": "使色彩更浓或更淡。"
+      },
+      "hue": {
+        "name": "色相偏移",
+        "desc": "沿色轮旋转所有颜色。"
+      },
+      "grayscale": {
+        "name": "灰度",
+        "desc": "去除颜色。"
+      },
+      "sepia": {
+        "name": "复古棕",
+        "desc": "温暖的棕色老照片色调。"
+      },
+      "vignette": {
+        "name": "暗角",
+        "desc": "压暗边缘以突出主体。"
+      },
+      "invert": {
+        "name": "反相",
+        "desc": "将每种颜色替换为其互补色。"
+      }
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "文字",
+    "shape": "形状",
+    "region": "区域效果",
+    "subtitle": "字幕",
+    "transform": "变换",
+    "textLook": "背景与描边",
+    "textAnim": "动画",
+    "crop": "裁剪与形状",
+    "speedAudio": "速度与音频",
+    "effects": "效果",
+    "transitions": "转场",
+    "project": "项目",
+    "background": "背景",
+    "frame": "边框样式",
+    "camera": "镜头",
+    "audio": "音频",
+    "subtitleStyle": "字幕样式"
+  },
+  "common": {
+    "none": "无"
+  },
+  "kf": {
+    "add": "在播放头处添加关键帧",
+    "remove": "移除播放头处的关键帧",
+    "prev": "上一个关键帧",
+    "next": "下一个关键帧",
+    "easing": "关键帧缓动",
+    "selected": "所选关键帧的缓动",
+    "delete": "删除关键帧",
+    "deselect": "关闭"
+  },
+  "easing": {
+    "linear": "线性",
+    "easeIn": "缓入",
+    "easeOut": "缓出",
+    "easeInOut": "缓入缓出",
+    "hold": "保持",
+    "back": "回弹",
+    "elastic": "弹性",
+    "bounce": "弹跳"
+  },
+  "transform": {
+    "x": "位置 X",
+    "y": "位置 Y",
+    "scale": "缩放",
+    "rotation": "旋转",
+    "opacity": "不透明度",
+    "layout": "布局",
+    "fit": "适应",
+    "fill": "填充",
+    "reset": "重置变换",
+    "pip": {
+      "tl": "画中画，左上角",
+      "tr": "画中画，右上角",
+      "bl": "画中画，左下角",
+      "br": "画中画，右下角"
+    }
+  },
+  "crop": {
+    "left": "左侧裁剪",
+    "right": "右侧裁剪",
+    "top": "顶部裁剪",
+    "bottom": "底部裁剪",
+    "radius": "圆角半径",
+    "reset": "重置裁剪"
+  },
+  "speed": {
+    "speed": "速度",
+    "presets": "速度预设",
+    "volume": "音量",
+    "mute": "静音",
+    "fadeIn": "淡入",
+    "fadeOut": "淡出"
+  },
+  "effects": {
+    "empty": "尚无效果。请在下方添加。",
+    "add": "添加效果",
+    "addPlaceholder": "+ 添加效果…",
+    "amount": "强度",
+    "enable": "启用{{name}}",
+    "up": "上移",
+    "down": "下移",
+    "remove": "移除效果",
+    "kind": {
+      "blur": "模糊",
+      "pixelate": "像素化",
+      "brightness": "亮度",
+      "contrast": "对比度",
+      "saturation": "饱和度",
+      "hue": "色相",
+      "grayscale": "灰度",
+      "sepia": "复古棕",
+      "vignette": "暗角",
+      "invert": "反相"
+    }
+  },
+  "transitions": {
+    "in": "入场转场",
+    "out": "出场转场",
+    "duration": "时长",
+    "kind": {
+      "crossfade": "交叉淡化",
+      "dipBlack": "淡入黑场",
+      "dipWhite": "淡入白场",
+      "slideLeft": "向左滑动",
+      "slideRight": "向右滑动",
+      "slideUp": "向上滑动",
+      "slideDown": "向下滑动",
+      "wipeLeft": "向左擦除",
+      "wipeRight": "向右擦除",
+      "wipeUp": "向上擦除",
+      "wipeDown": "向下擦除",
+      "zoomIn": "放大",
+      "zoomOut": "缩小",
+      "blur": "模糊"
+    }
+  },
+  "text": {
+    "content": "文字",
+    "placeholder": "输入文字",
+    "font": "字体",
+    "size": "大小",
+    "weight": "字重",
+    "weights": {
+      "300": "细体",
+      "400": "常规",
+      "500": "中等",
+      "600": "半粗",
+      "700": "粗体",
+      "800": "特粗",
+      "900": "黑体"
+    },
+    "italic": "斜体",
+    "align": "对齐",
+    "aligns": {
+      "left": "左对齐",
+      "center": "居中对齐",
+      "right": "右对齐"
+    },
+    "color": "颜色",
+    "lineHeight": "行高",
+    "letterSpacing": "字间距",
+    "maxWidth": "最大宽度"
+  },
+  "look": {
+    "background": "背景",
+    "padding": "内边距",
+    "radius": "圆角",
+    "stroke": "描边",
+    "strokeWidth": "描边宽度",
+    "shadow": "阴影",
+    "shadowColor": "阴影颜色",
+    "blur": "模糊",
+    "offsetX": "X 偏移",
+    "offsetY": "Y 偏移"
+  },
+  "textAnim": {
+    "in": "入场动画",
+    "out": "出场动画",
+    "duration": "时长",
+    "kind": {
+      "none": "无",
+      "fade": "淡化",
+      "slideUp": "向上滑动",
+      "slideDown": "向下滑动",
+      "slideLeft": "向左滑动",
+      "slideRight": "向右滑动",
+      "pop": "弹出",
+      "typewriter": "打字机",
+      "wipe": "擦除",
+      "blurIn": "模糊淡入",
+      "scaleIn": "缩放进入"
+    }
+  },
+  "shape": {
+    "kind": "形状",
+    "kinds": {
+      "rect": "矩形",
+      "ellipse": "椭圆",
+      "line": "线条",
+      "arrow": "箭头"
+    },
+    "width": "宽度",
+    "height": "高度",
+    "fill": "填充",
+    "stroke": "描边",
+    "strokeWidth": "描边宽度",
+    "radius": "圆角半径"
+  },
+  "region": {
+    "effect": "效果",
+    "effects": {
+      "blur": "模糊",
+      "pixelate": "像素化",
+      "spotlight": "聚光灯",
+      "magnify": "放大镜"
+    },
+    "strength": "强度",
+    "area": "区域",
+    "rect": {
+      "x": "左",
+      "y": "上",
+      "width": "宽度",
+      "height": "高度"
+    }
+  },
+  "subtitle": {
+    "text": "字幕文字",
+    "placeholder": "字幕内容",
+    "styleHint": "所有字幕的字体、颜色和位置都在“字幕样式”中设置，未选中任何片段时会显示该部分。"
+  },
+  "multi": {
+    "title": "已选择 {{count}} 个片段",
+    "hint": "更改将应用于所有所选片段"
+  },
+  "project": {
+    "banner": "项目",
+    "bannerHint": "选择一个片段以进行编辑",
+    "name": "名称",
+    "size": "画布",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "自定义"
+    },
+    "width": "宽度",
+    "height": "高度",
+    "fps": "帧率",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "背景预设",
+    "preset": {
+      "brand": "Glint 蓝到紫",
+      "ocean": "蓝到青",
+      "night": "午夜蓝",
+      "sunset": "日落",
+      "teal": "深青色",
+      "mist": "薄雾",
+      "ink": "墨色",
+      "white": "白色",
+      "accent": "Glint 蓝"
+    },
+    "kind": "背景类型",
+    "kinds": {
+      "color": "颜色",
+      "gradient": "渐变",
+      "image": "图片",
+      "blur": "模糊"
+    },
+    "color": "颜色",
+    "from": "起始",
+    "to": "结束",
+    "angle": "角度",
+    "noImage": "未选择图片。",
+    "chooseImage": "选择图片…",
+    "imageError": "无法将该文件用作背景图片。",
+    "blurAmount": "模糊程度"
+  },
+  "frame": {
+    "presets": "边框预设",
+    "preset": {
+      "none": "无",
+      "soft": "柔和",
+      "floating": "悬浮"
+    },
+    "inset": "内嵌边框",
+    "padding": "内边距",
+    "radius": "圆角半径",
+    "shadow": "阴影"
+  },
+  "camera": {
+    "zoom": "缩放",
+    "x": "中心 X",
+    "y": "中心 Y",
+    "auto": "自动缩放",
+    "autoZoom": "缩放级别",
+    "autoButton": "根据光标自动缩放",
+    "remove": "移除缩放",
+    "autoHint": "在光标停留处放大并跟随光标。将替换当前的镜头动画。",
+    "noCursor": "自动缩放需要时间轴上带有光标轨迹的屏幕录制。",
+    "noSamples": "光标轨迹在此片段内没有移动。",
+    "noDwell": "光标停留的时间不足以触发放大。",
+    "applied": "已应用自动缩放。",
+    "readError": "无法读取光标轨迹。"
+  },
+  "audio": {
+    "master": "主音量",
+    "ducking": "自动闪避",
+    "duckingHint": "在其他音频（人声）播放时降低音乐轨道的音量。",
+    "amount": "强度",
+    "musicTracks": "音乐轨道",
+    "noAudioTracks": "尚无音频轨道。",
+    "attack": "启动时间",
+    "release": "释放时间"
+  },
+  "subStyle": {
+    "position": "位置",
+    "top": "顶部",
+    "bottom": "底部",
+    "margin": "边距"
+  }
+}

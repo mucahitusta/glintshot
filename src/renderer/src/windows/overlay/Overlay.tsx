@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { AppWindow, Check, Circle, Copy, Mic, Pencil, Save, Volume2, X } from 'lucide-react'
 import type { CaptureIntent, OverlaySession, Rect, WindowSourceInfo } from '@shared/types'
-import { invoke } from '@renderer/lib/api'
+import { invoke, on } from '@renderer/lib/api'
 import { useSettings } from '@renderer/lib/settingsStore'
 import { useThemeAndLanguage } from '@renderer/lib/useThemeAndLanguage'
 import styles from './Overlay.module.css'
@@ -42,12 +42,45 @@ function insideRect(r: Rect, x: number, y: number): boolean {
   return x >= r.x && x <= r.x + r.width && y >= r.y && y <= r.y + r.height
 }
 
+/** Same session: keep what the update does not carry (the pull and the pushes may arrive in any order). */
+function mergeSession(cur: OverlaySession | null, next: OverlaySession): OverlaySession {
+  if (!cur || cur.sessionId !== next.sessionId) return next
+  return { ...next, screenshotDataUrl: next.screenshotDataUrl ?? cur.screenshotDataUrl, windows: next.windows ?? cur.windows }
+}
+
+/**
+ * The window is pre-warmed and reused: main pushes each new session ('overlay:session', also used for updates such as
+ * the frozen image arriving after the overlay is shown) and resets it when the capture ends ('overlay:reset').
+ * The session view is keyed by session id, so every new session starts from a fully fresh state.
+ */
 export default function Overlay(): React.JSX.Element {
   useThemeAndLanguage()
+  const [session, setSession] = useState<OverlaySession | null>(null)
+
+  // Transparent page so live (record) overlays show the desktop.
+  useEffect(() => {
+    const root = document.documentElement
+    root.style.background = 'transparent'
+    document.body.style.cssText = 'margin:0;background:transparent;overflow:hidden'
+  }, [])
+
+  useEffect(() => {
+    let cancelled = false
+    const apply = (next: OverlaySession): void => setSession((cur) => mergeSession(cur, next))
+    const offSession = on('overlay:session', apply)
+    const offReset = on('overlay:reset', (id) => setSession((cur) => (cur && cur.sessionId !== id ? cur : null)))
+    void invoke('overlay:getSession').then((s) => { if (!cancelled && s) apply(s) }).catch(() => undefined)
+    return () => { cancelled = true; offSession(); offReset() }
+  }, [])
+
+  if (!session) return <div className={styles.root} />
+  return <SessionView key={session.sessionId} session={session} />
+}
+
+function SessionView({ session }: { session: OverlaySession }): React.JSX.Element {
   const { t } = useTranslation('capture')
   const { settings, update } = useSettings()
 
-  const [session, setSession] = useState<OverlaySession | null>(null)
   const [vp, setVp] = useState({ w: window.innerWidth, h: window.innerHeight })
   const [sel, setSel] = useState<Rect | null>(null)
   const [dragging, setDragging] = useState(false)
@@ -64,32 +97,27 @@ export default function Overlay(): React.JSX.Element {
   const loupeRef = useRef<HTMLCanvasElement | null>(null)
   const finishedRef = useRef(false)
 
-  // Transparent page so live (record) overlays show the desktop.
-  useEffect(() => {
-    const root = document.documentElement
-    root.style.background = 'transparent'
-    document.body.style.cssText = 'margin:0;background:transparent;overflow:hidden'
-  }, [])
-
-  useEffect(() => {
-    let cancelled = false
-    void invoke('overlay:getSession').then((s) => { if (!cancelled) setSession(s) }).catch(() => undefined)
-    return () => { cancelled = true }
-  }, [])
-
   useEffect(() => {
     const onResize = (): void => setVp({ w: window.innerWidth, h: window.innerHeight })
     window.addEventListener('resize', onResize)
     return () => window.removeEventListener('resize', onResize)
   }, [])
 
+  // After the next frame; the timer covers a hidden window that does not produce frames.
   const signalReady = useCallback((id: string) => {
-    requestAnimationFrame(() => { void invoke('overlay:ready', id).catch(() => undefined) })
+    let sent = false
+    const fire = (): void => {
+      if (sent) return
+      sent = true
+      void invoke('overlay:ready', id).catch(() => undefined)
+    }
+    requestAnimationFrame(fire)
+    setTimeout(fire, 100)
   }, [])
 
-  // Live overlays (no screenshot) are ready as soon as the session is known.
+  // Overlays without a frozen image (live, or show-first before the image arrives) are ready once the session is known.
   useEffect(() => {
-    if (session && !session.screenshotDataUrl) signalReady(session.sessionId)
+    if (!session.screenshotDataUrl) signalReady(session.sessionId)
   }, [session, signalReady])
 
   const onImageLoad = useCallback(async (e: React.SyntheticEvent<HTMLImageElement>) => {
@@ -104,13 +132,13 @@ export default function Overlay(): React.JSX.Element {
       sampleRef.current = ctx
       sampleCanvasRef.current = canvas
     }
-    if (session) signalReady(session.sessionId)
+    signalReady(session.sessionId)
   }, [session, signalReady])
 
   const scale = useCallback((): { x: number; y: number } => {
     const img = imgRef.current
     if (img && img.naturalWidth > 0) return { x: img.naturalWidth / vp.w, y: img.naturalHeight / vp.h }
-    const sf = session?.display.scaleFactor ?? window.devicePixelRatio
+    const sf = session.display.scaleFactor || window.devicePixelRatio
     return { x: sf, y: sf }
   }, [vp, session])
 
@@ -126,7 +154,7 @@ export default function Overlay(): React.JSX.Element {
   }, [scale])
 
   const finish = useCallback((intent?: CaptureIntent, windowSourceId?: string) => {
-    if (!session || finishedRef.current) return
+    if (finishedRef.current) return
     const rect = windowSourceId ? { x: 0, y: 0, width: vp.w, height: vp.h } : sel
     if (!rect) return
     finishedRef.current = true
@@ -141,7 +169,6 @@ export default function Overlay(): React.JSX.Element {
   }, [session, sel, vp])
 
   const cancel = useCallback(() => {
-    if (!session) return
     void invoke('overlay:cancel', session.sessionId).catch(() => undefined)
   }, [session])
 
@@ -179,7 +206,7 @@ export default function Overlay(): React.JSX.Element {
 
   // Keyboard: Enter confirms, arrows nudge. (Esc is handled in the main process.)
   useEffect(() => {
-    if (!session || session.mode === 'window') return
+    if (session.mode === 'window') return
     const onKey = (e: KeyboardEvent): void => {
       if (busy) return
       if (e.key === 'Enter') {
@@ -278,8 +305,6 @@ export default function Overlay(): React.JSX.Element {
     void update({ recording: { ...settings.recording, [key]: !settings.recording[key] } })
   }
 
-  if (!session) return <div className={styles.root} />
-
   const isRecord = session.intent === 'record'
   const rootStyle: React.CSSProperties = { cursor: busy ? 'default' : undefined }
 
@@ -289,7 +314,7 @@ export default function Overlay(): React.JSX.Element {
         {session.screenshotDataUrl && (
           <img ref={imgRef} className={styles.shot} src={session.screenshotDataUrl} alt="" draggable={false} onLoad={onImageLoad} />
         )}
-        <WindowPicker windows={session.windows ?? []} disabled={busy} onPick={(id) => finish(undefined, id)} />
+        <WindowPicker windows={session.windows ?? NO_WINDOWS} loading={session.windows === undefined} disabled={busy} onPick={(id) => finish(undefined, id)} />
       </div>
     )
   }
@@ -459,7 +484,15 @@ export default function Overlay(): React.JSX.Element {
   )
 }
 
-function WindowPicker({ windows, disabled, onPick }: { windows: WindowSourceInfo[]; disabled: boolean; onPick: (id: string) => void }): React.JSX.Element {
+/** `windows` is undefined while the list is still loading (show-first flow). */
+const NO_WINDOWS: WindowSourceInfo[] = []
+
+function WindowPicker({ windows, loading, disabled, onPick }: {
+  windows: WindowSourceInfo[]
+  loading?: boolean
+  disabled: boolean
+  onPick: (id: string) => void
+}): React.JSX.Element {
   const { t } = useTranslation('capture')
   const [active, setActive] = useState(0)
   const gridRef = useRef<HTMLDivElement | null>(null)
@@ -498,7 +531,7 @@ function WindowPicker({ windows, disabled, onPick }: { windows: WindowSourceInfo
     <div className={styles.picker} onContextMenu={(e) => e.preventDefault()}>
       <div className={styles.pickerTitle}>{t('overlay.hintWindow')}</div>
       <div className={styles.pickerSub}>{t('overlay.hintWindowKeys')}</div>
-      {windows.length === 0 ? (
+      {loading ? null : windows.length === 0 ? (
         <div className={styles.empty}>{t('overlay.noWindows')}</div>
       ) : (
         <div ref={gridRef} className={styles.grid} role="listbox">

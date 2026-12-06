@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "Text",
+    "shape": "Form",
+    "region": "Bereichseffekt",
+    "subtitle": "Untertitel",
+    "transform": "Transformation",
+    "textLook": "Hintergrund und Kontur",
+    "textAnim": "Animation",
+    "crop": "Zuschnitt und Form",
+    "speedAudio": "Tempo und Ton",
+    "effects": "Effekte",
+    "transitions": "Übergänge",
+    "project": "Projekt",
+    "background": "Hintergrund",
+    "frame": "Rahmenstil",
+    "camera": "Kamera",
+    "audio": "Audio",
+    "subtitleStyle": "Untertitelstil"
+  },
+  "common": {
+    "none": "Keine"
+  },
+  "kf": {
+    "add": "Keyframe an Abspielposition hinzufügen",
+    "remove": "Keyframe an Abspielposition entfernen",
+    "prev": "Vorheriger Keyframe",
+    "next": "Nächster Keyframe",
+    "easing": "Keyframe-Verlauf",
+    "selected": "Verlauf des ausgewählten Keyframes",
+    "delete": "Keyframe löschen",
+    "deselect": "Schließen"
+  },
+  "easing": {
+    "linear": "Linear",
+    "easeIn": "Langsamer Start",
+    "easeOut": "Langsames Ende",
+    "easeInOut": "Langsamer Start und Ende",
+    "hold": "Halten",
+    "back": "Zurückschwingen",
+    "elastic": "Elastisch",
+    "bounce": "Abprallen"
+  },
+  "transform": {
+    "x": "Position X",
+    "y": "Position Y",
+    "scale": "Skalierung",
+    "rotation": "Drehung",
+    "opacity": "Deckkraft",
+    "layout": "Layout",
+    "fit": "Einpassen",
+    "fill": "Füllen",
+    "reset": "Transformation zurücksetzen",
+    "pip": {
+      "tl": "Bild-in-Bild, oben links",
+      "tr": "Bild-in-Bild, oben rechts",
+      "bl": "Bild-in-Bild, unten links",
+      "br": "Bild-in-Bild, unten rechts"
+    }
+  },
+  "crop": {
+    "left": "Links zuschneiden",
+    "right": "Rechts zuschneiden",
+    "top": "Oben zuschneiden",
+    "bottom": "Unten zuschneiden",
+    "radius": "Eckenradius",
+    "reset": "Zuschnitt zurücksetzen"
+  },
+  "speed": {
+    "speed": "Geschwindigkeit",
+    "presets": "Geschwindigkeitsvorgaben",
+    "volume": "Lautstärke",
+    "mute": "Stumm",
+    "fadeIn": "Einblenden",
+    "fadeOut": "Ausblenden"
+  },
+  "effects": {
+    "empty": "Noch keine Effekte. Fügen Sie unten einen hinzu.",
+    "add": "Effekt hinzufügen",
+    "addPlaceholder": "+ Effekt hinzufügen…",
+    "amount": "Stärke",
+    "enable": "{{name}} aktivieren",
+    "up": "Nach oben",
+    "down": "Nach unten",
+    "remove": "Effekt entfernen",
+    "kind": {
+      "blur": "Weichzeichnen",
+      "pixelate": "Verpixeln",
+      "brightness": "Helligkeit",
+      "contrast": "Kontrast",
+      "saturation": "Sättigung",
+      "hue": "Farbton",
+      "grayscale": "Graustufen",
+      "sepia": "Sepia",
+      "vignette": "Vignette",
+      "invert": "Invertieren"
+    }
+  },
+  "transitions": {
+    "in": "Einblendübergang",
+    "out": "Ausblendübergang",
+    "duration": "Dauer",
+    "kind": {
+      "crossfade": "Überblendung",
+      "dipBlack": "Abblenden auf Schwarz",
+      "dipWhite": "Abblenden auf Weiß",
+      "slideLeft": "Nach links schieben",
+      "slideRight": "Nach rechts schieben",
+      "slideUp": "Nach oben schieben",
+      "slideDown": "Nach unten schieben",
+      "wipeLeft": "Wischen nach links",
+      "wipeRight": "Wischen nach rechts",
+      "wipeUp": "Wischen nach oben",
+      "wipeDown": "Wischen nach unten",
+      "zoomIn": "Hineinzoomen",
+      "zoomOut": "Herauszoomen",
+      "blur": "Weichzeichnen"
+    }
+  },
+  "text": {
+    "content": "Text",
+    "placeholder": "Text eingeben",
+    "font": "Schriftart",
+    "size": "Größe",
+    "weight": "Stärke",
+    "weights": {
+      "300": "Leicht",
+      "400": "Normal",
+      "500": "Mittel",
+      "600": "Halbfett",
+      "700": "Fett",
+      "800": "Extrafett",
+      "900": "Schwarz"
+    },
+    "italic": "Kursiv",
+    "align": "Ausrichtung",
+    "aligns": {
+      "left": "Linksbündig",
+      "center": "Zentriert",
+      "right": "Rechtsbündig"
+    },
+    "color": "Farbe",
+    "lineHeight": "Zeilenhöhe",
+    "letterSpacing": "Zeichenabstand",
+    "maxWidth": "Max. Breite"
+  },
+  "look": {
+    "background": "Hintergrund",
+    "padding": "Innenabstand",
+    "radius": "Radius",
+    "stroke": "Kontur",
+    "strokeWidth": "Konturbreite",
+    "shadow": "Schatten",
+    "shadowColor": "Schattenfarbe",
+    "blur": "Weichzeichnung",
+    "offsetX": "Versatz X",
+    "offsetY": "Versatz Y"
+  },
+  "textAnim": {
+    "in": "Einblenden animieren",
+    "out": "Ausblenden animieren",
+    "duration": "Dauer",
+    "kind": {
+      "none": "Keine",
+      "fade": "Überblenden",
+      "slideUp": "Nach oben schieben",
+      "slideDown": "Nach unten schieben",
+      "slideLeft": "Nach links schieben",
+      "slideRight": "Nach rechts schieben",
+      "pop": "Aufpoppen",
+      "typewriter": "Schreibmaschine",
+      "wipe": "Wischen",
+      "blurIn": "Aus Unschärfe einblenden",
+      "scaleIn": "Einzoomen"
+    }
+  },
+  "shape": {
+    "kind": "Form",
+    "kinds": {
+      "rect": "Rechteck",
+      "ellipse": "Ellipse",
+      "line": "Linie",
+      "arrow": "Pfeil"
+    },
+    "width": "Breite",
+    "height": "Höhe",
+    "fill": "Füllung",
+    "stroke": "Kontur",
+    "strokeWidth": "Konturbreite",
+    "radius": "Eckenradius"
+  },
+  "region": {
+    "effect": "Effekt",
+    "effects": {
+      "blur": "Weichzeichnen",
+      "pixelate": "Verpixeln",
+      "spotlight": "Spotlight",
+      "magnify": "Lupe"
+    },
+    "strength": "Stärke",
+    "area": "Bereich",
+    "rect": {
+      "x": "Links",
+      "y": "Oben",
+      "width": "Breite",
+      "height": "Höhe"
+    }
+  },
+  "subtitle": {
+    "text": "Untertiteltext",
+    "placeholder": "Beschriftungstext",
+    "styleHint": "Schriftart, Farben und Position aller Untertitel werden unter „Untertitelstil“ festgelegt, sichtbar, wenn kein Clip ausgewählt ist."
+  },
+  "multi": {
+    "title": "{{count}} Clips ausgewählt",
+    "hint": "Änderungen gelten für alle"
+  },
+  "project": {
+    "banner": "Projekt",
+    "bannerHint": "Wählen Sie einen Clip zum Bearbeiten aus",
+    "name": "Name",
+    "size": "Canvas",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "Benutzerdefiniert"
+    },
+    "width": "Breite",
+    "height": "Höhe",
+    "fps": "Bildrate",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "Hintergrundvorgaben",
+    "preset": {
+      "brand": "Glint-Blau zu Violett",
+      "ocean": "Blau zu Cyan",
+      "night": "Mitternachtsblau",
+      "sunset": "Sonnenuntergang",
+      "teal": "Tiefes Petrol",
+      "mist": "Nebel",
+      "ink": "Tinte",
+      "white": "Weiß",
+      "accent": "Glint-Blau"
+    },
+    "kind": "Hintergrundtyp",
+    "kinds": {
+      "color": "Farbe",
+      "gradient": "Verlauf",
+      "image": "Bild",
+      "blur": "Weichzeichnung"
+    },
+    "color": "Farbe",
+    "from": "Von",
+    "to": "Bis",
+    "angle": "Winkel",
+    "noImage": "Kein Bild ausgewählt.",
+    "chooseImage": "Bild auswählen…",
+    "imageError": "Diese Datei konnte nicht als Hintergrundbild verwendet werden.",
+    "blurAmount": "Stärke der Weichzeichnung"
+  },
+  "frame": {
+    "presets": "Rahmenvorgaben",
+    "preset": {
+      "none": "Keine",
+      "soft": "Weich",
+      "floating": "Schwebend"
+    },
+    "inset": "Eingerückter Rahmen",
+    "padding": "Innenabstand",
+    "radius": "Eckenradius",
+    "shadow": "Schatten"
+  },
+  "camera": {
+    "zoom": "Zoom",
+    "x": "Mitte X",
+    "y": "Mitte Y",
+    "auto": "Auto-Zoom",
+    "autoZoom": "Zoomstufe",
+    "autoButton": "Auto-Zoom vom Mauszeiger",
+    "remove": "Zoom entfernen",
+    "autoHint": "Zoomt dorthin, wo der Mauszeiger verweilt, und folgt ihm. Ersetzt die aktuelle Kameraanimation.",
+    "noCursor": "Der Auto-Zoom benötigt eine Bildschirmaufnahme mit Mauszeigerspur auf der Zeitleiste.",
+    "noSamples": "Die Mauszeigerspur enthält in diesem Clip keine Bewegung.",
+    "noDwell": "Der Mauszeiger hat nie lange genug verweilt, um hineinzuzoomen.",
+    "applied": "Auto-Zoom angewendet.",
+    "readError": "Die Mauszeigerspur konnte nicht gelesen werden."
+  },
+  "audio": {
+    "master": "Master-Lautstärke",
+    "ducking": "Automatisches Ducking",
+    "duckingHint": "Senkt die Musikspuren ab, während anderes Audio (Sprache) abgespielt wird.",
+    "amount": "Stärke",
+    "musicTracks": "Musikspuren",
+    "noAudioTracks": "Noch keine Audiospuren.",
+    "attack": "Attack",
+    "release": "Release"
+  },
+  "subStyle": {
+    "position": "Position",
+    "top": "Oben",
+    "bottom": "Unten",
+    "margin": "Rand"
+  }
+}

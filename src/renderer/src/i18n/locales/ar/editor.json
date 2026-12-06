@@ -39,7 +39,9 @@
     "bringForward": "إحضار للأمام",
     "sendBackward": "إرسال للخلف",
     "bringToFront": "إحضار إلى المقدمة",
-    "sendToBack": "إرسال إلى الخلفية"
+    "sendToBack": "إرسال إلى الخلفية",
+    "copyPath": "نسخ المسار",
+    "copyPathTip": "حفظ ونسخ مسار الملف"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "اللون",
     "strokeWidth": "سمك الخط",
     "fill": "التعبئة",
-    "fills": { "none": "بلا", "semi": "خفيفة", "solid": "مصمتة" },
+    "fills": {
+      "none": "بلا",
+      "semi": "خفيفة",
+      "solid": "مصمتة"
+    },
     "opacity": "التعتيم",
     "shadow": "الظل",
     "head": "رأس السهم",
-    "heads": { "filled": "ممتلئ", "open": "مفتوح", "none": "بلا" },
+    "heads": {
+      "filled": "ممتلئ",
+      "open": "مفتوح",
+      "none": "بلا"
+    },
     "fontSize": "حجم الخط",
     "bold": "غامق",
     "background": "مربع الخلفية",
@@ -101,6 +111,7 @@
     "saveFailed": "تعذّر حفظ الصورة",
     "openFailed": "تعذّر فتح تلك الصورة",
     "loadFailed": "تعذّر تحميل الصورة",
-    "exportFailed": "تعذّر تصيير الصورة"
+    "exportFailed": "تعذّر تصيير الصورة",
+    "pathCopied": "تم نسخ المسار: {{path}}"
   }
 }

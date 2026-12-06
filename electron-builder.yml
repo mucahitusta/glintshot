@@ -15,28 +15,45 @@ win:
   target: [nsis, portable]
   artifactName: ${productName}-${version}-${arch}-setup.${ext}
   files:
+    - out/**
+    - package.json
+    - resources/**
+    - '!**/*.map'
     - '!node_modules/ffprobe-static/bin/{darwin,linux}/**'
     - '!node_modules/ffprobe-static/bin/win32/ia32/**'
 portable:
   artifactName: ${productName}-${version}-${arch}-portable.${ext}
 nsis:
   oneClick: false
+  include: build/installer.nsh
+  multiLanguageInstaller: true
+  installerLanguages: [en_US, tr_TR, de_DE, fr_FR, es_ES, pt_BR, it_IT, ru_RU, zh_CN, ja_JP, ko_KR, ar_SA, pl_PL, nl_NL, id_ID]
   allowToChangeInstallationDirectory: true
 mac:
   target: [dmg, zip]
   files:
+    - out/**
+    - package.json
+    - resources/**
+    - '!**/*.map'
     - '!node_modules/ffprobe-static/bin/{win32,linux}/**'
   artifactName: ${productName}-${version}-${arch}.${ext}
   category: public.app-category.productivity
   hardenedRuntime: true
   extendInfo:
     NSMicrophoneUsageDescription: Glintshot records microphone audio when you enable it for a recording.
+    NSCameraUsageDescription: Glintshot records your camera when you enable webcam recording.
     NSScreenCaptureUsageDescription: Glintshot needs screen recording permission to take screenshots and record your screen.
 linux:
   target: [AppImage, deb, rpm]
   files:
+    - out/**
+    - package.json
+    - resources/**
+    - '!**/*.map'
     - '!node_modules/ffprobe-static/bin/{win32,darwin}/**'
   category: Graphics
   artifactName: ${productName}-${version}-${arch}.${ext}
 publish:
   provider: github
+  releaseType: release

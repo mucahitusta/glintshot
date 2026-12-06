@@ -1,0 +1,182 @@
+{
+  "panels": {
+    "text": "Metin",
+    "elements": "Öğeler",
+    "transitions": "Geçişler",
+    "effects": "Efektler"
+  },
+  "common": {
+    "noResults": "“{{query}}” ile eşleşen bir şey yok."
+  },
+  "text": {
+    "helper": "Oynatma çizgisine bir metin katmanı veya animasyonlu şablon ekleyin. Önizlemek için bir kartın üzerine gelin, görüntüleyiciye veya zaman çizelgesine sürükleyin.",
+    "addText": "Metin ekle",
+    "heading": "Başlık",
+    "subheading": "Alt başlık",
+    "body": "Gövde",
+    "headingText": "Başlık ekleyin",
+    "subheadingText": "Alt başlık ekleyin",
+    "bodyText": "Biraz gövde metni ekleyin",
+    "sample": "Aa",
+    "quickHint": "Oynatma çizgisine {{name}} ekle",
+    "search": "Şablon ara",
+    "addHint": "“{{name}}” öğesini oynatma çizgisine ekle (veya görüntüleyiciye ya da zaman çizelgesine sürükle)",
+    "categories": {
+      "title": "Başlıklar",
+      "lowerThird": "Alt bantlar",
+      "callout": "Açıklama kutuları",
+      "social": "Sosyal",
+      "caption": "Alt yazılar"
+    }
+  },
+  "templates": {
+    "bigTitle": "Büyük başlık",
+    "titleSubtitle": "Başlık + alt başlık",
+    "minimalTitle": "Minimal",
+    "cinematicTitle": "Sinematik",
+    "lowerThird": "Alt bant",
+    "lowerThirdBoxed": "Kutulu alt bant",
+    "calloutArrow": "Ok açıklaması",
+    "tag": "Etiket",
+    "quote": "Alıntı",
+    "chapterCard": "Bölüm kartı",
+    "endCard": "Bitiş kartı",
+    "stepBadge": "Adım rozeti",
+    "countdown": "Geri sayım",
+    "captionBar": "Başlık çubuğu",
+    "highlightBox": "Vurgu kutusu",
+    "socialHandle": "Sosyal medya adı"
+  },
+  "elements": {
+    "helper": "Şekiller, çıkartmalar ve bölge efektleri. Oynatma çizgisine eklemek için birine tıklayın, sonra görüntüleyicide taşıyıp boyutlandırın.",
+    "shapes": "Şekiller",
+    "stickers": "Çıkartmalar",
+    "steps": "Adım numaraları",
+    "stepHint": "{{n}}. adım numarasını ekle",
+    "regions": "Bölge efektleri",
+    "regionsHelper": "Bir kutu içinde altındaki her şeyi etkiler: özel verileri gizleyin veya dikkati çekin.",
+    "addHint": "“{{name}}” öğesini oynatma çizgisine ekle",
+    "calloutText": "Buraya bakın",
+    "subscribeText": "Abone ol",
+    "items": {
+      "rect": "Dikdörtgen",
+      "roundedRect": "Yuvarlatılmış dikdörtgen",
+      "ellipse": "Daire",
+      "line": "Çizgi",
+      "arrow": "Ok",
+      "highlight": "Vurgu kutusu",
+      "callout": "Konuşma balonu",
+      "subscribe": "Abone ol düğmesi",
+      "region-blur": "Bulanıklaştırma alanı",
+      "region-pixelate": "Pikselleştirme alanı",
+      "region-spotlight": "Spot ışığı",
+      "region-magnify": "Büyüteç"
+    }
+  },
+  "transitions": {
+    "helper": "Seçili klipların başlangıcı için bir geçiş seçin. Önizlemek için bir kartın üzerine gelin.",
+    "duration": "Süre",
+    "seconds": "{{value}} sn",
+    "applyAll": "{{name}} geçişini tüm kesimlere uygula",
+    "applyAllHint": "{{name}} geçişini, video parçalarında başka bir klipten sonra gelen her klibe uygula",
+    "applyHint": "“{{name}}” geçişini seçili kliplere uygula (veya zaman çizelgesinde bir klibe sürükle)",
+    "selectFirst": "Zaman çizelgesinde bir veya daha fazla klip seçin, sonra uygulamak için bir geçişe tıklayın.",
+    "noCuts": "Video parçalarında klipler arasında henüz kesim yok.",
+    "appliedAll_one": "{{name}} {{count}} kesime uygulandı.",
+    "appliedAll_other": "{{name}} {{count}} kesime uygulandı.",
+    "kinds": {
+      "crossfade": "Çapraz geçiş",
+      "dipBlack": "Siyaha geçiş",
+      "dipWhite": "Beyaza geçiş",
+      "slideLeft": "Sola kaydır",
+      "slideRight": "Sağa kaydır",
+      "slideUp": "Yukarı kaydır",
+      "slideDown": "Aşağı kaydır",
+      "wipeLeft": "Sola silme",
+      "wipeRight": "Sağa silme",
+      "wipeUp": "Yukarı silme",
+      "wipeDown": "Aşağı silme",
+      "zoomIn": "Yakınlaş",
+      "zoomOut": "Uzaklaş",
+      "blur": "Bulanıklık"
+    }
+  },
+  "effects": {
+    "helper": "Seçili kliplara efekt ve görünüm ekleyin. Denetçide ince ayar yapın veya kaldırın.",
+    "search": "Efekt ara",
+    "selectFirst": "Efekt eklemek için bir video, görsel, metin veya şekil klibi seçin.",
+    "added_one": "{{name}} {{count}} klibe eklendi.",
+    "added_other": "{{name}} {{count}} klibe eklendi.",
+    "addHint": "“{{name}}” öğesini seçili kliplere ekle",
+    "looksTitle": "Görünümler",
+    "effectsTitle": "Efektler",
+    "looks": {
+      "vivid": {
+        "name": "Canlı",
+        "desc": "Daha canlı renkler ve kontrast."
+      },
+      "blackWhite": {
+        "name": "Siyah beyaz",
+        "desc": "Hafif kontrastlı klasik tek renk."
+      },
+      "vintage": {
+        "name": "Nostaljik",
+        "desc": "Koyulaştırılmış köşelerle sıcak sepya tonları."
+      },
+      "cinematic": {
+        "name": "Sinematik",
+        "desc": "Soluk renkler, derin kontrast ve vinyet."
+      },
+      "bright": {
+        "name": "Parlak",
+        "desc": "Karanlık görüntüleri solgunlaştırmadan aydınlatır."
+      },
+      "dreamy": {
+        "name": "Rüya gibi",
+        "desc": "Hafif parıltılı yumuşak odak."
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "Bulanıklık",
+        "desc": "Tüm klibi yumuşatır."
+      },
+      "pixelate": {
+        "name": "Pikselleştirme",
+        "desc": "Klibi büyük kare bloklara dönüştürür."
+      },
+      "brightness": {
+        "name": "Parlaklık",
+        "desc": "Klibi daha açık veya koyu yapar."
+      },
+      "contrast": {
+        "name": "Kontrast",
+        "desc": "Aydınlık ve karanlık arasındaki farkı artırır."
+      },
+      "saturation": {
+        "name": "Doygunluk",
+        "desc": "Renkleri daha yoğun veya soluk yapar."
+      },
+      "hue": {
+        "name": "Ton kaydırma",
+        "desc": "Tüm renkleri renk çemberi üzerinde döndürür."
+      },
+      "grayscale": {
+        "name": "Gri tonlama",
+        "desc": "Rengi kaldırır."
+      },
+      "sepia": {
+        "name": "Sepya",
+        "desc": "Sıcak kahverengi, eski fotoğraf tonları."
+      },
+      "vignette": {
+        "name": "Vinyet",
+        "desc": "Konuyu çerçevelemek için kenarları karartır."
+      },
+      "invert": {
+        "name": "Ters çevir",
+        "desc": "Her rengi tersiyle değiştirir."
+      }
+    }
+  }
+}

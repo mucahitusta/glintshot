@@ -1,0 +1,93 @@
+{
+  "lanes": "Zaman çizelgesi parçaları",
+  "ruler": "Zaman cetveli — oynatma çizgisini taşımak için tıklayın veya sürükleyin, yapışma için Shift tuşuna basılı tutun",
+  "playhead": "Oynatma çizgisi",
+  "tracks_one": "{{count}} parça",
+  "tracks_other": "{{count}} parça",
+  "emptyHint": "Medyayı buraya bırakın veya araç çubuğundan parça ekleyin",
+  "keyframe": "Ana kare ({{props}}) — taşımak için sürükleyin, kaldırmak için Delete",
+  "hasKeyframes": "Ana kareleri var",
+  "hasEffects": "Efektleri var",
+  "muted": "Ses kapalı",
+  "fadeIn": "Geçiş girişini ayarlamak için sürükleyin",
+  "fadeOut": "Geçiş çıkışını ayarlamak için sürükleyin",
+  "transitionIn": "Giriş geçişi: {{kind}}",
+  "transitionOut": "Çıkış geçişi: {{kind}}",
+  "type": {
+    "video": "Video",
+    "image": "Görsel",
+    "audio": "Ses",
+    "text": "Metin",
+    "shape": "Şekil",
+    "region": "Bölge efekti",
+    "subtitle": "Altyazı"
+  },
+  "trackKind": {
+    "video": "Video parçası",
+    "overlay": "Bindirme parçası",
+    "audio": "Ses parçası",
+    "subtitle": "Altyazı parçası"
+  },
+  "toolbar": {
+    "label": "Zaman çizelgesi araçları",
+    "split": "Oynatma çizgisinde böl (S)",
+    "delete": "Sil (Del)",
+    "rippleDelete": "Boşluğu kapatarak sil (Shift+Del)",
+    "snapping": "Yapışma (atlamak için Alt tuşuna basılı tutun)",
+    "addTrack": "Parça ekle",
+    "time": "Oynatma çizgisi zamanı / süre",
+    "zoom": "Zaman çizelgesi yakınlaştırma",
+    "zoomIn": "Yakınlaştır (+)",
+    "zoomOut": "Uzaklaştır (−)",
+    "fit": "Tüm projeye sığdır"
+  },
+  "track": {
+    "name": "Parça adı",
+    "rename": "{{name}} — yeniden adlandırmak için çift tıklayın",
+    "renameHint": "Yeniden adlandırmak için çift tıklayın",
+    "reorder": "{{name}} sırasını değiştir (sürükleyin veya Alt+Ok tuşları)",
+    "dragHint": "sıralamak için sürükleyin",
+    "hide": "Parçayı gizle",
+    "show": "Parçayı göster",
+    "lock": "Parçayı kilitle",
+    "unlock": "Parçanın kilidini aç",
+    "mute": "Parçayı sessize al",
+    "unmute": "Parçanın sesini aç",
+    "solo": "Solo",
+    "volume": "Parça ses düzeyi",
+    "volumeValue": "Parça ses düzeyi: %{{value}}",
+    "delete": "Parçayı sil",
+    "deleteTitle": "“{{name}}” silinsin mi?",
+    "deleteMessage_one": "Bu parçada {{count}} klip var. Parçayla birlikte silinecek.",
+    "deleteMessage_other": "Bu parçada {{count}} klip var. Parçayla birlikte silinecekler."
+  },
+  "marker": {
+    "aria": "İşaretçi {{name}}",
+    "hint": "oraya gitmek için tıklayın, taşımak için sürükleyin, yeniden adlandırmak için çift tıklayın",
+    "name": "İşaretçi adı",
+    "unnamed": "İşaretçi"
+  },
+  "camera": {
+    "row": "Kamera",
+    "keyframe": "Kamera ana karesi ({{props}}) — taşımak için sürükleyin, kaldırmak için Delete"
+  },
+  "menu": {
+    "clipLabel": "Klip işlemleri",
+    "laneLabel": "Parça işlemleri",
+    "markerLabel": "İşaretçi işlemleri",
+    "split": "Oynatma çizgisinde böl",
+    "cut": "Kes",
+    "copy": "Kopyala",
+    "paste": "Yapıştır",
+    "pasteHere": "Buraya yapıştır",
+    "duplicate": "Çoğalt",
+    "delete": "Sil",
+    "rippleDelete": "Boşluğu kapatarak sil",
+    "speed": "Hız {{speed}}×",
+    "muteClip": "Klip sesini kapat",
+    "addMarker": "Buraya işaretçi ekle",
+    "goToMarker": "İşaretçiye git",
+    "renameMarker": "İşaretçiyi yeniden adlandır",
+    "deleteMarker": "İşaretçiyi sil"
+  }
+}

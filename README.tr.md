@@ -35,15 +35,19 @@
 - Kontrol çubuğu ve bölge çerçevesi kayda girmez.
 
 **Video düzenleme**
-- Küçük resimli zaman çizelgesinde böl, kırp, sil
-- Parça başına hız (0,25×–4×)
-- Animasyonlu **yakınlaştırma**, **bulanıklaştırma**/**pikselleştirme** bölgeleri ve **metin**
-- Açılış/kapanış geçişi ve sessize alma
-- Önizlemede gördüğünüz, dışa aktarılanla birebir aynıdır. MP4, GIF ve WebM'e aktarılır.
+- Çok katmanlı zaman çizelgesi: video, görsel, metin, şekil, ses/müzik ve altyazı katmanları; film şeridi ve ses dalgası görünümü
+- Kesme, bölme, kırpma, boşluğu kapatarak silme, kopyala/yapıştır, mıknatıslı hizalama, işaretçiler, geri al/yinele, klip başına hız (0,25×–4×) ve kadraj kırpma
+- Konum, ölçek, döndürme, opaklık, ses düzeyi ve efekt miktarı için **ana kare animasyonu** ve yumuşatma eğrileri
+- 14 **geçiş** (çapraz geçiş, karartma, kaydırma, silme, yakınlaştırma…) ve 10 **efekt** (bulanıklık, renk, vinyet…), ayrıca bulanıklaştırma/pikselleştirme bölgeleri
+- Giriş/çıkış animasyonlu **hazır metin şablonları** (başlık, alt yazı bandı, açıklama, vurgu)
+- **Ses miksajı**: klip ve katman ses düzeyi, sessiz/solo, ses geçişleri, konuşma sırasında müziği otomatik kısan **ducking**
+- **Altyazı**: elle yazma, SRT/VTT içe ve dışa aktarma ya da cihaz üzerinde çalışan konuşma modeliyle (Whisper; bir kez indirilir, sonra çevrimdışı çalışır) **otomatik altyazı**
+- **Ekran kaydı cilası**: kaydedilen imleci izleyen otomatik yakınlaştırma, gradyan/görsel arka plan, kenar boşluğu, yuvarlak köşe ve gölge, isteğe bağlı webcam katmanı
+- Otomatik kayıt ve kurtarmalı proje dosyaları (`.glint`); önizlemede gördüğünüz, dışa aktarılanla aynıdır (MP4, WebM, GIF)
 
 **Her yerde**
 - 16 dil, açık ve koyu tema
-- Tüm çekimlerin tutulduğu kitaplık, sistem tepsisi simgesi ve başlangıçta çalışma
+- Tüm çekimlerin tutulduğu kitaplık, sistem tepsisi simgesi ve başlangıçta çalışma (Windows kurulumunda "Windows başladığında Glintshot'ı aç" seçeneği)
 
 ## İndirme
 

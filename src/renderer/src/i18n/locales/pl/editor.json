@@ -39,7 +39,9 @@
     "bringForward": "Przenieś do przodu",
     "sendBackward": "Przenieś do tyłu",
     "bringToFront": "Przenieś na wierzch",
-    "sendToBack": "Przenieś na spód"
+    "sendToBack": "Przenieś na spód",
+    "copyPath": "Kopiuj ścieżkę",
+    "copyPathTip": "Zapisz i skopiuj ścieżkę pliku"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "Kolor",
     "strokeWidth": "Grubość linii",
     "fill": "Wypełnienie",
-    "fills": { "none": "Brak", "semi": "Delikatne", "solid": "Pełne" },
+    "fills": {
+      "none": "Brak",
+      "semi": "Delikatne",
+      "solid": "Pełne"
+    },
     "opacity": "Krycie",
     "shadow": "Cień",
     "head": "Grot strzałki",
-    "heads": { "filled": "Wypełniony", "open": "Otwarty", "none": "Brak" },
+    "heads": {
+      "filled": "Wypełniony",
+      "open": "Otwarty",
+      "none": "Brak"
+    },
     "fontSize": "Rozmiar czcionki",
     "bold": "Pogrubienie",
     "background": "Pole tła",
@@ -99,6 +109,7 @@
     "saveFailed": "Nie udało się zapisać obrazu",
     "openFailed": "Nie udało się otworzyć tego obrazu",
     "loadFailed": "Nie udało się wczytać obrazu",
-    "exportFailed": "Nie udało się wyrenderować obrazu"
+    "exportFailed": "Nie udało się wyrenderować obrazu",
+    "pathCopied": "Skopiowano ścieżkę: {{path}}"
   }
 }

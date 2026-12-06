@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "Text",
+    "shape": "Shape",
+    "region": "Region effect",
+    "subtitle": "Subtitle",
+    "transform": "Transform",
+    "textLook": "Background & outline",
+    "textAnim": "Animation",
+    "crop": "Crop & shape",
+    "speedAudio": "Speed & audio",
+    "effects": "Effects",
+    "transitions": "Transitions",
+    "project": "Project",
+    "background": "Background",
+    "frame": "Frame style",
+    "camera": "Camera",
+    "audio": "Audio",
+    "subtitleStyle": "Subtitle style"
+  },
+  "common": {
+    "none": "None"
+  },
+  "kf": {
+    "add": "Add keyframe at playhead",
+    "remove": "Remove keyframe at playhead",
+    "prev": "Previous keyframe",
+    "next": "Next keyframe",
+    "easing": "Keyframe easing",
+    "selected": "Selected keyframe easing",
+    "delete": "Delete keyframe",
+    "deselect": "Close"
+  },
+  "easing": {
+    "linear": "Linear",
+    "easeIn": "Ease in",
+    "easeOut": "Ease out",
+    "easeInOut": "Ease in-out",
+    "hold": "Hold",
+    "back": "Back",
+    "elastic": "Elastic",
+    "bounce": "Bounce"
+  },
+  "transform": {
+    "x": "Position X",
+    "y": "Position Y",
+    "scale": "Scale",
+    "rotation": "Rotation",
+    "opacity": "Opacity",
+    "layout": "Layout",
+    "fit": "Fit",
+    "fill": "Fill",
+    "reset": "Reset transform",
+    "pip": {
+      "tl": "Picture-in-picture, top left",
+      "tr": "Picture-in-picture, top right",
+      "bl": "Picture-in-picture, bottom left",
+      "br": "Picture-in-picture, bottom right"
+    }
+  },
+  "crop": {
+    "left": "Crop left",
+    "right": "Crop right",
+    "top": "Crop top",
+    "bottom": "Crop bottom",
+    "radius": "Corner radius",
+    "reset": "Reset crop"
+  },
+  "speed": {
+    "speed": "Speed",
+    "presets": "Speed presets",
+    "volume": "Volume",
+    "mute": "Mute",
+    "fadeIn": "Fade in",
+    "fadeOut": "Fade out"
+  },
+  "effects": {
+    "empty": "No effects yet. Add one below.",
+    "add": "Add effect",
+    "addPlaceholder": "+ Add effect…",
+    "amount": "Amount",
+    "enable": "Enable {{name}}",
+    "up": "Move up",
+    "down": "Move down",
+    "remove": "Remove effect",
+    "kind": {
+      "blur": "Blur",
+      "pixelate": "Pixelate",
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "hue": "Hue",
+      "grayscale": "Grayscale",
+      "sepia": "Sepia",
+      "vignette": "Vignette",
+      "invert": "Invert"
+    }
+  },
+  "transitions": {
+    "in": "Transition in",
+    "out": "Transition out",
+    "duration": "Duration",
+    "kind": {
+      "crossfade": "Crossfade",
+      "dipBlack": "Dip to black",
+      "dipWhite": "Dip to white",
+      "slideLeft": "Slide left",
+      "slideRight": "Slide right",
+      "slideUp": "Slide up",
+      "slideDown": "Slide down",
+      "wipeLeft": "Wipe left",
+      "wipeRight": "Wipe right",
+      "wipeUp": "Wipe up",
+      "wipeDown": "Wipe down",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "blur": "Blur"
+    }
+  },
+  "text": {
+    "content": "Text",
+    "placeholder": "Type your text",
+    "font": "Font",
+    "size": "Size",
+    "weight": "Weight",
+    "weights": {
+      "300": "Light",
+      "400": "Regular",
+      "500": "Medium",
+      "600": "Semibold",
+      "700": "Bold",
+      "800": "Extra bold",
+      "900": "Black"
+    },
+    "italic": "Italic",
+    "align": "Alignment",
+    "aligns": {
+      "left": "Align left",
+      "center": "Align center",
+      "right": "Align right"
+    },
+    "color": "Colour",
+    "lineHeight": "Line height",
+    "letterSpacing": "Letter spacing",
+    "maxWidth": "Max width"
+  },
+  "look": {
+    "background": "Background",
+    "padding": "Padding",
+    "radius": "Radius",
+    "stroke": "Outline",
+    "strokeWidth": "Outline width",
+    "shadow": "Shadow",
+    "shadowColor": "Shadow colour",
+    "blur": "Blur",
+    "offsetX": "Offset X",
+    "offsetY": "Offset Y"
+  },
+  "textAnim": {
+    "in": "Animate in",
+    "out": "Animate out",
+    "duration": "Duration",
+    "kind": {
+      "none": "None",
+      "fade": "Fade",
+      "slideUp": "Slide up",
+      "slideDown": "Slide down",
+      "slideLeft": "Slide left",
+      "slideRight": "Slide right",
+      "pop": "Pop",
+      "typewriter": "Typewriter",
+      "wipe": "Wipe",
+      "blurIn": "Blur in",
+      "scaleIn": "Scale in"
+    }
+  },
+  "shape": {
+    "kind": "Shape",
+    "kinds": {
+      "rect": "Rectangle",
+      "ellipse": "Ellipse",
+      "line": "Line",
+      "arrow": "Arrow"
+    },
+    "width": "Width",
+    "height": "Height",
+    "fill": "Fill",
+    "stroke": "Stroke",
+    "strokeWidth": "Stroke width",
+    "radius": "Corner radius"
+  },
+  "region": {
+    "effect": "Effect",
+    "effects": {
+      "blur": "Blur",
+      "pixelate": "Pixelate",
+      "spotlight": "Spotlight",
+      "magnify": "Magnify"
+    },
+    "strength": "Strength",
+    "area": "Area",
+    "rect": {
+      "x": "Left",
+      "y": "Top",
+      "width": "Width",
+      "height": "Height"
+    }
+  },
+  "subtitle": {
+    "text": "Subtitle text",
+    "placeholder": "Caption text",
+    "styleHint": "Font, colours and position of all subtitles are set in Subtitle style, shown when no clip is selected."
+  },
+  "multi": {
+    "title": "{{count}} clips selected",
+    "hint": "Changes apply to all"
+  },
+  "project": {
+    "banner": "Project",
+    "bannerHint": "Select a clip to edit it",
+    "name": "Name",
+    "size": "Canvas",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "Custom"
+    },
+    "width": "Width",
+    "height": "Height",
+    "fps": "Frame rate",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "Background presets",
+    "preset": {
+      "brand": "Glint blue to violet",
+      "ocean": "Blue to cyan",
+      "night": "Midnight blue",
+      "sunset": "Sunset",
+      "teal": "Deep teal",
+      "mist": "Mist",
+      "ink": "Ink",
+      "white": "White",
+      "accent": "Glint blue"
+    },
+    "kind": "Background type",
+    "kinds": {
+      "color": "Colour",
+      "gradient": "Gradient",
+      "image": "Image",
+      "blur": "Blur"
+    },
+    "color": "Colour",
+    "from": "From",
+    "to": "To",
+    "angle": "Angle",
+    "noImage": "No image chosen.",
+    "chooseImage": "Choose image…",
+    "imageError": "Could not use that file as a background image.",
+    "blurAmount": "Blur amount"
+  },
+  "frame": {
+    "presets": "Frame presets",
+    "preset": {
+      "none": "None",
+      "soft": "Soft",
+      "floating": "Floating"
+    },
+    "inset": "Inset frame",
+    "padding": "Padding",
+    "radius": "Corner radius",
+    "shadow": "Shadow"
+  },
+  "camera": {
+    "zoom": "Zoom",
+    "x": "Center X",
+    "y": "Center Y",
+    "auto": "Auto zoom",
+    "autoZoom": "Zoom level",
+    "autoButton": "Auto zoom from cursor",
+    "remove": "Remove zoom",
+    "autoHint": "Zooms in where the cursor rests and follows it. Replaces the current camera animation.",
+    "noCursor": "Auto zoom needs a screen recording with a cursor track on the timeline.",
+    "noSamples": "The cursor track has no movement inside this clip.",
+    "noDwell": "The cursor never rested long enough to zoom in.",
+    "applied": "Auto zoom applied.",
+    "readError": "Could not read the cursor track."
+  },
+  "audio": {
+    "master": "Master volume",
+    "ducking": "Auto ducking",
+    "duckingHint": "Lowers the music tracks while other audio (voice) plays.",
+    "amount": "Amount",
+    "musicTracks": "Music tracks",
+    "noAudioTracks": "No audio tracks yet.",
+    "attack": "Attack",
+    "release": "Release"
+  },
+  "subStyle": {
+    "position": "Position",
+    "top": "Top",
+    "bottom": "Bottom",
+    "margin": "Margin"
+  }
+}

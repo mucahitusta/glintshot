@@ -81,7 +81,19 @@
     "systemAudioDesc": "Tangkap suara yang diputar oleh komputer Anda.",
     "systemAudioLinux": "Di Linux, audio sistem mungkin tidak tersedia, tergantung desktop dan server audio Anda.",
     "showCursor": "Tampilkan kursor mouse",
-    "showCursorDesc": "Sertakan penunjuk dalam rekaman."
+    "showCursorDesc": "Sertakan penunjuk dalam rekaman.",
+    "webcamCard": {
+      "title": "Webcam",
+      "desc": "Rekam kamera Anda bersama layar, disimpan sebagai file terpisah di samping rekaman."
+    },
+    "webcam": "Rekam webcam",
+    "webcamDesc": "Menyimpan video kamera terpisah yang dapat Anda letakkan di atas rekaman di editor video.",
+    "webcamDevice": "Kamera",
+    "webcamDefault": "Default sistem",
+    "webcamFallback": "Kamera {{n}}",
+    "webcamMissing": "Kamera terpilih (tidak terhubung)",
+    "webcamError": "Webcam tidak dapat direkam. Rekaman layar tidak terpengaruh. ({{message}})",
+    "webcamDenied": "Akses kamera ditolak. Izinkan Glintshot di Privasi & Keamanan > Kamera pada Pengaturan Sistem. Layar direkam tanpa webcam."
   },
   "hotkeys": {
     "title": "Pintasan keyboard",

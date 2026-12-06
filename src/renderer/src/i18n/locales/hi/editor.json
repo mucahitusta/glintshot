@@ -39,7 +39,9 @@
     "bringForward": "आगे लाएँ",
     "sendBackward": "पीछे भेजें",
     "bringToFront": "सबसे आगे लाएँ",
-    "sendToBack": "सबसे पीछे भेजें"
+    "sendToBack": "सबसे पीछे भेजें",
+    "copyPath": "पथ कॉपी करें",
+    "copyPathTip": "सहेजें और फ़ाइल पथ कॉपी करें"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "रंग",
     "strokeWidth": "रेखा की मोटाई",
     "fill": "भराव",
-    "fills": { "none": "कोई नहीं", "semi": "हल्का", "solid": "ठोस" },
+    "fills": {
+      "none": "कोई नहीं",
+      "semi": "हल्का",
+      "solid": "ठोस"
+    },
     "opacity": "अपारदर्शिता",
     "shadow": "छाया",
     "head": "तीर का सिरा",
-    "heads": { "filled": "भरा हुआ", "open": "खुला", "none": "कोई नहीं" },
+    "heads": {
+      "filled": "भरा हुआ",
+      "open": "खुला",
+      "none": "कोई नहीं"
+    },
     "fontSize": "फ़ॉन्ट आकार",
     "bold": "बोल्ड",
     "background": "बैकग्राउंड बॉक्स",
@@ -97,6 +107,7 @@
     "saveFailed": "इमेज सेव नहीं की जा सकी",
     "openFailed": "वह इमेज नहीं खोली जा सकी",
     "loadFailed": "इमेज लोड नहीं की जा सकी",
-    "exportFailed": "इमेज रेंडर नहीं की जा सकी"
+    "exportFailed": "इमेज रेंडर नहीं की जा सकी",
+    "pathCopied": "पथ कॉपी किया गया: {{path}}"
   }
 }

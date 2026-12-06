@@ -81,7 +81,19 @@
     "systemAudioDesc": "Vom Computer wiedergegebene Töne aufnehmen.",
     "systemAudioLinux": "Unter Linux ist der Systemton je nach Desktop und Audioserver möglicherweise nicht verfügbar.",
     "showCursor": "Mauszeiger anzeigen",
-    "showCursorDesc": "Zeiger in Aufzeichnungen einbeziehen."
+    "showCursorDesc": "Zeiger in Aufzeichnungen einbeziehen.",
+    "webcamCard": {
+      "title": "Webcam",
+      "desc": "Nehmen Sie Ihre Kamera zusammen mit dem Bildschirm auf, gespeichert als separate Datei neben der Aufnahme."
+    },
+    "webcam": "Webcam aufnehmen",
+    "webcamDesc": "Speichert ein separates Kameravideo, das Sie im Videoeditor über die Aufnahme legen können.",
+    "webcamDevice": "Kamera",
+    "webcamDefault": "Systemstandard",
+    "webcamFallback": "Kamera {{n}}",
+    "webcamMissing": "Ausgewählte Kamera (nicht verbunden)",
+    "webcamError": "Die Webcam konnte nicht aufgenommen werden. Die Bildschirmaufnahme ist davon nicht betroffen. ({{message}})",
+    "webcamDenied": "Der Kamerazugriff wurde verweigert. Erlauben Sie Glintshot unter Datenschutz & Sicherheit > Kamera in den Systemeinstellungen. Der Bildschirm wird ohne Webcam aufgenommen."
   },
   "hotkeys": {
     "title": "Tastenkürzel",

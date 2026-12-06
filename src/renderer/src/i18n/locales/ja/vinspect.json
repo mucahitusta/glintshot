@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "テキスト",
+    "shape": "図形",
+    "region": "領域エフェクト",
+    "subtitle": "字幕",
+    "transform": "トランスフォーム",
+    "textLook": "背景と輪郭",
+    "textAnim": "アニメーション",
+    "crop": "クロップと形状",
+    "speedAudio": "速度とオーディオ",
+    "effects": "エフェクト",
+    "transitions": "トランジション",
+    "project": "プロジェクト",
+    "background": "背景",
+    "frame": "フレームスタイル",
+    "camera": "カメラ",
+    "audio": "オーディオ",
+    "subtitleStyle": "字幕スタイル"
+  },
+  "common": {
+    "none": "なし"
+  },
+  "kf": {
+    "add": "再生ヘッドの位置にキーフレームを追加",
+    "remove": "再生ヘッドの位置のキーフレームを削除",
+    "prev": "前のキーフレーム",
+    "next": "次のキーフレーム",
+    "easing": "キーフレームのイージング",
+    "selected": "選択中のキーフレームのイージング",
+    "delete": "キーフレームを削除",
+    "deselect": "閉じる"
+  },
+  "easing": {
+    "linear": "リニア",
+    "easeIn": "イーズイン",
+    "easeOut": "イーズアウト",
+    "easeInOut": "イーズイン・アウト",
+    "hold": "ホールド",
+    "back": "バック",
+    "elastic": "エラスティック",
+    "bounce": "バウンス"
+  },
+  "transform": {
+    "x": "位置 X",
+    "y": "位置 Y",
+    "scale": "拡大率",
+    "rotation": "回転",
+    "opacity": "不透明度",
+    "layout": "レイアウト",
+    "fit": "フィット",
+    "fill": "フィル",
+    "reset": "トランスフォームをリセット",
+    "pip": {
+      "tl": "ピクチャインピクチャ、左上",
+      "tr": "ピクチャインピクチャ、右上",
+      "bl": "ピクチャインピクチャ、左下",
+      "br": "ピクチャインピクチャ、右下"
+    }
+  },
+  "crop": {
+    "left": "左をクロップ",
+    "right": "右をクロップ",
+    "top": "上をクロップ",
+    "bottom": "下をクロップ",
+    "radius": "角の丸み",
+    "reset": "クロップをリセット"
+  },
+  "speed": {
+    "speed": "速度",
+    "presets": "速度プリセット",
+    "volume": "音量",
+    "mute": "ミュート",
+    "fadeIn": "フェードイン",
+    "fadeOut": "フェードアウト"
+  },
+  "effects": {
+    "empty": "エフェクトはまだありません。下から追加してください。",
+    "add": "エフェクトを追加",
+    "addPlaceholder": "+ エフェクトを追加…",
+    "amount": "適用量",
+    "enable": "{{name}}を有効にする",
+    "up": "上へ移動",
+    "down": "下へ移動",
+    "remove": "エフェクトを削除",
+    "kind": {
+      "blur": "ぼかし",
+      "pixelate": "モザイク",
+      "brightness": "明るさ",
+      "contrast": "コントラスト",
+      "saturation": "彩度",
+      "hue": "色相",
+      "grayscale": "グレースケール",
+      "sepia": "セピア",
+      "vignette": "ビネット",
+      "invert": "反転"
+    }
+  },
+  "transitions": {
+    "in": "開始トランジション",
+    "out": "終了トランジション",
+    "duration": "長さ",
+    "kind": {
+      "crossfade": "クロスフェード",
+      "dipBlack": "黒にディップ",
+      "dipWhite": "白にディップ",
+      "slideLeft": "左へスライド",
+      "slideRight": "右へスライド",
+      "slideUp": "上へスライド",
+      "slideDown": "下へスライド",
+      "wipeLeft": "左へワイプ",
+      "wipeRight": "右へワイプ",
+      "wipeUp": "上へワイプ",
+      "wipeDown": "下へワイプ",
+      "zoomIn": "ズームイン",
+      "zoomOut": "ズームアウト",
+      "blur": "ぼかし"
+    }
+  },
+  "text": {
+    "content": "テキスト",
+    "placeholder": "テキストを入力",
+    "font": "フォント",
+    "size": "サイズ",
+    "weight": "太さ",
+    "weights": {
+      "300": "Light",
+      "400": "Regular",
+      "500": "Medium",
+      "600": "Semibold",
+      "700": "Bold",
+      "800": "Extra bold",
+      "900": "Black"
+    },
+    "italic": "斜体",
+    "align": "配置",
+    "aligns": {
+      "left": "左揃え",
+      "center": "中央揃え",
+      "right": "右揃え"
+    },
+    "color": "色",
+    "lineHeight": "行の高さ",
+    "letterSpacing": "文字間隔",
+    "maxWidth": "最大幅"
+  },
+  "look": {
+    "background": "背景",
+    "padding": "余白",
+    "radius": "角丸",
+    "stroke": "輪郭",
+    "strokeWidth": "輪郭の太さ",
+    "shadow": "影",
+    "shadowColor": "影の色",
+    "blur": "ぼかし",
+    "offsetX": "オフセット X",
+    "offsetY": "オフセット Y"
+  },
+  "textAnim": {
+    "in": "開始アニメーション",
+    "out": "終了アニメーション",
+    "duration": "長さ",
+    "kind": {
+      "none": "なし",
+      "fade": "フェード",
+      "slideUp": "上へスライド",
+      "slideDown": "下へスライド",
+      "slideLeft": "左へスライド",
+      "slideRight": "右へスライド",
+      "pop": "ポップ",
+      "typewriter": "タイプライター",
+      "wipe": "ワイプ",
+      "blurIn": "ぼかしから表示",
+      "scaleIn": "拡大して表示"
+    }
+  },
+  "shape": {
+    "kind": "図形",
+    "kinds": {
+      "rect": "長方形",
+      "ellipse": "楕円",
+      "line": "線",
+      "arrow": "矢印"
+    },
+    "width": "幅",
+    "height": "高さ",
+    "fill": "塗りつぶし",
+    "stroke": "線",
+    "strokeWidth": "線の太さ",
+    "radius": "角の丸み"
+  },
+  "region": {
+    "effect": "エフェクト",
+    "effects": {
+      "blur": "ぼかし",
+      "pixelate": "モザイク",
+      "spotlight": "スポットライト",
+      "magnify": "拡大鏡"
+    },
+    "strength": "強さ",
+    "area": "領域",
+    "rect": {
+      "x": "左",
+      "y": "上",
+      "width": "幅",
+      "height": "高さ"
+    }
+  },
+  "subtitle": {
+    "text": "字幕テキスト",
+    "placeholder": "字幕のテキスト",
+    "styleHint": "すべての字幕のフォント、色、位置は「字幕スタイル」で設定します。クリップを選択していないときに表示されます。"
+  },
+  "multi": {
+    "title": "{{count}} 個のクリップを選択中",
+    "hint": "変更はすべてに適用されます"
+  },
+  "project": {
+    "banner": "プロジェクト",
+    "bannerHint": "クリップを選択して編集します",
+    "name": "名前",
+    "size": "キャンバス",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "カスタム"
+    },
+    "width": "幅",
+    "height": "高さ",
+    "fps": "フレームレート",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "背景プリセット",
+    "preset": {
+      "brand": "Glint ブルーからバイオレット",
+      "ocean": "ブルーからシアン",
+      "night": "ミッドナイトブルー",
+      "sunset": "夕焼け",
+      "teal": "ディープティール",
+      "mist": "ミスト",
+      "ink": "インク",
+      "white": "ホワイト",
+      "accent": "Glint ブルー"
+    },
+    "kind": "背景の種類",
+    "kinds": {
+      "color": "カラー",
+      "gradient": "グラデーション",
+      "image": "画像",
+      "blur": "ぼかし"
+    },
+    "color": "カラー",
+    "from": "開始色",
+    "to": "終了色",
+    "angle": "角度",
+    "noImage": "画像が選択されていません。",
+    "chooseImage": "画像を選択…",
+    "imageError": "そのファイルは背景画像として使用できませんでした。",
+    "blurAmount": "ぼかしの量"
+  },
+  "frame": {
+    "presets": "フレームプリセット",
+    "preset": {
+      "none": "なし",
+      "soft": "ソフト",
+      "floating": "フローティング"
+    },
+    "inset": "内側フレーム",
+    "padding": "余白",
+    "radius": "角の丸み",
+    "shadow": "影"
+  },
+  "camera": {
+    "zoom": "ズーム",
+    "x": "中心 X",
+    "y": "中心 Y",
+    "auto": "自動ズーム",
+    "autoZoom": "ズームレベル",
+    "autoButton": "カーソルから自動ズーム",
+    "remove": "ズームを削除",
+    "autoHint": "カーソルが止まった位置にズームインし、カーソルを追従します。現在のカメラアニメーションは置き換えられます。",
+    "noCursor": "自動ズームには、タイムライン上にカーソルトラックのある画面録画が必要です。",
+    "noSamples": "このクリップ内にカーソルトラックの動きがありません。",
+    "noDwell": "ズームインするのに十分な時間、カーソルが止まっていませんでした。",
+    "applied": "自動ズームを適用しました。",
+    "readError": "カーソルトラックを読み取れませんでした。"
+  },
+  "audio": {
+    "master": "マスター音量",
+    "ducking": "自動ダッキング",
+    "duckingHint": "ほかの音声 (ナレーション) の再生中、音楽トラックの音量を下げます。",
+    "amount": "適用量",
+    "musicTracks": "音楽トラック",
+    "noAudioTracks": "オーディオトラックはまだありません。",
+    "attack": "アタック",
+    "release": "リリース"
+  },
+  "subStyle": {
+    "position": "位置",
+    "top": "上",
+    "bottom": "下",
+    "margin": "余白"
+  }
+}

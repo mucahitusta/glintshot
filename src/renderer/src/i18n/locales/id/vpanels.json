@@ -1,0 +1,180 @@
+{
+  "panels": {
+    "text": "Teks",
+    "elements": "Elemen",
+    "transitions": "Transisi",
+    "effects": "Efek"
+  },
+  "common": {
+    "noResults": "Tidak ada yang cocok dengan “{{query}}”."
+  },
+  "text": {
+    "helper": "Tambahkan lapisan teks atau templat beranimasi di playhead. Arahkan kursor ke kartu untuk pratinjau, seret ke penampil atau linimasa.",
+    "addText": "Tambah teks",
+    "heading": "Judul",
+    "subheading": "Subjudul",
+    "body": "Isi teks",
+    "headingText": "Tambahkan judul",
+    "subheadingText": "Tambahkan subjudul",
+    "bodyText": "Tambahkan sedikit teks isi",
+    "sample": "Aa",
+    "quickHint": "Tambahkan {{name}} di playhead",
+    "search": "Cari templat",
+    "addHint": "Tambahkan “{{name}}” di playhead (atau seret ke penampil atau linimasa)",
+    "categories": {
+      "title": "Judul",
+      "lowerThird": "Lower third",
+      "callout": "Callout",
+      "social": "Sosial",
+      "caption": "Teks keterangan"
+    }
+  },
+  "templates": {
+    "bigTitle": "Judul besar",
+    "titleSubtitle": "Judul + subjudul",
+    "minimalTitle": "Minimalis",
+    "cinematicTitle": "Sinematik",
+    "lowerThird": "Lower third",
+    "lowerThirdBoxed": "Lower third berkotak",
+    "calloutArrow": "Callout panah",
+    "tag": "Tag",
+    "quote": "Kutipan",
+    "chapterCard": "Kartu bab",
+    "endCard": "Kartu penutup",
+    "stepBadge": "Lencana langkah",
+    "countdown": "Hitung mundur",
+    "captionBar": "Bilah keterangan",
+    "highlightBox": "Kotak sorotan",
+    "socialHandle": "Akun sosial"
+  },
+  "elements": {
+    "helper": "Bentuk, stiker, dan efek area. Klik untuk menambahkannya di playhead, lalu pindahkan dan ubah ukurannya di penampil.",
+    "shapes": "Bentuk",
+    "stickers": "Stiker",
+    "steps": "Nomor langkah",
+    "stepHint": "Tambahkan nomor langkah {{n}}",
+    "regions": "Efek area",
+    "regionsHelper": "Memengaruhi semua yang ada di bawahnya di dalam kotak: sembunyikan data pribadi atau arahkan perhatian.",
+    "addHint": "Tambahkan “{{name}}” di playhead",
+    "calloutText": "Lihat di sini",
+    "subscribeText": "Berlangganan",
+    "items": {
+      "rect": "Persegi panjang",
+      "roundedRect": "Persegi panjang bulat",
+      "ellipse": "Lingkaran",
+      "line": "Garis",
+      "arrow": "Panah",
+      "highlight": "Kotak sorotan",
+      "callout": "Gelembung callout",
+      "subscribe": "Tombol berlangganan",
+      "region-blur": "Area blur",
+      "region-pixelate": "Area pikselasi",
+      "region-spotlight": "Sorotan",
+      "region-magnify": "Pembesar"
+    }
+  },
+  "transitions": {
+    "helper": "Pilih transisi untuk awal klip yang dipilih. Arahkan kursor ke kartu untuk pratinjau.",
+    "duration": "Durasi",
+    "seconds": "{{value}} dtk",
+    "applyAll": "Terapkan {{name}} ke semua potongan",
+    "applyAllHint": "Atur {{name}} pada setiap klip di trek video yang mengikuti klip lain",
+    "applyHint": "Terapkan “{{name}}” ke klip yang dipilih (atau seret ke klip di linimasa)",
+    "selectFirst": "Pilih satu atau beberapa klip di linimasa, lalu klik transisi untuk menerapkannya.",
+    "noCuts": "Belum ada potongan di antara klip pada trek video.",
+    "appliedAll_other": "{{name}} diterapkan ke {{count}} potongan.",
+    "kinds": {
+      "crossfade": "Crossfade",
+      "dipBlack": "Memudar ke hitam",
+      "dipWhite": "Memudar ke putih",
+      "slideLeft": "Geser ke kiri",
+      "slideRight": "Geser ke kanan",
+      "slideUp": "Geser ke atas",
+      "slideDown": "Geser ke bawah",
+      "wipeLeft": "Wipe ke kiri",
+      "wipeRight": "Wipe ke kanan",
+      "wipeUp": "Wipe ke atas",
+      "wipeDown": "Wipe ke bawah",
+      "zoomIn": "Zoom masuk",
+      "zoomOut": "Zoom keluar",
+      "blur": "Blur"
+    }
+  },
+  "effects": {
+    "helper": "Tambahkan efek dan tampilan ke klip yang dipilih. Atur atau hapus di inspektur.",
+    "search": "Cari efek",
+    "selectFirst": "Pilih klip video, gambar, teks, atau bentuk untuk menambahkan efek.",
+    "added_other": "{{name}} ditambahkan ke {{count}} klip.",
+    "addHint": "Tambahkan “{{name}}” ke klip yang dipilih",
+    "looksTitle": "Tampilan",
+    "effectsTitle": "Efek",
+    "looks": {
+      "vivid": {
+        "name": "Cerah",
+        "desc": "Warna dan kontras lebih tegas."
+      },
+      "blackWhite": {
+        "name": "Hitam putih",
+        "desc": "Monokrom klasik dengan sedikit kontras."
+      },
+      "vintage": {
+        "name": "Vintage",
+        "desc": "Nada sepia hangat dengan sudut yang digelapkan."
+      },
+      "cinematic": {
+        "name": "Sinematik",
+        "desc": "Warna kalem, kontras dalam, dan vinyet."
+      },
+      "bright": {
+        "name": "Terang",
+        "desc": "Mencerahkan rekaman gelap tanpa membuatnya pudar."
+      },
+      "dreamy": {
+        "name": "Lembut",
+        "desc": "Fokus lembut dengan cahaya halus."
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "Blur",
+        "desc": "Melembutkan seluruh klip."
+      },
+      "pixelate": {
+        "name": "Pikselasi",
+        "desc": "Mengubah klip menjadi blok persegi besar."
+      },
+      "brightness": {
+        "name": "Kecerahan",
+        "desc": "Membuat klip lebih terang atau gelap."
+      },
+      "contrast": {
+        "name": "Kontras",
+        "desc": "Meningkatkan perbedaan antara bagian terang dan gelap."
+      },
+      "saturation": {
+        "name": "Saturasi",
+        "desc": "Membuat warna lebih atau kurang pekat."
+      },
+      "hue": {
+        "name": "Pergeseran rona",
+        "desc": "Memutar setiap warna di sekeliling roda warna."
+      },
+      "grayscale": {
+        "name": "Skala abu-abu",
+        "desc": "Menghilangkan warna."
+      },
+      "sepia": {
+        "name": "Sepia",
+        "desc": "Nada cokelat hangat ala foto lama."
+      },
+      "vignette": {
+        "name": "Vinyet",
+        "desc": "Menggelapkan tepi untuk membingkai subjek."
+      },
+      "invert": {
+        "name": "Negatif",
+        "desc": "Menukar setiap warna dengan kebalikannya."
+      }
+    }
+  }
+}

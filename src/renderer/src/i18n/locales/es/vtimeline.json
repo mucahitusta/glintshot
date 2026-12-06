@@ -1,0 +1,93 @@
+{
+  "lanes": "Pistas de la línea de tiempo",
+  "ruler": "Regla de tiempo — haz clic o arrastra para mover el cabezal, mantén Mayús para ajustar",
+  "playhead": "Cabezal",
+  "tracks_one": "{{count}} pista",
+  "tracks_other": "{{count}} pistas",
+  "emptyHint": "Suelta medios aquí o añade una pista desde la barra de herramientas",
+  "keyframe": "Fotograma clave ({{props}}) — arrastra para mover, Supr para eliminar",
+  "hasKeyframes": "Tiene fotogramas clave",
+  "hasEffects": "Tiene efectos",
+  "muted": "Audio silenciado",
+  "fadeIn": "Arrastra para ajustar el fundido de entrada",
+  "fadeOut": "Arrastra para ajustar el fundido de salida",
+  "transitionIn": "Transición de entrada: {{kind}}",
+  "transitionOut": "Transición de salida: {{kind}}",
+  "type": {
+    "video": "Vídeo",
+    "image": "Imagen",
+    "audio": "Audio",
+    "text": "Texto",
+    "shape": "Forma",
+    "region": "Efecto de región",
+    "subtitle": "Subtítulo"
+  },
+  "trackKind": {
+    "video": "Pista de vídeo",
+    "overlay": "Pista de superposición",
+    "audio": "Pista de audio",
+    "subtitle": "Pista de subtítulos"
+  },
+  "toolbar": {
+    "label": "Herramientas de la línea de tiempo",
+    "split": "Dividir en el cabezal (S)",
+    "delete": "Eliminar (Del)",
+    "rippleDelete": "Eliminar y cerrar hueco (Shift+Del)",
+    "snapping": "Ajuste magnético (mantén Alt para omitirlo)",
+    "addTrack": "Añadir pista",
+    "time": "Posición del cabezal / duración",
+    "zoom": "Zoom de la línea de tiempo",
+    "zoomIn": "Acercar (+)",
+    "zoomOut": "Alejar (−)",
+    "fit": "Ajustar a todo el proyecto"
+  },
+  "track": {
+    "name": "Nombre de la pista",
+    "rename": "{{name}} — doble clic para renombrar",
+    "renameHint": "Doble clic para renombrar",
+    "reorder": "Reordenar {{name}} (arrastra o Alt+teclas de flecha)",
+    "dragHint": "arrastra para reordenar",
+    "hide": "Ocultar pista",
+    "show": "Mostrar pista",
+    "lock": "Bloquear pista",
+    "unlock": "Desbloquear pista",
+    "mute": "Silenciar pista",
+    "unmute": "Activar sonido de la pista",
+    "solo": "Solo",
+    "volume": "Volumen de la pista",
+    "volumeValue": "Volumen de la pista: {{value}} %",
+    "delete": "Eliminar pista",
+    "deleteTitle": "¿Eliminar “{{name}}”?",
+    "deleteMessage_one": "Esta pista tiene {{count}} clip. Se eliminará junto con la pista.",
+    "deleteMessage_other": "Esta pista tiene {{count}} clips. Se eliminarán junto con la pista."
+  },
+  "marker": {
+    "aria": "Marcador {{name}}",
+    "hint": "clic para ir allí, arrastra para mover, doble clic para renombrar",
+    "name": "Nombre del marcador",
+    "unnamed": "Marcador"
+  },
+  "camera": {
+    "row": "Cámara",
+    "keyframe": "Fotograma clave de cámara ({{props}}) — arrastra para mover, Supr para eliminar"
+  },
+  "menu": {
+    "clipLabel": "Acciones del clip",
+    "laneLabel": "Acciones de la pista",
+    "markerLabel": "Acciones del marcador",
+    "split": "Dividir en el cabezal",
+    "cut": "Cortar",
+    "copy": "Copiar",
+    "paste": "Pegar",
+    "pasteHere": "Pegar aquí",
+    "duplicate": "Duplicar",
+    "delete": "Eliminar",
+    "rippleDelete": "Eliminar y cerrar hueco",
+    "speed": "Velocidad {{speed}}×",
+    "muteClip": "Silenciar audio del clip",
+    "addMarker": "Añadir marcador aquí",
+    "goToMarker": "Ir al marcador",
+    "renameMarker": "Renombrar marcador",
+    "deleteMarker": "Eliminar marcador"
+  }
+}

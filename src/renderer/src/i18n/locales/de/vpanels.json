@@ -1,0 +1,182 @@
+{
+  "panels": {
+    "text": "Text",
+    "elements": "Elemente",
+    "transitions": "Übergänge",
+    "effects": "Effekte"
+  },
+  "common": {
+    "noResults": "Keine Treffer für „{{query}}“."
+  },
+  "text": {
+    "helper": "Fügen Sie an der Abspielposition eine Textebene oder eine animierte Vorlage hinzu. Fahren Sie über eine Karte für die Vorschau oder ziehen Sie sie in die Vorschau oder auf die Zeitleiste.",
+    "addText": "Text hinzufügen",
+    "heading": "Überschrift",
+    "subheading": "Unterüberschrift",
+    "body": "Fließtext",
+    "headingText": "Überschrift hinzufügen",
+    "subheadingText": "Unterüberschrift hinzufügen",
+    "bodyText": "Etwas Fließtext hinzufügen",
+    "sample": "Aa",
+    "quickHint": "{{name}} an der Abspielposition hinzufügen",
+    "search": "Vorlagen suchen",
+    "addHint": "„{{name}}“ an der Abspielposition hinzufügen (oder in die Vorschau oder auf die Zeitleiste ziehen)",
+    "categories": {
+      "title": "Titel",
+      "lowerThird": "Bauchbinden",
+      "callout": "Hinweise",
+      "social": "Social",
+      "caption": "Untertitel"
+    }
+  },
+  "templates": {
+    "bigTitle": "Großer Titel",
+    "titleSubtitle": "Titel + Untertitel",
+    "minimalTitle": "Minimal",
+    "cinematicTitle": "Filmisch",
+    "lowerThird": "Bauchbinde",
+    "lowerThirdBoxed": "Bauchbinde mit Box",
+    "calloutArrow": "Pfeil-Hinweis",
+    "tag": "Tag",
+    "quote": "Zitat",
+    "chapterCard": "Kapitelkarte",
+    "endCard": "Abspann",
+    "stepBadge": "Schrittsymbol",
+    "countdown": "Countdown",
+    "captionBar": "Beschriftungsleiste",
+    "highlightBox": "Hervorhebungsbox",
+    "socialHandle": "Social-Handle"
+  },
+  "elements": {
+    "helper": "Formen, Sticker und Bereichseffekte. Klicken Sie auf einen Eintrag, um ihn an der Abspielposition einzufügen, und verschieben und skalieren Sie ihn dann in der Vorschau.",
+    "shapes": "Formen",
+    "stickers": "Sticker",
+    "steps": "Schrittnummern",
+    "stepHint": "Schrittnummer {{n}} hinzufügen",
+    "regions": "Bereichseffekte",
+    "regionsHelper": "Wirken auf alles darunter innerhalb eines Rahmens: private Daten verbergen oder den Blick lenken.",
+    "addHint": "„{{name}}“ an der Abspielposition hinzufügen",
+    "calloutText": "Hier schauen",
+    "subscribeText": "Abonnieren",
+    "items": {
+      "rect": "Rechteck",
+      "roundedRect": "Abgerundetes Rechteck",
+      "ellipse": "Kreis",
+      "line": "Linie",
+      "arrow": "Pfeil",
+      "highlight": "Hervorhebungsbox",
+      "callout": "Sprechblase",
+      "subscribe": "Abo-Button",
+      "region-blur": "Unschärfebereich",
+      "region-pixelate": "Verpixelungsbereich",
+      "region-spotlight": "Spotlight",
+      "region-magnify": "Lupe"
+    }
+  },
+  "transitions": {
+    "helper": "Wählen Sie einen Übergang für den Beginn der ausgewählten Clips. Fahren Sie über eine Karte für die Vorschau.",
+    "duration": "Dauer",
+    "seconds": "{{value}} s",
+    "applyAll": "{{name}} auf alle Schnitte anwenden",
+    "applyAllHint": "{{name}} auf jeden Clip der Videospuren anwenden, der auf einen anderen Clip folgt",
+    "applyHint": "„{{name}}“ auf die ausgewählten Clips anwenden (oder auf einen Clip in der Zeitleiste ziehen)",
+    "selectFirst": "Wählen Sie einen oder mehrere Clips in der Zeitleiste aus und klicken Sie dann auf einen Übergang, um ihn anzuwenden.",
+    "noCuts": "Auf den Videospuren gibt es noch keine Schnitte zwischen Clips.",
+    "appliedAll_one": "{{name}} auf {{count}} Schnitt angewendet.",
+    "appliedAll_other": "{{name}} auf {{count}} Schnitte angewendet.",
+    "kinds": {
+      "crossfade": "Überblendung",
+      "dipBlack": "Abblenden auf Schwarz",
+      "dipWhite": "Abblenden auf Weiß",
+      "slideLeft": "Nach links schieben",
+      "slideRight": "Nach rechts schieben",
+      "slideUp": "Nach oben schieben",
+      "slideDown": "Nach unten schieben",
+      "wipeLeft": "Wischen nach links",
+      "wipeRight": "Wischen nach rechts",
+      "wipeUp": "Wischen nach oben",
+      "wipeDown": "Wischen nach unten",
+      "zoomIn": "Hineinzoomen",
+      "zoomOut": "Herauszoomen",
+      "blur": "Weichzeichnen"
+    }
+  },
+  "effects": {
+    "helper": "Fügen Sie den ausgewählten Clips Effekte und Looks hinzu. Feinabstimmung oder Entfernen im Inspektor.",
+    "search": "Effekte suchen",
+    "selectFirst": "Wählen Sie einen Video-, Bild-, Text- oder Formclip aus, um Effekte hinzuzufügen.",
+    "added_one": "{{name}} zu {{count}} Clip hinzugefügt.",
+    "added_other": "{{name}} zu {{count}} Clips hinzugefügt.",
+    "addHint": "„{{name}}“ zu den ausgewählten Clips hinzufügen",
+    "looksTitle": "Looks",
+    "effectsTitle": "Effekte",
+    "looks": {
+      "vivid": {
+        "name": "Lebendig",
+        "desc": "Kräftigere Farben und mehr Kontrast."
+      },
+      "blackWhite": {
+        "name": "Schwarzweiß",
+        "desc": "Klassisches Monochrom mit etwas Kontrast."
+      },
+      "vintage": {
+        "name": "Vintage",
+        "desc": "Warme Sepiatöne mit abgedunkelten Ecken."
+      },
+      "cinematic": {
+        "name": "Filmisch",
+        "desc": "Gedämpfte Farben, tiefer Kontrast und eine Vignette."
+      },
+      "bright": {
+        "name": "Hell",
+        "desc": "Hellt dunkles Material auf, ohne es auszuwaschen."
+      },
+      "dreamy": {
+        "name": "Verträumt",
+        "desc": "Weichzeichner mit sanftem Leuchten."
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "Weichzeichnen",
+        "desc": "Macht den ganzen Clip weicher."
+      },
+      "pixelate": {
+        "name": "Verpixeln",
+        "desc": "Verwandelt den Clip in große quadratische Blöcke."
+      },
+      "brightness": {
+        "name": "Helligkeit",
+        "desc": "Macht den Clip heller oder dunkler."
+      },
+      "contrast": {
+        "name": "Kontrast",
+        "desc": "Verstärkt den Unterschied zwischen Hell und Dunkel."
+      },
+      "saturation": {
+        "name": "Sättigung",
+        "desc": "Macht Farben intensiver oder blasser."
+      },
+      "hue": {
+        "name": "Farbtonverschiebung",
+        "desc": "Dreht alle Farben auf dem Farbkreis."
+      },
+      "grayscale": {
+        "name": "Graustufen",
+        "desc": "Entfernt die Farbe."
+      },
+      "sepia": {
+        "name": "Sepia",
+        "desc": "Warme braune Töne wie auf alten Fotos."
+      },
+      "vignette": {
+        "name": "Vignette",
+        "desc": "Dunkelt die Ränder ab, um das Motiv einzurahmen."
+      },
+      "invert": {
+        "name": "Invertieren",
+        "desc": "Ersetzt jede Farbe durch ihr Gegenteil."
+      }
+    }
+  }
+}

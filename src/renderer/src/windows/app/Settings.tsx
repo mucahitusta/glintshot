@@ -4,6 +4,7 @@ import { Check, FolderOpen, Info, RotateCcw, X } from 'lucide-react'
 import { LANGUAGES, type HotkeyAction, type Settings as SettingsType } from '@shared/types'
 import { defaultHotkeys } from '@shared/defaults'
 import { renderFileName } from '@shared/filename'
+import { normalizeWebcam } from '@shared/recording'
 import { invoke, platform } from '../../lib/api'
 import { LANGUAGE_NAMES } from '../../i18n'
 import { Button, Card, IconButton, Input, Kbd, SegmentedControl, Select, Slider, Toggle, toast, useSettings } from '../../ui'
@@ -195,7 +196,53 @@ function Recording({ s, update }: SectionProps): React.JSX.Element {
           <Toggle aria-label={t('recording.showCursor')} checked={r.showCursor} onChange={(showCursor) => set({ showCursor })} />
         </Row>
       </Card>
+      <WebcamCard webcam={normalizeWebcam(r.webcam)} onChange={(webcam) => set({ webcam })} />
     </>
+  )
+}
+
+interface CameraOption { value: string; label: string }
+
+/** Video input devices; labels may be empty before camera permission was granted, hence the numbered fallback. */
+function useCameras(): CameraOption[] {
+  const { t } = useTranslation('settings')
+  const [cameras, setCameras] = useState<CameraOption[]>([])
+  useEffect(() => {
+    let alive = true
+    const load = (): void => {
+      void navigator.mediaDevices.enumerateDevices().then((devices) => {
+        if (!alive) return
+        const inputs = devices.filter((d) => d.kind === 'videoinput' && d.deviceId)
+        setCameras(inputs.map((d, i) => ({ value: d.deviceId, label: d.label || t('recording.webcamFallback', { n: i + 1 }) })))
+      }).catch(() => { if (alive) setCameras([]) })
+    }
+    load()
+    navigator.mediaDevices.addEventListener('devicechange', load)
+    return () => { alive = false; navigator.mediaDevices.removeEventListener('devicechange', load) }
+  }, [t])
+  return cameras
+}
+
+function WebcamCard({ webcam, onChange }: { webcam: SettingsType['recording']['webcam']; onChange: (w: SettingsType['recording']['webcam']) => void }): React.JSX.Element {
+  const { t } = useTranslation('settings')
+  const cameras = useCameras()
+  const selected = webcam.deviceId ?? ''
+  const options: CameraOption[] = [{ value: '', label: t('recording.webcamDefault') }, ...cameras]
+  // A remembered camera that is unplugged right now stays selectable so the choice is not silently lost.
+  if (selected && !cameras.some((c) => c.value === selected)) options.push({ value: selected, label: t('recording.webcamMissing') })
+  return (
+    <Card title={t('recording.webcamCard.title')} description={t('recording.webcamCard.desc')}>
+      <Row label={t('recording.webcam')} desc={t('recording.webcamDesc')}>
+        <Toggle aria-label={t('recording.webcam')} checked={webcam.enabled} onChange={(enabled) => onChange({ ...webcam, enabled })} />
+      </Row>
+      <Row label={t('recording.webcamDevice')}>
+        <Select
+          aria-label={t('recording.webcamDevice')} value={selected} disabled={!webcam.enabled}
+          onChange={(id) => onChange({ ...webcam, deviceId: id || null })}
+          options={options}
+        />
+      </Row>
+    </Card>
   )
 }
 

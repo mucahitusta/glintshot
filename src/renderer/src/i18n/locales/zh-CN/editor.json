@@ -39,7 +39,9 @@
     "bringForward": "上移一层",
     "sendBackward": "下移一层",
     "bringToFront": "置于顶层",
-    "sendToBack": "置于底层"
+    "sendToBack": "置于底层",
+    "copyPath": "复制路径",
+    "copyPathTip": "保存并复制文件路径"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "颜色",
     "strokeWidth": "线条粗细",
     "fill": "填充",
-    "fills": { "none": "无", "semi": "半透明", "solid": "实心" },
+    "fills": {
+      "none": "无",
+      "semi": "半透明",
+      "solid": "实心"
+    },
     "opacity": "不透明度",
     "shadow": "阴影",
     "head": "箭头样式",
-    "heads": { "filled": "实心", "open": "空心", "none": "无" },
+    "heads": {
+      "filled": "实心",
+      "open": "空心",
+      "none": "无"
+    },
     "fontSize": "字号",
     "bold": "粗体",
     "background": "背景框",
@@ -96,6 +106,7 @@
     "saveFailed": "无法保存图片",
     "openFailed": "无法打开该图片",
     "loadFailed": "无法加载图片",
-    "exportFailed": "无法渲染图片"
+    "exportFailed": "无法渲染图片",
+    "pathCopied": "已复制路径：{{path}}"
   }
 }

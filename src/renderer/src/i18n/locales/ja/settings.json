@@ -81,7 +81,19 @@
     "systemAudioDesc": "コンピューターで再生されている音を録音します。",
     "systemAudioLinux": "Linux では、デスクトップ環境やオーディオサーバーによってシステム音声を利用できない場合があります。",
     "showCursor": "マウスカーソルを表示",
-    "showCursorDesc": "録画にポインターを含めます。"
+    "showCursorDesc": "録画にポインターを含めます。",
+    "webcamCard": {
+      "title": "Web カメラ",
+      "desc": "画面と一緒にカメラを録画し、録画ファイルの隣に別ファイルとして保存します。"
+    },
+    "webcam": "Web カメラを録画",
+    "webcamDesc": "動画エディタで録画の上に配置できる、別のカメラ動画を保存します。",
+    "webcamDevice": "カメラ",
+    "webcamDefault": "システムの既定",
+    "webcamFallback": "カメラ {{n}}",
+    "webcamMissing": "選択したカメラ (未接続)",
+    "webcamError": "Web カメラを録画できませんでした。画面の録画には影響ありません。({{message}})",
+    "webcamDenied": "カメラへのアクセスが拒否されています。システム設定の「プライバシーとセキュリティ」>「カメラ」で Glintshot を許可してください。画面は Web カメラなしで録画されます。"
   },
   "hotkeys": {
     "title": "キーボードショートカット",

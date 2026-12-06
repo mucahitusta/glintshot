@@ -1,0 +1,180 @@
+{
+  "panels": {
+    "text": "텍스트",
+    "elements": "요소",
+    "transitions": "전환",
+    "effects": "효과"
+  },
+  "common": {
+    "noResults": "“{{query}}”와(과) 일치하는 항목이 없습니다."
+  },
+  "text": {
+    "helper": "재생 헤드 위치에 텍스트 레이어나 애니메이션 템플릿을 추가합니다. 카드 위에 마우스를 올리면 미리 볼 수 있고, 뷰어나 타임라인으로 끌어다 놓을 수도 있습니다.",
+    "addText": "텍스트 추가",
+    "heading": "제목",
+    "subheading": "부제목",
+    "body": "본문",
+    "headingText": "제목을 추가하세요",
+    "subheadingText": "부제목을 추가하세요",
+    "bodyText": "본문 텍스트를 조금 추가하세요",
+    "sample": "Aa",
+    "quickHint": "재생 헤드 위치에 {{name}} 추가",
+    "search": "템플릿 검색",
+    "addHint": "재생 헤드 위치에 “{{name}}” 추가 (뷰어나 타임라인으로 끌어다 놓아도 됩니다)",
+    "categories": {
+      "title": "제목",
+      "lowerThird": "하단 자막",
+      "callout": "콜아웃",
+      "social": "소셜",
+      "caption": "캡션"
+    }
+  },
+  "templates": {
+    "bigTitle": "큰 제목",
+    "titleSubtitle": "제목 + 부제목",
+    "minimalTitle": "미니멀",
+    "cinematicTitle": "시네마틱",
+    "lowerThird": "하단 자막",
+    "lowerThirdBoxed": "박스형 하단 자막",
+    "calloutArrow": "화살표 콜아웃",
+    "tag": "태그",
+    "quote": "인용문",
+    "chapterCard": "챕터 카드",
+    "endCard": "엔드 카드",
+    "stepBadge": "단계 배지",
+    "countdown": "카운트다운",
+    "captionBar": "캡션 바",
+    "highlightBox": "강조 상자",
+    "socialHandle": "소셜 아이디"
+  },
+  "elements": {
+    "helper": "도형, 스티커, 영역 효과입니다. 클릭하면 재생 헤드 위치에 추가되며, 뷰어에서 이동하고 크기를 조절할 수 있습니다.",
+    "shapes": "도형",
+    "stickers": "스티커",
+    "steps": "단계 번호",
+    "stepHint": "단계 번호 {{n}} 추가",
+    "regions": "영역 효과",
+    "regionsHelper": "상자 안의 아래에 있는 모든 것에 적용됩니다. 개인 정보를 가리거나 시선을 유도하세요.",
+    "addHint": "재생 헤드 위치에 “{{name}}” 추가",
+    "calloutText": "여기를 보세요",
+    "subscribeText": "구독",
+    "items": {
+      "rect": "사각형",
+      "roundedRect": "둥근 사각형",
+      "ellipse": "원",
+      "line": "선",
+      "arrow": "화살표",
+      "highlight": "강조 상자",
+      "callout": "말풍선",
+      "subscribe": "구독 버튼",
+      "region-blur": "흐림 영역",
+      "region-pixelate": "픽셀화 영역",
+      "region-spotlight": "스포트라이트",
+      "region-magnify": "돋보기"
+    }
+  },
+  "transitions": {
+    "helper": "선택한 클립의 시작 부분에 사용할 전환을 고르세요. 카드 위에 마우스를 올리면 미리 볼 수 있습니다.",
+    "duration": "길이",
+    "seconds": "{{value}}초",
+    "applyAll": "모든 컷에 {{name}} 적용",
+    "applyAllHint": "다른 클립 뒤에 이어지는 동영상 트랙의 모든 클립에 {{name}}을(를) 설정합니다",
+    "applyHint": "선택한 클립에 “{{name}}” 적용 (타임라인의 클립으로 끌어다 놓아도 됩니다)",
+    "selectFirst": "타임라인에서 클립을 하나 이상 선택한 다음 전환을 클릭하여 적용하세요.",
+    "noCuts": "동영상 트랙에 클립 사이의 컷이 아직 없습니다.",
+    "appliedAll_other": "{{name}}을(를) 컷 {{count}}개에 적용했습니다.",
+    "kinds": {
+      "crossfade": "크로스페이드",
+      "dipBlack": "검정으로 디졸브",
+      "dipWhite": "흰색으로 디졸브",
+      "slideLeft": "왼쪽으로 슬라이드",
+      "slideRight": "오른쪽으로 슬라이드",
+      "slideUp": "위로 슬라이드",
+      "slideDown": "아래로 슬라이드",
+      "wipeLeft": "왼쪽으로 와이프",
+      "wipeRight": "오른쪽으로 와이프",
+      "wipeUp": "위로 와이프",
+      "wipeDown": "아래로 와이프",
+      "zoomIn": "확대",
+      "zoomOut": "축소",
+      "blur": "흐림"
+    }
+  },
+  "effects": {
+    "helper": "선택한 클립에 효과와 룩을 추가합니다. 인스펙터에서 세부 조정하거나 제거할 수 있습니다.",
+    "search": "효과 검색",
+    "selectFirst": "효과를 추가하려면 동영상, 이미지, 텍스트 또는 도형 클립을 선택하세요.",
+    "added_other": "{{name}}을(를) 클립 {{count}}개에 추가했습니다.",
+    "addHint": "선택한 클립에 “{{name}}” 추가",
+    "looksTitle": "룩",
+    "effectsTitle": "효과",
+    "looks": {
+      "vivid": {
+        "name": "비비드",
+        "desc": "더 선명한 색상과 대비."
+      },
+      "blackWhite": {
+        "name": "흑백",
+        "desc": "약간의 대비를 더한 클래식 모노크롬."
+      },
+      "vintage": {
+        "name": "빈티지",
+        "desc": "따뜻한 세피아 톤과 어두운 모서리."
+      },
+      "cinematic": {
+        "name": "시네마틱",
+        "desc": "차분한 색상, 깊은 대비, 비네트."
+      },
+      "bright": {
+        "name": "밝게",
+        "desc": "색이 날아가지 않게 어두운 영상을 밝힙니다."
+      },
+      "dreamy": {
+        "name": "몽환",
+        "desc": "은은한 빛이 번지는 소프트 포커스."
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "흐림",
+        "desc": "클립 전체를 부드럽게 만듭니다."
+      },
+      "pixelate": {
+        "name": "픽셀화",
+        "desc": "클립을 큰 사각형 블록으로 바꿉니다."
+      },
+      "brightness": {
+        "name": "밝기",
+        "desc": "클립을 더 밝게 또는 어둡게 만듭니다."
+      },
+      "contrast": {
+        "name": "대비",
+        "desc": "밝은 부분과 어두운 부분의 차이를 키웁니다."
+      },
+      "saturation": {
+        "name": "채도",
+        "desc": "색을 더 진하게 또는 옅게 만듭니다."
+      },
+      "hue": {
+        "name": "색조 이동",
+        "desc": "모든 색을 색상환을 따라 회전시킵니다."
+      },
+      "grayscale": {
+        "name": "흑백",
+        "desc": "색을 제거합니다."
+      },
+      "sepia": {
+        "name": "세피아",
+        "desc": "오래된 사진 같은 따뜻한 갈색 톤."
+      },
+      "vignette": {
+        "name": "비네트",
+        "desc": "가장자리를 어둡게 하여 피사체를 돋보이게 합니다."
+      },
+      "invert": {
+        "name": "반전",
+        "desc": "모든 색을 반대 색으로 바꿉니다."
+      }
+    }
+  }
+}

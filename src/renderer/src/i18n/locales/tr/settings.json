@@ -1,9 +1,27 @@
 {
   "title": "Ayarlar",
-  "nav": { "general": "Genel", "capture": "Yakalama", "recording": "Kayıt", "hotkeys": "Kısayollar", "language": "Dil", "about": "Hakkında", "label": "Ayar bölümleri" },
+  "nav": {
+    "general": "Genel",
+    "capture": "Yakalama",
+    "recording": "Kayıt",
+    "hotkeys": "Kısayollar",
+    "language": "Dil",
+    "about": "Hakkında",
+    "label": "Ayar bölümleri"
+  },
   "general": {
-    "appearance": { "title": "Görünüm", "desc": "Glintshot'ın nasıl görüneceğini seçin.", "theme": "Tema", "system": "Sistem", "light": "Açık", "dark": "Koyu" },
-    "behavior": { "title": "Davranış", "desc": "Glintshot'ın nasıl başlayacağı ve sizi nasıl bilgilendireceği." },
+    "appearance": {
+      "title": "Görünüm",
+      "desc": "Glintshot'ın nasıl görüneceğini seçin.",
+      "theme": "Tema",
+      "system": "Sistem",
+      "light": "Açık",
+      "dark": "Koyu"
+    },
+    "behavior": {
+      "title": "Davranış",
+      "desc": "Glintshot'ın nasıl başlayacağı ve sizi nasıl bilgilendireceği."
+    },
     "launchAtStartup": "Açılışta başlat",
     "launchAtStartupDesc": "Oturum açtığınızda Glintshot'ı arka planda başlatın.",
     "notifications": "Bildirimleri göster",
@@ -12,7 +30,10 @@
     "soundDesc": "Yakalamadan sonra deklanşör sesi çalın."
   },
   "capture": {
-    "saving": { "title": "Kaydetme", "desc": "Ekran görüntülerinin nereye ve nasıl kaydedileceği." },
+    "saving": {
+      "title": "Kaydetme",
+      "desc": "Ekran görüntülerinin nereye ve nasıl kaydedileceği."
+    },
     "saveDir": "Kayıt klasörü",
     "fileName": "Dosya adı şablonu",
     "fileNameHint": "Eklemek için bir değişkene tıklayın.",
@@ -22,13 +43,28 @@
     "alwaysSave": "Her zaman diske kaydet",
     "alwaysSaveDesc": "Yalnızca panoya kopyalasanız bile bir dosya kopyası saklayın.",
     "tokens": {
-      "app": "Uygulama adı", "date": "Tarih", "time": "Saat", "yyyy": "Yıl", "MM": "Ay", "dd": "Gün",
-      "HH": "Saat (sa)", "mm": "Dakika", "ss": "Saniye", "mode": "Yakalama modu", "counter": "Sayaç"
+      "app": "Uygulama adı",
+      "date": "Tarih",
+      "time": "Saat",
+      "yyyy": "Yıl",
+      "MM": "Ay",
+      "dd": "Gün",
+      "HH": "Saat (sa)",
+      "mm": "Dakika",
+      "ss": "Saniye",
+      "mode": "Yakalama modu",
+      "counter": "Sayaç"
     }
   },
   "recording": {
-    "video": { "title": "Video", "desc": "Ekran kayıtlarının kalitesi ve çıktısı." },
-    "audio": { "title": "Ses ve imleç", "desc": "Ekranla birlikte nelerin kaydedileceği." },
+    "video": {
+      "title": "Video",
+      "desc": "Ekran kayıtlarının kalitesi ve çıktısı."
+    },
+    "audio": {
+      "title": "Ses ve imleç",
+      "desc": "Ekranla birlikte nelerin kaydedileceği."
+    },
     "fps": "Kare hızı",
     "fpsValue": "{{n}} kare/sn",
     "countdown": "Geri sayım",
@@ -45,7 +81,19 @@
     "systemAudioDesc": "Bilgisayarınızın çaldığı sesi yakalayın.",
     "systemAudioLinux": "Linux'ta, masaüstü ortamınıza ve ses sunucunuza bağlı olarak sistem sesi kullanılamayabilir.",
     "showCursor": "Fare imlecini göster",
-    "showCursorDesc": "İşaretçiyi kayıtlara dahil edin."
+    "showCursorDesc": "İşaretçiyi kayıtlara dahil edin.",
+    "webcamCard": {
+      "title": "Webcam",
+      "desc": "Ekranın yanında kameranızı da kaydedin; kayıt dosyasının yanına ayrı bir dosya olarak kaydedilir."
+    },
+    "webcam": "Webcam kaydet",
+    "webcamDesc": "Video düzenleyicide ekran kaydının üzerine yerleştirebileceğiniz ayrı bir kamera videosu kaydeder.",
+    "webcamDevice": "Kamera",
+    "webcamDefault": "Sistem varsayılanı",
+    "webcamFallback": "Kamera {{n}}",
+    "webcamMissing": "Seçili kamera (bağlı değil)",
+    "webcamError": "Webcam kaydedilemedi. Ekran kaydı etkilenmez. ({{message}})",
+    "webcamDenied": "Kamera erişimi reddedildi. Sistem Ayarları'nda Gizlilik ve Güvenlik > Kamera altında Glintshot'a izin verin. Ekran, webcam olmadan kaydedilir."
   },
   "hotkeys": {
     "title": "Klavye kısayolları",
@@ -64,7 +112,10 @@
       "needModifier": "En az bir değiştirici tuş ekleyin (Ctrl, Alt, Shift veya ⌘)."
     }
   },
-  "language": { "title": "Dil", "desc": "Arayüz dilini seçin." },
+  "language": {
+    "title": "Dil",
+    "desc": "Arayüz dilini seçin."
+  },
   "about": {
     "title": "Glintshot hakkında",
     "desc": "Açık kaynaklı ekran görüntüsü, ekran kaydı ve video düzenleme.",
@@ -74,6 +125,14 @@
     "source": "Kaynak kod",
     "github": "GitHub'da görüntüle",
     "platform": "Platform",
-    "reset": { "title": "Tüm ayarları sıfırla", "desc": "Kısayollar dahil tüm ayarları varsayılan değerlerine döndürür. Kitaplığınız etkilenmez.", "button": "Tüm ayarları sıfırla", "confirmTitle": "Tüm ayarlar sıfırlansın mı?", "confirmMessage": "Tüm tercihler varsayılana dönecek. Bu işlem geri alınamaz.", "confirm": "Sıfırla", "done": "Ayarlar sıfırlandı" }
+    "reset": {
+      "title": "Tüm ayarları sıfırla",
+      "desc": "Kısayollar dahil tüm ayarları varsayılan değerlerine döndürür. Kitaplığınız etkilenmez.",
+      "button": "Tüm ayarları sıfırla",
+      "confirmTitle": "Tüm ayarlar sıfırlansın mı?",
+      "confirmMessage": "Tüm tercihler varsayılana dönecek. Bu işlem geri alınamaz.",
+      "confirm": "Sıfırla",
+      "done": "Ayarlar sıfırlandı"
+    }
   }
 }

@@ -7,3 +7,4 @@ dist/
 coverage/
 *.tsbuildinfo
 FINAL.md
+FINAL-*.md

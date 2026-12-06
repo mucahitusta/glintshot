@@ -1,0 +1,91 @@
+{
+  "lanes": "时间轴轨道",
+  "ruler": "时间标尺 — 点击或拖动以移动播放头，按住 Shift 可吸附",
+  "playhead": "播放头",
+  "tracks_other": "{{count}} 条轨道",
+  "emptyHint": "将媒体拖放到此处，或从工具栏添加轨道",
+  "keyframe": "关键帧（{{props}}）— 拖动以移动，按 Delete 删除",
+  "hasKeyframes": "含关键帧",
+  "hasEffects": "含效果",
+  "muted": "音频已静音",
+  "fadeIn": "拖动以设置淡入",
+  "fadeOut": "拖动以设置淡出",
+  "transitionIn": "入场转场：{{kind}}",
+  "transitionOut": "出场转场：{{kind}}",
+  "type": {
+    "video": "视频",
+    "image": "图片",
+    "audio": "音频",
+    "text": "文字",
+    "shape": "形状",
+    "region": "区域效果",
+    "subtitle": "字幕"
+  },
+  "trackKind": {
+    "video": "视频轨道",
+    "overlay": "叠加轨道",
+    "audio": "音频轨道",
+    "subtitle": "字幕轨道"
+  },
+  "toolbar": {
+    "label": "时间轴工具",
+    "split": "在播放头处分割 (S)",
+    "delete": "删除 (Del)",
+    "rippleDelete": "波纹删除 (Shift+Del)",
+    "snapping": "吸附（按住 Alt 可临时关闭）",
+    "addTrack": "添加轨道",
+    "time": "播放头时间 / 总时长",
+    "zoom": "时间轴缩放",
+    "zoomIn": "放大 (+)",
+    "zoomOut": "缩小 (−)",
+    "fit": "适应整个项目"
+  },
+  "track": {
+    "name": "轨道名称",
+    "rename": "{{name}} — 双击以重命名",
+    "renameHint": "双击以重命名",
+    "reorder": "调整 {{name}} 的顺序（拖动，或按 Alt+方向键）",
+    "dragHint": "拖动以调整顺序",
+    "hide": "隐藏轨道",
+    "show": "显示轨道",
+    "lock": "锁定轨道",
+    "unlock": "解锁轨道",
+    "mute": "轨道静音",
+    "unmute": "取消轨道静音",
+    "solo": "独奏",
+    "volume": "轨道音量",
+    "volumeValue": "轨道音量：{{value}}%",
+    "delete": "删除轨道",
+    "deleteTitle": "删除“{{name}}”？",
+    "deleteMessage_other": "此轨道包含 {{count}} 个片段，它们将随轨道一起删除。"
+  },
+  "marker": {
+    "aria": "标记 {{name}}",
+    "hint": "点击以跳转，拖动以移动，双击以重命名",
+    "name": "标记名称",
+    "unnamed": "标记"
+  },
+  "camera": {
+    "row": "镜头",
+    "keyframe": "镜头关键帧（{{props}}）— 拖动以移动，按 Delete 删除"
+  },
+  "menu": {
+    "clipLabel": "片段操作",
+    "laneLabel": "轨道操作",
+    "markerLabel": "标记操作",
+    "split": "在播放头处分割",
+    "cut": "剪切",
+    "copy": "复制",
+    "paste": "粘贴",
+    "pasteHere": "粘贴到此处",
+    "duplicate": "创建副本",
+    "delete": "删除",
+    "rippleDelete": "波纹删除",
+    "speed": "速度 {{speed}}×",
+    "muteClip": "片段音频静音",
+    "addMarker": "在此处添加标记",
+    "goToMarker": "跳转到标记",
+    "renameMarker": "重命名标记",
+    "deleteMarker": "删除标记"
+  }
+}

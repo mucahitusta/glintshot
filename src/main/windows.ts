@@ -70,15 +70,19 @@ export function openEditorWindow(): BrowserWindow {
   return win
 }
 
-let videoWindow: BrowserWindow | null = null
+/**
+ * Open a new multi-track video editor window (one per document). Its document is pulled with `comp:load`.
+ * New windows cascade from the focused editor window.
+ */
 export function openVideoWindow(): BrowserWindow {
-  if (videoWindow && !videoWindow.isDestroyed()) {
-    videoWindow.webContents.reload()
-    videoWindow.show(); videoWindow.focus()
-    return videoWindow
+  const last = BrowserWindow.getFocusedWindow()
+  const win = createWindow('/video', { width: 1360, height: 860, minWidth: 1000, minHeight: 640, title: 'Glintshot Video Editor' })
+  const cascade = last && !last.isDestroyed() && last.webContents.getURL().includes('#/video')
+  if (cascade) {
+    const [x, y] = last.getPosition()
+    win.setPosition(x + 32, y + 32)
   }
-  videoWindow = createWindow('/video', { width: 1360, height: 860, minWidth: 1000, minHeight: 640, title: 'Glintshot Video Editor' })
-  videoWindow.once('ready-to-show', () => { videoWindow?.show(); videoWindow?.focus() })
-  videoWindow.on('closed', () => { videoWindow = null })
-  return videoWindow
+  // A timeline editor needs the room: the first editor window opens maximized, extra ones cascade.
+  win.once('ready-to-show', () => { if (!cascade) win.maximize(); win.show(); win.focus() })
+  return win
 }

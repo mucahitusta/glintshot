@@ -1,188 +1,135 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { useTranslation } from 'react-i18next'
-import type { Rect } from '@shared/types'
-import { outputDurationMs } from '@shared/video/filtergraph'
-import { moveRect, resizeRect, type RectHandle } from '@shared/video/timeline'
-import { player, usePlayer } from './player'
-import { drawFrame, textBoundsNorm } from './render'
-import { newGestureKey, useEditor, type Selection } from './store'
-import s from './video.module.css'
+// The preview viewer: canvas (fit or 100%, devicePixelRatio aware) over a checkerboard, the selection overlay and the
+// transport bar. Assets dragged from the media panel or files dropped from the OS are added at the playhead.
+import { memo, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { evaluate } from '@shared/comp/evaluate'
+import { layerBox } from './compositor'
+import { addAssetsToTimeline, ASSET_DRAG_TYPE, dropFiles } from './document'
+import { CanvasOverlay } from './CanvasOverlay'
+import { preview } from './preview'
+import { useEditor } from './store'
+import { Transport, type ViewerZoom } from './Transport'
+import s from './editor.module.css'
 
-const HANDLES: RectHandle[] = ['nw', 'n', 'ne', 'e', 'se', 's', 'sw', 'w']
 
-interface Drag { mode: 'move' | RectHandle; startX: number; startY: number; rect: Rect; key: string }
+const MARGIN = 24
 
-function selectedRect(sel: Selection | null): Rect | null {
-  const p = useEditor.getState().project
-  if (!sel || !p) return null
-  if (sel.kind === 'blur') return p.blurs.find((b) => b.id === sel.id)?.rect ?? null
-  if (sel.kind === 'zoom') return p.zooms.find((z) => z.id === sel.id)?.rect ?? null
-  if (sel.kind === 'text') {
-    const t = p.texts.find((x) => x.id === sel.id)
-    return t ? textBoundsNorm(t, p) : null
-  }
-  return null
+function useElementSize(ref: React.RefObject<HTMLElement | null>): { w: number; h: number } {
+  const [size, setSize] = useState({ w: 0, h: 0 })
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const ro = new ResizeObserver(() => setSize({ w: el.clientWidth, h: el.clientHeight }))
+    ro.observe(el)
+    setSize({ w: el.clientWidth, h: el.clientHeight })
+    return () => ro.disconnect()
+  }, [ref])
+  return size
 }
 
-export function Viewer({ fileUrl }: { fileUrl: string }): React.JSX.Element {
-  const { t } = useTranslation('video')
-  const project = useEditor((st) => st.project)
-  const selection = useEditor((st) => st.selection)
-  const playing = usePlayer((st) => st.playing)
-  const videoRef = useRef<HTMLVideoElement>(null)
-  const canvasRef = useRef<HTMLCanvasElement>(null)
-  const wrapRef = useRef<HTMLDivElement>(null)
-  const stageRef = useRef<HTMLDivElement>(null)
-  const [fit, setFit] = useState({ w: 0, h: 0 })
-  const drag = useRef<Drag | null>(null)
+const isDropPayload = (e: React.DragEvent): boolean => e.dataTransfer.types.includes(ASSET_DRAG_TYPE) || e.dataTransfer.types.includes('Files')
 
-  const aspect = project ? project.width / project.height : 16 / 9
-  const editingRect = !playing && (selection?.kind === 'blur' || selection?.kind === 'zoom')
-
-  useEffect(() => {
-    const v = videoRef.current
-    if (!v) return
-    return player.attach(v)
-  }, [fileUrl])
-
-  useLayoutEffect(() => {
-    const el = wrapRef.current
-    if (!el) return
-    const measure = (): void => {
-      const cw = el.clientWidth - 32
-      const ch = el.clientHeight - 32
-      if (cw <= 0 || ch <= 0) return
-      const w = Math.min(cw, ch * aspect)
-      setFit({ w: Math.floor(w), h: Math.floor(w / aspect) })
-    }
-    measure()
-    const ro = new ResizeObserver(measure)
-    ro.observe(el)
-    return () => ro.disconnect()
-  }, [aspect])
-
-  // canvas backing store follows the displayed size (capped at the source width)
-  useLayoutEffect(() => {
-    const c = canvasRef.current
-    if (!c || !project || fit.w === 0) return
-    const dpr = window.devicePixelRatio || 1
-    const w = Math.max(2, Math.min(Math.round(fit.w * dpr), project.width))
-    c.width = w
-    c.height = Math.max(2, Math.round(w / aspect))
-    player.requestDraw()
-  }, [fit, project, aspect])
-
-  useEffect(() => {
-    return player.onDraw(() => {
-      const c = canvasRef.current
-      const v = videoRef.current
-      const st = useEditor.getState()
-      const ctx = c?.getContext('2d')
-      if (!c || !v || !ctx || !st.project) return
-      const pl = usePlayer.getState()
-      const sel = st.selection
-      const zoomOn = pl.playing || !(sel?.kind === 'blur' || sel?.kind === 'zoom')
-      drawFrame(ctx, c.width, c.height, {
-        video: v, project: st.project, srcMs: player.currentSrc(), outMs: pl.outMs, outDurMs: outputDurationMs(st.project), zoom: zoomOn
-      })
-    })
-  }, [])
-
-  useEffect(() => { player.requestDraw() }, [project, selection, playing])
-
-  const stageSize = (): { w: number; h: number } => {
-    const r = stageRef.current?.getBoundingClientRect()
-    return { w: r?.width || 1, h: r?.height || 1 }
-  }
-
-  const onDown = (e: React.PointerEvent, mode: Drag['mode']): void => {
-    const rect = selectedRect(useEditor.getState().selection)
-    if (!rect || e.button !== 0) return
-    e.stopPropagation()
-    e.preventDefault()
-    ;(e.currentTarget as HTMLElement).setPointerCapture(e.pointerId)
-    drag.current = { mode, startX: e.clientX, startY: e.clientY, rect, key: newGestureKey('rect') }
-  }
-
-  const onMove = (e: React.PointerEvent): void => {
-    const d = drag.current
-    const sel = useEditor.getState().selection
-    if (!d || !sel) return
-    const size = stageSize()
-    const dx = (e.clientX - d.startX) / size.w
-    const dy = (e.clientY - d.startY) / size.h
-    const upd = useEditor.getState().update
-    if (sel.kind === 'text') {
-      upd((p) => ({
-        ...p,
-        texts: p.texts.map((x) => (x.id === sel.id
-          ? { ...x, x: Math.min(Math.max(d.rect.x + dx, 0), 1 - 0.02), y: Math.min(Math.max(d.rect.y + dy, 0), 1 - 0.02) }
-          : x))
-      }), d.key)
+/** Select the topmost layer under the pointer (or clear the selection). */
+function pickLayer(e: React.PointerEvent<HTMLCanvasElement>, k: number): void {
+  if (e.button !== 0) return
+  const st = useEditor.getState()
+  const r = e.currentTarget.getBoundingClientRect()
+  const px = (e.clientX - r.left) / k
+  const py = (e.clientY - r.top) / k
+  const comp = st.comp
+  const frame = evaluate(comp, st.playhead, { soloAware: true })
+  for (let i = frame.layers.length - 1; i >= 0; i--) {
+    const l = frame.layers[i]
+    const track = comp.tracks.find((tr) => tr.id === l.trackId)
+    if (!track || track.locked) continue
+    const a = l.kind === 'video' || l.kind === 'image' ? comp.assets[l.assetId] : undefined
+    const box = layerBox(frame, l, comp.width, comp.height, a ? { width: a.width, height: a.height } : null)
+    if (!box) continue
+    const rad = (-box.rotation * Math.PI) / 180
+    const dx = px - box.cx
+    const dy = py - box.cy
+    const lx = dx * Math.cos(rad) - dy * Math.sin(rad)
+    const ly = dx * Math.sin(rad) + dy * Math.cos(rad)
+    if (Math.abs(lx) <= box.w / 2 && Math.abs(ly) <= box.h / 2) {
+      st.select([l.clipId], e.shiftKey ? 'toggle' : 'replace')
       return
     }
-    const next = d.mode === 'move' ? moveRect(d.rect, dx, dy) : resizeRect(d.rect, d.mode, dx, dy, sel.kind === 'zoom' ? 0.05 : 0.02)
-    if (sel.kind === 'blur') upd((p) => ({ ...p, blurs: p.blurs.map((b) => (b.id === sel.id ? { ...b, rect: next } : b)) }), d.key)
-    else upd((p) => ({ ...p, zooms: p.zooms.map((z) => (z.id === sel.id ? { ...z, rect: next } : z)) }), d.key)
   }
+  st.clearSelection()
+}
 
-  const onUp = (e: React.PointerEvent): void => {
-    if (!drag.current) return
-    drag.current = null
-    ;(e.currentTarget as HTMLElement).releasePointerCapture?.(e.pointerId)
-    useEditor.getState().endGesture()
-  }
+function ViewerImpl(): React.JSX.Element {
+  const compW = useEditor((st) => st.comp.width)
+  const compH = useEditor((st) => st.comp.height)
+  const [zoom, setZoom] = useState<ViewerZoom>('fit')
+  const [dropping, setDropping] = useState(false)
+  const stageRef = useRef<HTMLDivElement>(null)
+  const viewportRef = useRef<HTMLDivElement>(null)
+  const canvasRef = useRef<HTMLCanvasElement>(null)
+  const area = useElementSize(viewportRef)
+  const [dpr, setDpr] = useState(() => window.devicePixelRatio || 1)
 
-  const onStageDown = useCallback((e: React.PointerEvent): void => {
-    const st = useEditor.getState()
-    const p = st.project
-    if (!p || e.button !== 0) return
-    const r = stageRef.current?.getBoundingClientRect()
-    if (!r) return
-    const nx = (e.clientX - r.left) / r.width
-    const ny = (e.clientY - r.top) / r.height
-    const src = player.currentSrc()
-    const inside = (b: Rect): boolean => nx >= b.x && nx <= b.x + b.width && ny >= b.y && ny <= b.y + b.height
-    const live = (a: { start: number; end: number }): boolean => src >= a.start && src <= a.end
-    const tx = [...p.texts].reverse().find((x) => live(x) && inside(textBoundsNorm(x, p)))
-    if (tx) { st.select({ kind: 'text', id: tx.id }); return }
-    const bl = [...p.blurs].reverse().find((x) => live(x) && inside(x.rect))
-    if (bl) { st.select({ kind: 'blur', id: bl.id }); return }
-    const zm = [...p.zooms].reverse().find((x) => live(x) && inside(x.rect))
-    if (zm && !usePlayer.getState().playing) { st.select({ kind: 'zoom', id: zm.id }); return }
-    st.select(null)
+  // layout effect so the canvas is attached before it is sized below
+  useLayoutEffect(() => {
+    const canvas = canvasRef.current
+    return canvas ? preview.attach(canvas) : undefined
   }, [])
 
-  const box = (() => {
-    if (!selection || !project) return null
-    const r = selectedRect(selection)
-    return r ? { rect: r, text: selection.kind === 'text' } : null
-  })()
+  useEffect(() => {
+    const mq = window.matchMedia(`(resolution: ${dpr}dppx)`)
+    const onChange = (): void => setDpr(window.devicePixelRatio || 1)
+    mq.addEventListener('change', onChange)
+    return () => mq.removeEventListener('change', onChange)
+  }, [dpr])
+
+  // CSS px per composition px
+  const k = zoom === 'fit'
+    ? Math.max(0.01, Math.min((area.w - MARGIN * 2) / compW, (area.h - MARGIN * 2) / compH))
+    : 1 / dpr
+  const cssW = Math.max(1, Math.round(compW * k))
+  const cssH = Math.max(1, Math.round(compH * k))
+  const left = Math.max(MARGIN, (area.w - cssW) / 2)
+  const top = Math.max(MARGIN, (area.h - cssH) / 2)
+
+  useLayoutEffect(() => {
+    preview.setCanvasSize(cssW * dpr, cssH * dpr)
+  }, [cssW, cssH, dpr])
+
+  const fullscreen = useCallback((): void => {
+    const el = stageRef.current
+    if (!el) return
+    if (document.fullscreenElement) void document.exitFullscreen()
+    else void el.requestFullscreen().catch(() => undefined)
+  }, [])
+
+  const onDrop = (e: React.DragEvent): void => {
+    setDropping(false)
+    if (!isDropPayload(e)) return
+    e.preventDefault()
+    e.stopPropagation()
+    const assetId = e.dataTransfer.getData(ASSET_DRAG_TYPE)
+    if (assetId) addAssetsToTimeline([assetId])
+    else if (e.dataTransfer.files.length) void dropFiles(e.dataTransfer.files, { place: true })
+  }
 
   return (
-    <div ref={wrapRef} className={s.viewerWrap}>
-      <video
-        ref={videoRef} src={fileUrl} preload="auto" playsInline className={s.hiddenVideo}
-        onError={() => player.requestDraw()}
-      />
-      <div ref={stageRef} className={s.stage} style={{ width: fit.w, height: fit.h }} onPointerDown={onStageDown}>
-        <canvas ref={canvasRef} className={s.canvas} />
-        {box && (
-          <div
-            className={`${s.box} ${box.text ? s.boxText : ''}`}
-            style={{ left: `${box.rect.x * 100}%`, top: `${box.rect.y * 100}%`, width: `${box.rect.width * 100}%`, height: `${box.rect.height * 100}%` }}
-            onPointerDown={(e) => onDown(e, 'move')} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}
-          >
-            {!box.text && HANDLES.map((h) => (
-              <span
-                key={h} className={`${s.handle} ${s[`h_${h}`]}`}
-                onPointerDown={(e) => onDown(e, h)} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}
-              />
-            ))}
-          </div>
-        )}
-        {editingRect && <span className={s.editBadge}>{t('viewer.editingView')}</span>}
+    <div ref={stageRef} className={s.stage}>
+      <div
+        ref={viewportRef}
+        className={`${s.viewport} ${zoom === 'actual' ? s.viewportScroll : ''} ${dropping ? s.viewportDrop : ''}`}
+        onDragOver={(e) => { if (isDropPayload(e)) { e.preventDefault(); e.dataTransfer.dropEffect = 'copy'; setDropping(true) } }}
+        onDragLeave={() => setDropping(false)}
+        onDrop={onDrop}
+        onPointerDown={(e) => { if (e.target === e.currentTarget) useEditor.getState().clearSelection() }}
+      >
+        <div className={s.canvasHolder} style={{ left, top, width: cssW, height: cssH }}>
+          <canvas ref={canvasRef} className={s.canvas} onPointerDown={(e) => pickLayer(e, k)} />
+          <CanvasOverlay k={k} />
+        </div>
+        {zoom === 'actual' && <div style={{ width: left + cssW + MARGIN, height: top + cssH + MARGIN }} aria-hidden="true" />}
       </div>
+      <Transport zoom={zoom} onZoom={setZoom} onFullscreen={fullscreen} />
     </div>
   )
 }
+
+export const Viewer = memo(ViewerImpl)

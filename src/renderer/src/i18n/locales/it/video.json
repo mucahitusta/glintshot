@@ -1,117 +1,159 @@
 {
-  "loading": "Caricamento del video…",
-  "empty": {
-    "title": "Apri un video per iniziare a modificare",
-    "description": "Trascina qui un file video o sceglilo dal computer. Taglia, accelera, ingrandisci, sfoca e aggiungi testo.",
-    "open": "Apri video…"
-  },
-  "errors": {
-    "load": "Impossibile caricare il video.",
-    "open": "Impossibile aprire il file."
-  },
-  "actions": {
+  "loading": "Caricamento del progetto…",
+  "top": {
+    "projectName": "Nome del progetto",
+    "unsaved": "Modifiche non salvate",
     "undo": "Annulla",
     "redo": "Ripeti",
-    "export": "Esporta"
-  },
-  "viewer": {
-    "editingView": "Vista di modifica (anteprima zoom disattivata)"
-  },
-  "controls": {
-    "start": "Vai all’inizio",
-    "prevFrame": "Fotogramma precedente",
-    "play": "Riproduci",
-    "pause": "Pausa",
-    "nextFrame": "Fotogramma successivo",
-    "end": "Vai alla fine",
-    "loop": "Ripeti in loop",
-    "mute": "Disattiva audio",
-    "unmute": "Attiva audio"
-  },
-  "timeline": {
-    "toolbar": "Strumenti della timeline",
-    "zoom": "Zoom",
-    "fit": "Adatta la timeline alla finestra"
-  },
-  "tools": {
-    "split": "Dividi alla testina",
-    "delete": "Elimina",
-    "zoom": "Aggiungi zoom",
-    "blur": "Aggiungi sfocatura",
-    "pixelate": "Aggiungi pixelatura",
-    "text": "Aggiungi testo"
-  },
-  "tracks": {
-    "video": "Video",
-    "zoom": "Zoom",
-    "blur": "Sfocatura",
-    "text": "Testo",
-    "blurLabel": "Sfocatura",
-    "pixelateLabel": "Pixelatura",
-    "textLabel": "Testo"
+    "save": "Salva",
+    "export": "Esporta",
+    "recovered": "Questo progetto è stato ripristinato da un salvataggio automatico dopo la chiusura imprevista di Glintshot.",
+    "dismiss": "Chiudi"
   },
   "toast": {
-    "cannotSplit": "Posiziona la testina all’interno di una clip, ad almeno 0,1 s dai bordi, per dividerla.",
-    "cannotDeleteLast": "Un video richiede almeno una clip, quindi l’ultima non può essere eliminata."
+    "saved": "Progetto salvato"
   },
-  "defaults": {
-    "text": "Il tuo testo"
+  "errors": {
+    "load": "Impossibile caricare il progetto.",
+    "loadWithReason": "Impossibile aprire il progetto: {{message}}",
+    "open": "Impossibile aprire quel file.",
+    "save": "Impossibile salvare il progetto.",
+    "import": "Impossibile importare quei file.",
+    "unsupported": "Nessuno di quei file può essere usato in un video."
+  },
+  "panels": {
+    "label": "Pannelli",
+    "media": "Media"
+  },
+  "media": {
+    "import": "Importa media",
+    "dropHint": "Trascina qui video, immagini o musica",
+    "empty": "I file importati appaiono qui. Trascinane uno sul visualizzatore o fai doppio clic per aggiungerlo alla testina.",
+    "addHint": "{{name}} — trascina sul visualizzatore o fai doppio clic per aggiungere",
+    "webcamTrack": "Webcam"
+  },
+  "empty": {
+    "title": "Trascina qui video, immagini o musica",
+    "description": "Tutto ciò che trascini viene posizionato sulla timeline. Puoi anche importare file o aprire un progetto salvato.",
+    "import": "Importa media",
+    "openProject": "Apri progetto",
+    "recent": "Progetti recenti"
+  },
+  "viewer": {
+    "zoom": "Zoom del visualizzatore",
+    "fit": "Adatta"
+  },
+  "transport": {
+    "start": "Vai all'inizio",
+    "end": "Vai alla fine",
+    "prevFrame": "Fotogramma precedente",
+    "nextFrame": "Fotogramma successivo",
+    "play": "Riproduci",
+    "pause": "Pausa",
+    "loop": "Riproduzione in loop",
+    "mute": "Disattiva audio anteprima",
+    "unmute": "Riattiva audio anteprima",
+    "volume": "Volume anteprima",
+    "fullscreen": "Anteprima a schermo intero"
   },
   "inspector": {
     "title": "Ispettore",
-    "nothingSelected": "Seleziona una clip o un effetto sulla timeline per modificarne le proprietà.",
-    "segment": "Clip",
+    "empty": "Seleziona una clip per modificarne le proprietà.",
+    "multiple": "{{count}} clip selezionate",
+    "clip": "Clip",
+    "name": "Nome",
+    "start": "Inizio",
+    "duration": "Durata",
     "speed": "Velocità",
-    "sourceIn": "Ingresso (sorgente, s)",
-    "sourceOut": "Uscita (sorgente, s)",
-    "segmentLength": "Durata sulla timeline: {{time}}",
-    "blur": "Sfocatura",
-    "pixelate": "Pixelatura",
-    "kind": "Tipo",
-    "kindBlur": "Sfocatura",
-    "kindPixelate": "Pixelatura",
-    "strength": "Intensità",
-    "zoom": "Zoom",
-    "zoomLevel": "Livello di zoom: {{level}}×. Ridimensiona il riquadro nell’anteprima per modificarlo.",
-    "ease": "Attenuazione in entrata / uscita",
+    "volume": "Volume",
+    "x": "Posizione X",
+    "y": "Posizione Y",
+    "scale": "Scala",
+    "rotation": "Rotazione",
+    "opacity": "Opacità"
+  },
+  "clipType": {
+    "video": "Video",
+    "image": "Immagine",
+    "audio": "Audio",
     "text": "Testo",
-    "content": "Contenuto",
-    "fontSize": "Dimensione carattere",
-    "color": "Colore del testo",
-    "background": "Riquadro di sfondo",
-    "backgroundColor": "Colore di sfondo",
-    "start": "Inizio (s)",
-    "end": "Fine (s)",
-    "inCut": "Questo effetto si trova interamente in una parte rimossa del video.",
-    "timesHint": "I tempi seguono la timeline di output.",
-    "project": "Progetto",
-    "fadeIn": "Dissolvenza in entrata",
-    "fadeOut": "Dissolvenza in uscita",
-    "muteAudio": "Disattiva audio",
-    "info": "Sorgente: {{w}}×{{h}} a {{fps}} fps"
+    "shape": "Forma",
+    "region": "Effetto area",
+    "subtitle": "Sottotitolo"
+  },
+  "timeline": {
+    "label": "Timeline",
+    "zoomIn": "Ingrandisci",
+    "zoomOut": "Riduci",
+    "snapping": "Aggancio",
+    "resize": "Trascina per ridimensionare la timeline"
   },
   "export": {
     "title": "Esporta video",
     "format": "Formato",
     "resolution": "Risoluzione",
+    "source": "Dimensione del progetto ({{value}})",
     "fps": "Frequenza fotogrammi",
     "quality": "Qualità",
-    "qualityHigh": "Alta",
-    "qualitySmall": "File piccolo",
-    "source": "Sorgente ({{value}})",
-    "summary": "Durata output: {{seconds}} s",
-    "start": "Esporta…",
-    "cancel": "Annulla esportazione",
+    "qualitySmall": "File più piccolo",
+    "qualityHigh": "Qualità massima",
+    "range": "Intervallo",
+    "rangeAll": "Tutto",
+    "rangeSelection": "Selezione",
+    "rangeMarkers": "Tra i marcatori",
+    "rangeCustom": "Personalizzato",
+    "rangeStart": "Da",
+    "rangeEnd": "A",
+    "summary": "{{size}} · {{duration}}",
+    "start": "Esporta",
     "close": "Chiudi",
-    "done": "Fatto",
+    "cancel": "Annulla esportazione",
+    "progress": "Avanzamento esportazione",
+    "frames": "Fotogramma {{done}} di {{total}}",
+    "speed": "{{fps}} fps",
+    "eta": "Tempo rimanente: {{time}}",
+    "preparing": "stima del tempo…",
+    "failed": "Esportazione non riuscita: {{message}}",
+    "complete": "Esportazione completata",
     "reveal": "Mostra nella cartella",
     "openFile": "Apri",
-    "progress": "Avanzamento esportazione",
-    "eta": "Circa {{time}} rimanenti",
-    "preparing": "Preparazione…",
-    "complete": "Esportazione completata",
-    "failed": "Esportazione non riuscita: {{message}}",
-    "notInLibrary": "Il file esportato non è stato trovato nella libreria.",
+    "done": "Fine",
+    "notInLibrary": "Impossibile trovare il file esportato nella libreria.",
     "openFailed": "Impossibile aprire il file esportato."
+  },
+  "close": {
+    "title": "Salvare le modifiche?",
+    "message": "“{{name}}” contiene modifiche non salvate. Salvarle prima di chiudere?",
+    "save": "Salva",
+    "dontSave": "Non salvare",
+    "cancel": "Annulla"
+  },
+  "shortcuts": {
+    "playPause": "Riproduci / pausa",
+    "shuttleBack": "Salta indietro",
+    "stop": "Stop",
+    "shuttleForward": "Riproduci / più veloce",
+    "prevFrame": "Fotogramma precedente",
+    "nextFrame": "Fotogramma successivo",
+    "back1s": "Indietro di 1 secondo",
+    "forward1s": "Avanti di 1 secondo",
+    "start": "Vai all'inizio",
+    "end": "Vai alla fine",
+    "undo": "Annulla",
+    "redo": "Ripeti",
+    "save": "Salva",
+    "saveAs": "Salva con nome",
+    "export": "Esporta",
+    "delete": "Elimina",
+    "rippleDelete": "Elimina e chiudi spazio",
+    "split": "Dividi alla testina",
+    "copy": "Copia",
+    "paste": "Incolla",
+    "duplicate": "Duplica",
+    "selectAll": "Seleziona tutto",
+    "marker": "Aggiungi marcatore",
+    "deselect": "Deseleziona",
+    "zoomIn": "Ingrandisci timeline",
+    "zoomOut": "Riduci timeline"
   }
 }

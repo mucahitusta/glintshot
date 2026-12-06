@@ -1,0 +1,93 @@
+{
+  "lanes": "Zeitleistenspuren",
+  "ruler": "Zeitlineal — klicken oder ziehen, um die Abspielposition zu verschieben, mit gedrückter Umschalttaste einrasten",
+  "playhead": "Abspielposition",
+  "tracks_one": "{{count}} Spur",
+  "tracks_other": "{{count}} Spuren",
+  "emptyHint": "Medien hier ablegen oder in der Werkzeugleiste eine Spur hinzufügen",
+  "keyframe": "Keyframe ({{props}}) — zum Verschieben ziehen, zum Entfernen Entf drücken",
+  "hasKeyframes": "Hat Keyframes",
+  "hasEffects": "Hat Effekte",
+  "muted": "Ton stummgeschaltet",
+  "fadeIn": "Ziehen, um das Einblenden festzulegen",
+  "fadeOut": "Ziehen, um das Ausblenden festzulegen",
+  "transitionIn": "Einblendübergang: {{kind}}",
+  "transitionOut": "Ausblendübergang: {{kind}}",
+  "type": {
+    "video": "Video",
+    "image": "Bild",
+    "audio": "Audio",
+    "text": "Text",
+    "shape": "Form",
+    "region": "Bereichseffekt",
+    "subtitle": "Untertitel"
+  },
+  "trackKind": {
+    "video": "Videospur",
+    "overlay": "Overlay-Spur",
+    "audio": "Audiospur",
+    "subtitle": "Untertitelspur"
+  },
+  "toolbar": {
+    "label": "Zeitleisten-Werkzeuge",
+    "split": "An Abspielposition teilen (S)",
+    "delete": "Löschen (Del)",
+    "rippleDelete": "Löschen mit Lückenschluss (Shift+Del)",
+    "snapping": "Einrasten (Alt gedrückt halten zum Umgehen)",
+    "addTrack": "Spur hinzufügen",
+    "time": "Zeit der Abspielposition / Dauer",
+    "zoom": "Zeitleisten-Zoom",
+    "zoomIn": "Vergrößern (+)",
+    "zoomOut": "Verkleinern (−)",
+    "fit": "Gesamtes Projekt einpassen"
+  },
+  "track": {
+    "name": "Spurname",
+    "rename": "{{name}} — zum Umbenennen doppelklicken",
+    "renameHint": "Zum Umbenennen doppelklicken",
+    "reorder": "{{name}} neu anordnen (ziehen oder Alt+Pfeiltasten)",
+    "dragHint": "zum Neuanordnen ziehen",
+    "hide": "Spur ausblenden",
+    "show": "Spur einblenden",
+    "lock": "Spur sperren",
+    "unlock": "Spur entsperren",
+    "mute": "Spur stummschalten",
+    "unmute": "Spur-Ton einschalten",
+    "solo": "Solo",
+    "volume": "Spurlautstärke",
+    "volumeValue": "Spurlautstärke: {{value}} %",
+    "delete": "Spur löschen",
+    "deleteTitle": "„{{name}}“ löschen?",
+    "deleteMessage_one": "Diese Spur enthält {{count}} Clip. Er wird mit der Spur gelöscht.",
+    "deleteMessage_other": "Diese Spur enthält {{count}} Clips. Sie werden mit der Spur gelöscht."
+  },
+  "marker": {
+    "aria": "Marker {{name}}",
+    "hint": "zum Springen klicken, zum Verschieben ziehen, zum Umbenennen doppelklicken",
+    "name": "Markername",
+    "unnamed": "Marker"
+  },
+  "camera": {
+    "row": "Kamera",
+    "keyframe": "Kamera-Keyframe ({{props}}) — zum Verschieben ziehen, zum Entfernen Entf drücken"
+  },
+  "menu": {
+    "clipLabel": "Clip-Aktionen",
+    "laneLabel": "Spur-Aktionen",
+    "markerLabel": "Marker-Aktionen",
+    "split": "An Abspielposition teilen",
+    "cut": "Ausschneiden",
+    "copy": "Kopieren",
+    "paste": "Einfügen",
+    "pasteHere": "Hier einfügen",
+    "duplicate": "Duplizieren",
+    "delete": "Löschen",
+    "rippleDelete": "Löschen mit Lückenschluss",
+    "speed": "Geschwindigkeit {{speed}}×",
+    "muteClip": "Clip-Ton stummschalten",
+    "addMarker": "Marker hier hinzufügen",
+    "goToMarker": "Zum Marker springen",
+    "renameMarker": "Marker umbenennen",
+    "deleteMarker": "Marker löschen"
+  }
+}

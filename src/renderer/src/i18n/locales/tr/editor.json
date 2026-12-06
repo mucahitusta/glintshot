@@ -39,7 +39,9 @@
     "bringForward": "Öne getir",
     "sendBackward": "Geriye gönder",
     "bringToFront": "En öne getir",
-    "sendToBack": "En arkaya gönder"
+    "sendToBack": "En arkaya gönder",
+    "copyPath": "Yolu kopyala",
+    "copyPathTip": "Kaydet ve dosya yolunu kopyala"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "Renk",
     "strokeWidth": "Çizgi kalınlığı",
     "fill": "Dolgu",
-    "fills": { "none": "Yok", "semi": "Yumuşak", "solid": "Düz" },
+    "fills": {
+      "none": "Yok",
+      "semi": "Yumuşak",
+      "solid": "Düz"
+    },
     "opacity": "Opaklık",
     "shadow": "Gölge",
     "head": "Ok ucu",
-    "heads": { "filled": "Dolu", "open": "Açık", "none": "Yok" },
+    "heads": {
+      "filled": "Dolu",
+      "open": "Açık",
+      "none": "Yok"
+    },
     "fontSize": "Yazı boyutu",
     "bold": "Kalın",
     "background": "Arka plan kutusu",
@@ -97,6 +107,7 @@
     "saveFailed": "Görsel kaydedilemedi",
     "openFailed": "Bu görsel açılamadı",
     "loadFailed": "Görsel yüklenemedi",
-    "exportFailed": "Görsel oluşturulamadı"
+    "exportFailed": "Görsel oluşturulamadı",
+    "pathCopied": "Yol kopyalandı: {{path}}"
   }
 }

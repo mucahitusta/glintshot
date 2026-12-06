@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { ChevronDown, Copy, Download, FolderOpen, Maximize, Minus, Plus, Redo2, Save, Undo2 } from 'lucide-react'
+import { ChevronDown, Copy, Download, FolderOpen, Maximize, Minus, Plus, Redo2, Save, Undo2, Link2 } from 'lucide-react'
 import { canRedo, canUndo, effectiveBounds } from '@shared/editor'
 import type { ImageFormat } from '@shared/types'
 import { Button, IconButton, Tooltip } from '@renderer/ui'
@@ -87,6 +87,9 @@ export function TopBar({ actions, onOpen }: { actions: EditorActions; onOpen: ()
       <div className={s.topActions}>
         <Tooltip label={t('actions.copyTip')} placement="bottom">
           <Button size="sm" icon={<Copy size={16} />} disabled={!ready || actions.busy} onClick={() => void actions.copy()}>{t('actions.copy')}</Button>
+        </Tooltip>
+        <Tooltip label={t('actions.copyPathTip')} placement="bottom">
+          <Button variant="secondary" size="sm" icon={<Link2 size={16} />} disabled={!ready || actions.busy} onClick={() => void actions.copyPath()}>{t('actions.copyPath')}</Button>
         </Tooltip>
         <Button variant="secondary" size="sm" icon={<Save size={16} />} disabled={!ready || actions.busy} onClick={() => void actions.save()}>{t('actions.save')}</Button>
         <Button variant="secondary" size="sm" disabled={!ready || actions.busy} onClick={() => void actions.saveAs()}>{t('actions.saveAs')}</Button>

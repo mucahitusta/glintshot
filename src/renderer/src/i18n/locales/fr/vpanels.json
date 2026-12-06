@@ -1,0 +1,182 @@
+{
+  "panels": {
+    "text": "Texte",
+    "elements": "Éléments",
+    "transitions": "Transitions",
+    "effects": "Effets"
+  },
+  "common": {
+    "noResults": "Aucun résultat pour « {{query}} »."
+  },
+  "text": {
+    "helper": "Ajoutez un calque de texte ou un modèle animé à la tête de lecture. Survolez une carte pour l'aperçu, faites-la glisser sur le visualiseur ou la timeline.",
+    "addText": "Ajouter du texte",
+    "heading": "Titre",
+    "subheading": "Sous-titre",
+    "body": "Corps de texte",
+    "headingText": "Ajouter un titre",
+    "subheadingText": "Ajouter un sous-titre",
+    "bodyText": "Ajouter un peu de corps de texte",
+    "sample": "Aa",
+    "quickHint": "Ajouter {{name}} à la tête de lecture",
+    "search": "Rechercher des modèles",
+    "addHint": "Ajouter « {{name}} » à la tête de lecture (ou le faire glisser sur le visualiseur ou la timeline)",
+    "categories": {
+      "title": "Titres",
+      "lowerThird": "Tiers inférieurs",
+      "callout": "Bulles d'annotation",
+      "social": "Réseaux sociaux",
+      "caption": "Légendes"
+    }
+  },
+  "templates": {
+    "bigTitle": "Grand titre",
+    "titleSubtitle": "Titre + sous-titre",
+    "minimalTitle": "Minimal",
+    "cinematicTitle": "Cinématique",
+    "lowerThird": "Tiers inférieur",
+    "lowerThirdBoxed": "Tiers inférieur encadré",
+    "calloutArrow": "Annotation fléchée",
+    "tag": "Étiquette",
+    "quote": "Citation",
+    "chapterCard": "Carte de chapitre",
+    "endCard": "Carte de fin",
+    "stepBadge": "Pastille d'étape",
+    "countdown": "Compte à rebours",
+    "captionBar": "Bandeau de légende",
+    "highlightBox": "Cadre de mise en évidence",
+    "socialHandle": "Identifiant social"
+  },
+  "elements": {
+    "helper": "Formes, autocollants et effets de zone. Cliquez sur un élément pour l'ajouter à la tête de lecture, puis déplacez-le et redimensionnez-le dans le visualiseur.",
+    "shapes": "Formes",
+    "stickers": "Autocollants",
+    "steps": "Numéros d'étape",
+    "stepHint": "Ajouter le numéro d'étape {{n}}",
+    "regions": "Effets de zone",
+    "regionsHelper": "Affectent tout ce qui se trouve en dessous dans un cadre : masquez des données privées ou attirez le regard.",
+    "addHint": "Ajouter « {{name}} » à la tête de lecture",
+    "calloutText": "Regardez ici",
+    "subscribeText": "S'abonner",
+    "items": {
+      "rect": "Rectangle",
+      "roundedRect": "Rectangle arrondi",
+      "ellipse": "Cercle",
+      "line": "Ligne",
+      "arrow": "Flèche",
+      "highlight": "Cadre de mise en évidence",
+      "callout": "Bulle d'annotation",
+      "subscribe": "Bouton d'abonnement",
+      "region-blur": "Zone de flou",
+      "region-pixelate": "Zone de pixellisation",
+      "region-spotlight": "Projecteur",
+      "region-magnify": "Loupe"
+    }
+  },
+  "transitions": {
+    "helper": "Choisissez une transition pour le début des clips sélectionnés. Survolez une carte pour l'aperçu.",
+    "duration": "Durée",
+    "seconds": "{{value}} s",
+    "applyAll": "Appliquer {{name}} à toutes les coupes",
+    "applyAllHint": "Définir {{name}} sur chaque clip des pistes vidéo qui suit un autre clip",
+    "applyHint": "Appliquer « {{name}} » aux clips sélectionnés (ou la faire glisser sur un clip de la timeline)",
+    "selectFirst": "Sélectionnez un ou plusieurs clips dans la timeline, puis cliquez sur une transition pour l'appliquer.",
+    "noCuts": "Il n'y a pas encore de coupes entre les clips des pistes vidéo.",
+    "appliedAll_one": "{{name}} appliquée à {{count}} coupe.",
+    "appliedAll_other": "{{name}} appliquée à {{count}} coupes.",
+    "kinds": {
+      "crossfade": "Fondu enchaîné",
+      "dipBlack": "Fondu au noir",
+      "dipWhite": "Fondu au blanc",
+      "slideLeft": "Glissement vers la gauche",
+      "slideRight": "Glissement vers la droite",
+      "slideUp": "Glissement vers le haut",
+      "slideDown": "Glissement vers le bas",
+      "wipeLeft": "Volet vers la gauche",
+      "wipeRight": "Volet vers la droite",
+      "wipeUp": "Volet vers le haut",
+      "wipeDown": "Volet vers le bas",
+      "zoomIn": "Zoom avant",
+      "zoomOut": "Zoom arrière",
+      "blur": "Flou"
+    }
+  },
+  "effects": {
+    "helper": "Ajoutez des effets et des looks aux clips sélectionnés. Ajustez-les ou retirez-les dans l'inspecteur.",
+    "search": "Rechercher des effets",
+    "selectFirst": "Sélectionnez un clip vidéo, image, texte ou forme pour lui ajouter des effets.",
+    "added_one": "{{name}} ajouté à {{count}} clip.",
+    "added_other": "{{name}} ajouté à {{count}} clips.",
+    "addHint": "Ajouter « {{name}} » aux clips sélectionnés",
+    "looksTitle": "Looks",
+    "effectsTitle": "Effets",
+    "looks": {
+      "vivid": {
+        "name": "Éclatant",
+        "desc": "Couleurs et contraste plus marqués."
+      },
+      "blackWhite": {
+        "name": "Noir et blanc",
+        "desc": "Monochrome classique avec une touche de contraste."
+      },
+      "vintage": {
+        "name": "Vintage",
+        "desc": "Tons sépia chauds avec coins assombris."
+      },
+      "cinematic": {
+        "name": "Cinématique",
+        "desc": "Couleurs désaturées, contraste profond et vignettage."
+      },
+      "bright": {
+        "name": "Lumineux",
+        "desc": "Éclaircit les images sombres sans les délaver."
+      },
+      "dreamy": {
+        "name": "Onirique",
+        "desc": "Flou doux avec une légère lueur."
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "Flou",
+        "desc": "Adoucit tout le clip."
+      },
+      "pixelate": {
+        "name": "Pixellisation",
+        "desc": "Transforme le clip en gros blocs carrés."
+      },
+      "brightness": {
+        "name": "Luminosité",
+        "desc": "Éclaircit ou assombrit le clip."
+      },
+      "contrast": {
+        "name": "Contraste",
+        "desc": "Accentue la différence entre les clairs et les sombres."
+      },
+      "saturation": {
+        "name": "Saturation",
+        "desc": "Rend les couleurs plus ou moins intenses."
+      },
+      "hue": {
+        "name": "Décalage de teinte",
+        "desc": "Fait tourner toutes les couleurs sur le cercle chromatique."
+      },
+      "grayscale": {
+        "name": "Niveaux de gris",
+        "desc": "Supprime la couleur."
+      },
+      "sepia": {
+        "name": "Sépia",
+        "desc": "Tons bruns chauds de vieille photo."
+      },
+      "vignette": {
+        "name": "Vignettage",
+        "desc": "Assombrit les bords pour encadrer le sujet."
+      },
+      "invert": {
+        "name": "Inverser",
+        "desc": "Remplace chaque couleur par son opposée."
+      }
+    }
+  }
+}

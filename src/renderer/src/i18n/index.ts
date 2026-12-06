@@ -3,7 +3,7 @@ import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
 import { LANGUAGES, RTL_LANGUAGES, type Language } from '@shared/types'
 
-export const NAMESPACES = ['common', 'home', 'library', 'settings', 'capture', 'editor', 'recorder', 'video'] as const
+export const NAMESPACES = ['common', 'home', 'library', 'settings', 'capture', 'editor', 'recorder', 'video', 'vtimeline', 'vinspect', 'vpanels', 'vsubs'] as const
 export type Namespace = (typeof NAMESPACES)[number]
 
 const files = import.meta.glob('./locales/*/*.json', { eager: true, import: 'default' }) as Record<string, Record<string, unknown>>

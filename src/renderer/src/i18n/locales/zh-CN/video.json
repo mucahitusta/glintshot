@@ -1,117 +1,159 @@
 {
-  "loading": "正在加载视频…",
-  "empty": {
-    "title": "打开视频以开始编辑",
-    "description": "将视频文件拖放到此处，或从电脑中选择。可裁剪、变速、缩放、模糊并添加文字。",
-    "open": "打开视频…"
-  },
-  "errors": {
-    "load": "无法加载视频。",
-    "open": "无法打开该文件。"
-  },
-  "actions": {
+  "loading": "正在加载项目…",
+  "top": {
+    "projectName": "项目名称",
+    "unsaved": "有未保存的更改",
     "undo": "撤销",
     "redo": "重做",
-    "export": "导出"
-  },
-  "viewer": {
-    "editingView": "编辑视图（缩放预览已关闭）"
-  },
-  "controls": {
-    "start": "转到开头",
-    "prevFrame": "上一帧",
-    "play": "播放",
-    "pause": "暂停",
-    "nextFrame": "下一帧",
-    "end": "转到结尾",
-    "loop": "循环",
-    "mute": "静音",
-    "unmute": "取消静音"
-  },
-  "timeline": {
-    "toolbar": "时间轴工具",
-    "zoom": "缩放",
-    "fit": "使时间轴适应窗口"
-  },
-  "tools": {
-    "split": "在播放头处拆分",
-    "delete": "删除",
-    "zoom": "添加缩放",
-    "blur": "添加模糊",
-    "pixelate": "添加像素化",
-    "text": "添加文字"
-  },
-  "tracks": {
-    "video": "视频",
-    "zoom": "缩放",
-    "blur": "模糊",
-    "text": "文字",
-    "blurLabel": "模糊",
-    "pixelateLabel": "像素化",
-    "textLabel": "文字"
+    "save": "保存",
+    "export": "导出",
+    "recovered": "Glintshot 意外关闭后，此项目已从自动保存中恢复。",
+    "dismiss": "关闭"
   },
   "toast": {
-    "cannotSplit": "请将播放头移到片段内部，且距离片段边缘至少 0.1 秒，才能拆分。",
-    "cannotDeleteLast": "视频至少需要一个片段，因此无法删除最后一个。"
+    "saved": "项目已保存"
   },
-  "defaults": {
-    "text": "你的文字"
+  "errors": {
+    "load": "无法加载项目。",
+    "loadWithReason": "无法打开项目：{{message}}",
+    "open": "无法打开该文件。",
+    "save": "无法保存项目。",
+    "import": "无法导入这些文件。",
+    "unsupported": "这些文件都无法用于视频。"
+  },
+  "panels": {
+    "label": "面板",
+    "media": "媒体"
+  },
+  "media": {
+    "import": "导入媒体",
+    "dropHint": "将视频、图片或音乐拖放到此处",
+    "empty": "导入的文件会显示在这里。将其拖到预览窗口，或双击以添加到播放头位置。",
+    "addHint": "{{name}} — 拖到预览窗口或双击以添加",
+    "webcamTrack": "摄像头"
+  },
+  "empty": {
+    "title": "将视频、图片或音乐拖放到此处",
+    "description": "拖入的所有内容都会放到时间轴上。你也可以导入文件或打开已保存的项目。",
+    "import": "导入媒体",
+    "openProject": "打开项目",
+    "recent": "最近的项目"
+  },
+  "viewer": {
+    "zoom": "预览缩放",
+    "fit": "适应窗口"
+  },
+  "transport": {
+    "start": "跳到开头",
+    "end": "跳到结尾",
+    "prevFrame": "上一帧",
+    "nextFrame": "下一帧",
+    "play": "播放",
+    "pause": "暂停",
+    "loop": "循环播放",
+    "mute": "预览静音",
+    "unmute": "取消预览静音",
+    "volume": "预览音量",
+    "fullscreen": "全屏预览"
   },
   "inspector": {
     "title": "检查器",
-    "nothingSelected": "在时间轴上选择片段或效果以编辑其属性。",
-    "segment": "片段",
+    "empty": "选择一个片段以编辑其属性。",
+    "multiple": "已选择 {{count}} 个片段",
+    "clip": "片段",
+    "name": "名称",
+    "start": "开始",
+    "duration": "时长",
     "speed": "速度",
-    "sourceIn": "入点（源，秒）",
-    "sourceOut": "出点（源，秒）",
-    "segmentLength": "时间轴上的长度：{{time}}",
-    "blur": "模糊",
-    "pixelate": "像素化",
-    "kind": "类型",
-    "kindBlur": "模糊",
-    "kindPixelate": "像素化",
-    "strength": "强度",
-    "zoom": "缩放",
-    "zoomLevel": "缩放级别：{{level}}×。在预览中调整框的大小即可更改。",
-    "ease": "缓入 / 缓出",
+    "volume": "音量",
+    "x": "位置 X",
+    "y": "位置 Y",
+    "scale": "缩放",
+    "rotation": "旋转",
+    "opacity": "不透明度"
+  },
+  "clipType": {
+    "video": "视频",
+    "image": "图片",
+    "audio": "音频",
     "text": "文字",
-    "content": "内容",
-    "fontSize": "字号",
-    "color": "文字颜色",
-    "background": "背景框",
-    "backgroundColor": "背景颜色",
-    "start": "开始（秒）",
-    "end": "结束（秒）",
-    "inCut": "此效果完全位于视频已移除的部分。",
-    "timesHint": "时间以输出时间轴为准。",
-    "project": "项目",
-    "fadeIn": "淡入",
-    "fadeOut": "淡出",
-    "muteAudio": "静音",
-    "info": "源：{{w}}×{{h}}，{{fps}} fps"
+    "shape": "形状",
+    "region": "区域效果",
+    "subtitle": "字幕"
+  },
+  "timeline": {
+    "label": "时间轴",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "snapping": "吸附",
+    "resize": "拖动以调整时间轴大小"
   },
   "export": {
     "title": "导出视频",
     "format": "格式",
     "resolution": "分辨率",
+    "source": "项目尺寸（{{value}}）",
     "fps": "帧率",
     "quality": "质量",
-    "qualityHigh": "高",
-    "qualitySmall": "小文件",
-    "source": "源（{{value}}）",
-    "summary": "输出时长：{{seconds}} 秒",
-    "start": "导出…",
-    "cancel": "取消导出",
+    "qualitySmall": "更小的文件",
+    "qualityHigh": "最佳质量",
+    "range": "范围",
+    "rangeAll": "全部",
+    "rangeSelection": "所选内容",
+    "rangeMarkers": "标记之间",
+    "rangeCustom": "自定义",
+    "rangeStart": "从",
+    "rangeEnd": "到",
+    "summary": "{{size}} · {{duration}}",
+    "start": "导出",
     "close": "关闭",
-    "done": "完成",
+    "cancel": "取消导出",
+    "progress": "导出进度",
+    "frames": "第 {{done}} 帧，共 {{total}} 帧",
+    "speed": "{{fps}} fps",
+    "eta": "剩余 {{time}}",
+    "preparing": "正在估算时间…",
+    "failed": "导出失败：{{message}}",
+    "complete": "导出完成",
     "reveal": "在文件夹中显示",
     "openFile": "打开",
-    "progress": "导出进度",
-    "eta": "大约还需 {{time}}",
-    "preparing": "正在准备…",
-    "complete": "导出完成",
-    "failed": "导出失败：{{message}}",
-    "notInLibrary": "在图库中找不到导出的文件。",
+    "done": "完成",
+    "notInLibrary": "在素材库中找不到导出的文件。",
     "openFailed": "无法打开导出的文件。"
+  },
+  "close": {
+    "title": "是否保存更改？",
+    "message": "“{{name}}”有未保存的更改。关闭前要保存吗？",
+    "save": "保存",
+    "dontSave": "不保存",
+    "cancel": "取消"
+  },
+  "shortcuts": {
+    "playPause": "播放 / 暂停",
+    "shuttleBack": "向后跳转",
+    "stop": "停止",
+    "shuttleForward": "播放 / 加速",
+    "prevFrame": "上一帧",
+    "nextFrame": "下一帧",
+    "back1s": "后退 1 秒",
+    "forward1s": "前进 1 秒",
+    "start": "跳到开头",
+    "end": "跳到结尾",
+    "undo": "撤销",
+    "redo": "重做",
+    "save": "保存",
+    "saveAs": "另存为",
+    "export": "导出",
+    "delete": "删除",
+    "rippleDelete": "波纹删除",
+    "split": "在播放头处分割",
+    "copy": "复制",
+    "paste": "粘贴",
+    "duplicate": "创建副本",
+    "selectAll": "全选",
+    "marker": "添加标记",
+    "deselect": "取消选择",
+    "zoomIn": "放大时间轴",
+    "zoomOut": "缩小时间轴"
   }
 }

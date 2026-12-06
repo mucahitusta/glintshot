@@ -81,7 +81,19 @@
     "systemAudioDesc": "Neem geluid op dat door je computer wordt afgespeeld.",
     "systemAudioLinux": "Op Linux is systeemaudio mogelijk niet beschikbaar, afhankelijk van je desktopomgeving en audioserver.",
     "showCursor": "Muisaanwijzer tonen",
-    "showCursorDesc": "Neem de aanwijzer op in opnamen."
+    "showCursorDesc": "Neem de aanwijzer op in opnamen.",
+    "webcamCard": {
+      "title": "Webcam",
+      "desc": "Neem je camera samen met het scherm op, opgeslagen als apart bestand naast de opname."
+    },
+    "webcam": "Webcam opnemen",
+    "webcamDesc": "Slaat een aparte cameravideo op die je in de video-editor over de opname kunt plaatsen.",
+    "webcamDevice": "Camera",
+    "webcamDefault": "Systeemstandaard",
+    "webcamFallback": "Camera {{n}}",
+    "webcamMissing": "Geselecteerde camera (niet aangesloten)",
+    "webcamError": "De webcam kon niet worden opgenomen. De schermopname wordt hierdoor niet beïnvloed. ({{message}})",
+    "webcamDenied": "Cameratoegang is geweigerd. Sta Glintshot toe via Privacy en beveiliging > Camera in Systeeminstellingen. Het scherm wordt opgenomen zonder webcam."
   },
   "hotkeys": {
     "title": "Sneltoetsen",

@@ -1,0 +1,180 @@
+{
+  "panels": {
+    "text": "テキスト",
+    "elements": "素材",
+    "transitions": "トランジション",
+    "effects": "エフェクト"
+  },
+  "common": {
+    "noResults": "「{{query}}」に一致するものはありません。"
+  },
+  "text": {
+    "helper": "再生ヘッドの位置にテキストレイヤーまたはアニメーションテンプレートを追加します。カードにカーソルを合わせるとプレビューでき、ビューアやタイムラインにドラッグもできます。",
+    "addText": "テキストを追加",
+    "heading": "見出し",
+    "subheading": "小見出し",
+    "body": "本文",
+    "headingText": "見出しを追加",
+    "subheadingText": "小見出しを追加",
+    "bodyText": "本文を少し追加",
+    "sample": "Aa",
+    "quickHint": "再生ヘッドの位置に{{name}}を追加",
+    "search": "テンプレートを検索",
+    "addHint": "再生ヘッドの位置に「{{name}}」を追加 (ビューアやタイムラインにドラッグも可)",
+    "categories": {
+      "title": "タイトル",
+      "lowerThird": "ローワーサード",
+      "callout": "吹き出し",
+      "social": "SNS",
+      "caption": "キャプション"
+    }
+  },
+  "templates": {
+    "bigTitle": "大きなタイトル",
+    "titleSubtitle": "タイトル + サブタイトル",
+    "minimalTitle": "ミニマル",
+    "cinematicTitle": "シネマティック",
+    "lowerThird": "ローワーサード",
+    "lowerThirdBoxed": "ボックス付きローワーサード",
+    "calloutArrow": "矢印の吹き出し",
+    "tag": "タグ",
+    "quote": "引用",
+    "chapterCard": "チャプターカード",
+    "endCard": "エンドカード",
+    "stepBadge": "ステップバッジ",
+    "countdown": "カウントダウン",
+    "captionBar": "キャプションバー",
+    "highlightBox": "ハイライトボックス",
+    "socialHandle": "SNS アカウント名"
+  },
+  "elements": {
+    "helper": "図形、ステッカー、領域エフェクト。クリックして再生ヘッドの位置に追加し、ビューアで移動やサイズ変更ができます。",
+    "shapes": "図形",
+    "stickers": "ステッカー",
+    "steps": "ステップ番号",
+    "stepHint": "ステップ番号 {{n}} を追加",
+    "regions": "領域エフェクト",
+    "regionsHelper": "ボックス内の下にあるすべてに作用します。個人情報を隠したり、視線を誘導したりできます。",
+    "addHint": "再生ヘッドの位置に「{{name}}」を追加",
+    "calloutText": "ここに注目",
+    "subscribeText": "登録",
+    "items": {
+      "rect": "長方形",
+      "roundedRect": "角丸長方形",
+      "ellipse": "円",
+      "line": "線",
+      "arrow": "矢印",
+      "highlight": "ハイライトボックス",
+      "callout": "吹き出し",
+      "subscribe": "登録ボタン",
+      "region-blur": "ぼかし領域",
+      "region-pixelate": "モザイク領域",
+      "region-spotlight": "スポットライト",
+      "region-magnify": "拡大鏡"
+    }
+  },
+  "transitions": {
+    "helper": "選択したクリップの先頭に使うトランジションを選びます。カードにカーソルを合わせるとプレビューできます。",
+    "duration": "長さ",
+    "seconds": "{{value}} 秒",
+    "applyAll": "すべてのカットに{{name}}を適用",
+    "applyAllHint": "ほかのクリップの後に続く、動画トラック上のすべてのクリップに{{name}}を設定します",
+    "applyHint": "選択したクリップに「{{name}}」を適用 (タイムライン上のクリップへのドラッグも可)",
+    "selectFirst": "タイムラインでクリップを 1 つ以上選択し、トランジションをクリックして適用します。",
+    "noCuts": "動画トラックには、クリップ間のカットがまだありません。",
+    "appliedAll_other": "{{name}}を {{count}} 個のカットに適用しました。",
+    "kinds": {
+      "crossfade": "クロスフェード",
+      "dipBlack": "黒にディップ",
+      "dipWhite": "白にディップ",
+      "slideLeft": "左へスライド",
+      "slideRight": "右へスライド",
+      "slideUp": "上へスライド",
+      "slideDown": "下へスライド",
+      "wipeLeft": "左へワイプ",
+      "wipeRight": "右へワイプ",
+      "wipeUp": "上へワイプ",
+      "wipeDown": "下へワイプ",
+      "zoomIn": "ズームイン",
+      "zoomOut": "ズームアウト",
+      "blur": "ぼかし"
+    }
+  },
+  "effects": {
+    "helper": "選択したクリップにエフェクトやルックを追加します。インスペクタで調整や削除ができます。",
+    "search": "エフェクトを検索",
+    "selectFirst": "エフェクトを追加するには、動画、画像、テキスト、図形のクリップを選択してください。",
+    "added_other": "{{name}}を {{count}} 個のクリップに追加しました。",
+    "addHint": "選択したクリップに「{{name}}」を追加",
+    "looksTitle": "ルック",
+    "effectsTitle": "エフェクト",
+    "looks": {
+      "vivid": {
+        "name": "ビビッド",
+        "desc": "色とコントラストを際立たせます。"
+      },
+      "blackWhite": {
+        "name": "白黒",
+        "desc": "ほんのりコントラストを効かせた定番のモノクロ。"
+      },
+      "vintage": {
+        "name": "ビンテージ",
+        "desc": "温かみのあるセピアトーンと暗い四隅。"
+      },
+      "cinematic": {
+        "name": "シネマティック",
+        "desc": "落ち着いた色、深いコントラスト、ビネット。"
+      },
+      "bright": {
+        "name": "ブライト",
+        "desc": "白飛びさせずに暗い映像を明るくします。"
+      },
+      "dreamy": {
+        "name": "ドリーミー",
+        "desc": "やわらかなフォーカスとほのかな光。"
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "ぼかし",
+        "desc": "クリップ全体をやわらかくします。"
+      },
+      "pixelate": {
+        "name": "モザイク",
+        "desc": "クリップを大きな四角いブロックにします。"
+      },
+      "brightness": {
+        "name": "明るさ",
+        "desc": "クリップを明るくまたは暗くします。"
+      },
+      "contrast": {
+        "name": "コントラスト",
+        "desc": "明部と暗部の差を強めます。"
+      },
+      "saturation": {
+        "name": "彩度",
+        "desc": "色を鮮やかに、または控えめにします。"
+      },
+      "hue": {
+        "name": "色相シフト",
+        "desc": "すべての色を色相環に沿って回転させます。"
+      },
+      "grayscale": {
+        "name": "グレースケール",
+        "desc": "色を取り除きます。"
+      },
+      "sepia": {
+        "name": "セピア",
+        "desc": "古い写真のような温かみのある茶色のトーン。"
+      },
+      "vignette": {
+        "name": "ビネット",
+        "desc": "周辺を暗くして被写体を引き立てます。"
+      },
+      "invert": {
+        "name": "反転",
+        "desc": "すべての色を反対色に置き換えます。"
+      }
+    }
+  }
+}

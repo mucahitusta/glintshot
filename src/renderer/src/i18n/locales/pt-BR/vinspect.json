@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "Texto",
+    "shape": "Forma",
+    "region": "Efeito de região",
+    "subtitle": "Legenda",
+    "transform": "Transformar",
+    "textLook": "Fundo e contorno",
+    "textAnim": "Animação",
+    "crop": "Corte e forma",
+    "speedAudio": "Velocidade e áudio",
+    "effects": "Efeitos",
+    "transitions": "Transições",
+    "project": "Projeto",
+    "background": "Fundo",
+    "frame": "Estilo do quadro",
+    "camera": "Câmera",
+    "audio": "Áudio",
+    "subtitleStyle": "Estilo das legendas"
+  },
+  "common": {
+    "none": "Nenhum"
+  },
+  "kf": {
+    "add": "Adicionar quadro-chave na posição de reprodução",
+    "remove": "Remover quadro-chave na posição de reprodução",
+    "prev": "Quadro-chave anterior",
+    "next": "Próximo quadro-chave",
+    "easing": "Suavização do quadro-chave",
+    "selected": "Suavização do quadro-chave selecionado",
+    "delete": "Excluir quadro-chave",
+    "deselect": "Fechar"
+  },
+  "easing": {
+    "linear": "Linear",
+    "easeIn": "Entrada suave",
+    "easeOut": "Saída suave",
+    "easeInOut": "Entrada e saída suaves",
+    "hold": "Manter",
+    "back": "Recuo",
+    "elastic": "Elástico",
+    "bounce": "Salto"
+  },
+  "transform": {
+    "x": "Posição X",
+    "y": "Posição Y",
+    "scale": "Escala",
+    "rotation": "Rotação",
+    "opacity": "Opacidade",
+    "layout": "Layout",
+    "fit": "Ajustar",
+    "fill": "Preencher",
+    "reset": "Redefinir transformação",
+    "pip": {
+      "tl": "Imagem em imagem, canto superior esquerdo",
+      "tr": "Imagem em imagem, canto superior direito",
+      "bl": "Imagem em imagem, canto inferior esquerdo",
+      "br": "Imagem em imagem, canto inferior direito"
+    }
+  },
+  "crop": {
+    "left": "Cortar à esquerda",
+    "right": "Cortar à direita",
+    "top": "Cortar em cima",
+    "bottom": "Cortar embaixo",
+    "radius": "Raio dos cantos",
+    "reset": "Redefinir corte"
+  },
+  "speed": {
+    "speed": "Velocidade",
+    "presets": "Predefinições de velocidade",
+    "volume": "Volume",
+    "mute": "Silenciar",
+    "fadeIn": "Fade in",
+    "fadeOut": "Fade out"
+  },
+  "effects": {
+    "empty": "Ainda não há efeitos. Adicione um abaixo.",
+    "add": "Adicionar efeito",
+    "addPlaceholder": "+ Adicionar efeito…",
+    "amount": "Intensidade",
+    "enable": "Ativar {{name}}",
+    "up": "Mover para cima",
+    "down": "Mover para baixo",
+    "remove": "Remover efeito",
+    "kind": {
+      "blur": "Desfoque",
+      "pixelate": "Pixelização",
+      "brightness": "Brilho",
+      "contrast": "Contraste",
+      "saturation": "Saturação",
+      "hue": "Matiz",
+      "grayscale": "Tons de cinza",
+      "sepia": "Sépia",
+      "vignette": "Vinheta",
+      "invert": "Inverter"
+    }
+  },
+  "transitions": {
+    "in": "Transição de entrada",
+    "out": "Transição de saída",
+    "duration": "Duração",
+    "kind": {
+      "crossfade": "Fusão cruzada",
+      "dipBlack": "Fade para preto",
+      "dipWhite": "Fade para branco",
+      "slideLeft": "Deslizar para a esquerda",
+      "slideRight": "Deslizar para a direita",
+      "slideUp": "Deslizar para cima",
+      "slideDown": "Deslizar para baixo",
+      "wipeLeft": "Cortina para a esquerda",
+      "wipeRight": "Cortina para a direita",
+      "wipeUp": "Cortina para cima",
+      "wipeDown": "Cortina para baixo",
+      "zoomIn": "Aumentar zoom",
+      "zoomOut": "Diminuir zoom",
+      "blur": "Desfoque"
+    }
+  },
+  "text": {
+    "content": "Texto",
+    "placeholder": "Digite seu texto",
+    "font": "Fonte",
+    "size": "Tamanho",
+    "weight": "Peso",
+    "weights": {
+      "300": "Light",
+      "400": "Regular",
+      "500": "Medium",
+      "600": "Semibold",
+      "700": "Negrito",
+      "800": "Extra negrito",
+      "900": "Black"
+    },
+    "italic": "Itálico",
+    "align": "Alinhamento",
+    "aligns": {
+      "left": "Alinhar à esquerda",
+      "center": "Centralizar",
+      "right": "Alinhar à direita"
+    },
+    "color": "Cor",
+    "lineHeight": "Altura da linha",
+    "letterSpacing": "Espaçamento entre letras",
+    "maxWidth": "Largura máx."
+  },
+  "look": {
+    "background": "Fundo",
+    "padding": "Preenchimento interno",
+    "radius": "Raio",
+    "stroke": "Contorno",
+    "strokeWidth": "Espessura do contorno",
+    "shadow": "Sombra",
+    "shadowColor": "Cor da sombra",
+    "blur": "Desfoque",
+    "offsetX": "Deslocamento X",
+    "offsetY": "Deslocamento Y"
+  },
+  "textAnim": {
+    "in": "Animação de entrada",
+    "out": "Animação de saída",
+    "duration": "Duração",
+    "kind": {
+      "none": "Nenhuma",
+      "fade": "Fade",
+      "slideUp": "Deslizar para cima",
+      "slideDown": "Deslizar para baixo",
+      "slideLeft": "Deslizar para a esquerda",
+      "slideRight": "Deslizar para a direita",
+      "pop": "Pop",
+      "typewriter": "Máquina de escrever",
+      "wipe": "Cortina",
+      "blurIn": "Entrada com desfoque",
+      "scaleIn": "Entrada com escala"
+    }
+  },
+  "shape": {
+    "kind": "Forma",
+    "kinds": {
+      "rect": "Retângulo",
+      "ellipse": "Elipse",
+      "line": "Linha",
+      "arrow": "Seta"
+    },
+    "width": "Largura",
+    "height": "Altura",
+    "fill": "Preenchimento",
+    "stroke": "Traço",
+    "strokeWidth": "Espessura do traço",
+    "radius": "Raio dos cantos"
+  },
+  "region": {
+    "effect": "Efeito",
+    "effects": {
+      "blur": "Desfoque",
+      "pixelate": "Pixelização",
+      "spotlight": "Holofote",
+      "magnify": "Lupa"
+    },
+    "strength": "Intensidade",
+    "area": "Área",
+    "rect": {
+      "x": "Esquerda",
+      "y": "Topo",
+      "width": "Largura",
+      "height": "Altura"
+    }
+  },
+  "subtitle": {
+    "text": "Texto da legenda",
+    "placeholder": "Texto da legenda",
+    "styleHint": "A fonte, as cores e a posição de todas as legendas são definidas em Estilo das legendas, exibido quando nenhum clipe está selecionado."
+  },
+  "multi": {
+    "title": "{{count}} clipes selecionados",
+    "hint": "As alterações se aplicam a todos"
+  },
+  "project": {
+    "banner": "Projeto",
+    "bannerHint": "Selecione um clipe para editá-lo",
+    "name": "Nome",
+    "size": "Tela",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "Personalizado"
+    },
+    "width": "Largura",
+    "height": "Altura",
+    "fps": "Taxa de quadros",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "Predefinições de fundo",
+    "preset": {
+      "brand": "Azul Glint para violeta",
+      "ocean": "Azul para ciano",
+      "night": "Azul meia-noite",
+      "sunset": "Pôr do sol",
+      "teal": "Verde-azulado profundo",
+      "mist": "Névoa",
+      "ink": "Tinta",
+      "white": "Branco",
+      "accent": "Azul Glint"
+    },
+    "kind": "Tipo de fundo",
+    "kinds": {
+      "color": "Cor",
+      "gradient": "Gradiente",
+      "image": "Imagem",
+      "blur": "Desfoque"
+    },
+    "color": "Cor",
+    "from": "De",
+    "to": "Até",
+    "angle": "Ângulo",
+    "noImage": "Nenhuma imagem escolhida.",
+    "chooseImage": "Escolher imagem…",
+    "imageError": "Não foi possível usar esse arquivo como imagem de fundo.",
+    "blurAmount": "Intensidade do desfoque"
+  },
+  "frame": {
+    "presets": "Predefinições de quadro",
+    "preset": {
+      "none": "Nenhum",
+      "soft": "Suave",
+      "floating": "Flutuante"
+    },
+    "inset": "Quadro recuado",
+    "padding": "Preenchimento interno",
+    "radius": "Raio dos cantos",
+    "shadow": "Sombra"
+  },
+  "camera": {
+    "zoom": "Zoom",
+    "x": "Centro X",
+    "y": "Centro Y",
+    "auto": "Zoom automático",
+    "autoZoom": "Nível de zoom",
+    "autoButton": "Zoom automático a partir do cursor",
+    "remove": "Remover zoom",
+    "autoHint": "Aproxima onde o cursor para e o acompanha. Substitui a animação de câmera atual.",
+    "noCursor": "O zoom automático precisa de uma gravação de tela com faixa de cursor na linha do tempo.",
+    "noSamples": "A faixa de cursor não tem movimento dentro deste clipe.",
+    "noDwell": "O cursor nunca parou por tempo suficiente para aplicar zoom.",
+    "applied": "Zoom automático aplicado.",
+    "readError": "Não foi possível ler a faixa de cursor."
+  },
+  "audio": {
+    "master": "Volume principal",
+    "ducking": "Redução automática",
+    "duckingHint": "Reduz as faixas de música enquanto outro áudio (voz) é reproduzido.",
+    "amount": "Intensidade",
+    "musicTracks": "Faixas de música",
+    "noAudioTracks": "Ainda não há faixas de áudio.",
+    "attack": "Ataque",
+    "release": "Liberação"
+  },
+  "subStyle": {
+    "position": "Posição",
+    "top": "Topo",
+    "bottom": "Base",
+    "margin": "Margem"
+  }
+}

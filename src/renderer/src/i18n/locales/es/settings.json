@@ -81,7 +81,19 @@
     "systemAudioDesc": "Captura el sonido que reproduce tu equipo.",
     "systemAudioLinux": "En Linux, el audio del sistema puede no estar disponible según tu escritorio y servidor de audio.",
     "showCursor": "Mostrar el cursor del ratón",
-    "showCursorDesc": "Incluir el puntero en las grabaciones."
+    "showCursorDesc": "Incluir el puntero en las grabaciones.",
+    "webcamCard": {
+      "title": "Webcam",
+      "desc": "Graba tu cámara junto con la pantalla, guardada como archivo independiente junto a la grabación."
+    },
+    "webcam": "Grabar webcam",
+    "webcamDesc": "Guarda un vídeo de cámara independiente que puedes colocar sobre la grabación en el editor de vídeo.",
+    "webcamDevice": "Cámara",
+    "webcamDefault": "Predeterminada del sistema",
+    "webcamFallback": "Cámara {{n}}",
+    "webcamMissing": "Cámara seleccionada (no conectada)",
+    "webcamError": "No se pudo grabar la webcam. La grabación de pantalla no se ve afectada. ({{message}})",
+    "webcamDenied": "Se denegó el acceso a la cámara. Permite Glintshot en Privacidad y seguridad > Cámara en Ajustes del Sistema. La pantalla se graba sin la webcam."
   },
   "hotkeys": {
     "title": "Atajos de teclado",

@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "Teks",
+    "shape": "Bentuk",
+    "region": "Efek area",
+    "subtitle": "Subtitel",
+    "transform": "Transformasi",
+    "textLook": "Latar belakang & kontur",
+    "textAnim": "Animasi",
+    "crop": "Pangkas & bentuk",
+    "speedAudio": "Kecepatan & audio",
+    "effects": "Efek",
+    "transitions": "Transisi",
+    "project": "Proyek",
+    "background": "Latar belakang",
+    "frame": "Gaya bingkai",
+    "camera": "Kamera",
+    "audio": "Audio",
+    "subtitleStyle": "Gaya subtitel"
+  },
+  "common": {
+    "none": "Tidak ada"
+  },
+  "kf": {
+    "add": "Tambah keyframe di playhead",
+    "remove": "Hapus keyframe di playhead",
+    "prev": "Keyframe sebelumnya",
+    "next": "Keyframe berikutnya",
+    "easing": "Easing keyframe",
+    "selected": "Easing keyframe terpilih",
+    "delete": "Hapus keyframe",
+    "deselect": "Tutup"
+  },
+  "easing": {
+    "linear": "Linear",
+    "easeIn": "Ease in",
+    "easeOut": "Ease out",
+    "easeInOut": "Ease in-out",
+    "hold": "Tahan",
+    "back": "Back",
+    "elastic": "Elastic",
+    "bounce": "Bounce"
+  },
+  "transform": {
+    "x": "Posisi X",
+    "y": "Posisi Y",
+    "scale": "Skala",
+    "rotation": "Rotasi",
+    "opacity": "Opasitas",
+    "layout": "Tata letak",
+    "fit": "Sesuaikan",
+    "fill": "Isi penuh",
+    "reset": "Atur ulang transformasi",
+    "pip": {
+      "tl": "Picture-in-picture, kiri atas",
+      "tr": "Picture-in-picture, kanan atas",
+      "bl": "Picture-in-picture, kiri bawah",
+      "br": "Picture-in-picture, kanan bawah"
+    }
+  },
+  "crop": {
+    "left": "Pangkas kiri",
+    "right": "Pangkas kanan",
+    "top": "Pangkas atas",
+    "bottom": "Pangkas bawah",
+    "radius": "Radius sudut",
+    "reset": "Atur ulang pangkas"
+  },
+  "speed": {
+    "speed": "Kecepatan",
+    "presets": "Preset kecepatan",
+    "volume": "Volume",
+    "mute": "Bisukan",
+    "fadeIn": "Fade in",
+    "fadeOut": "Fade out"
+  },
+  "effects": {
+    "empty": "Belum ada efek. Tambahkan di bawah.",
+    "add": "Tambah efek",
+    "addPlaceholder": "+ Tambah efek…",
+    "amount": "Jumlah",
+    "enable": "Aktifkan {{name}}",
+    "up": "Naikkan",
+    "down": "Turunkan",
+    "remove": "Hapus efek",
+    "kind": {
+      "blur": "Blur",
+      "pixelate": "Pikselasi",
+      "brightness": "Kecerahan",
+      "contrast": "Kontras",
+      "saturation": "Saturasi",
+      "hue": "Rona",
+      "grayscale": "Skala abu-abu",
+      "sepia": "Sepia",
+      "vignette": "Vinyet",
+      "invert": "Negatif"
+    }
+  },
+  "transitions": {
+    "in": "Transisi masuk",
+    "out": "Transisi keluar",
+    "duration": "Durasi",
+    "kind": {
+      "crossfade": "Crossfade",
+      "dipBlack": "Memudar ke hitam",
+      "dipWhite": "Memudar ke putih",
+      "slideLeft": "Geser ke kiri",
+      "slideRight": "Geser ke kanan",
+      "slideUp": "Geser ke atas",
+      "slideDown": "Geser ke bawah",
+      "wipeLeft": "Wipe ke kiri",
+      "wipeRight": "Wipe ke kanan",
+      "wipeUp": "Wipe ke atas",
+      "wipeDown": "Wipe ke bawah",
+      "zoomIn": "Zoom masuk",
+      "zoomOut": "Zoom keluar",
+      "blur": "Blur"
+    }
+  },
+  "text": {
+    "content": "Teks",
+    "placeholder": "Ketik teks Anda",
+    "font": "Font",
+    "size": "Ukuran",
+    "weight": "Ketebalan",
+    "weights": {
+      "300": "Tipis",
+      "400": "Reguler",
+      "500": "Sedang",
+      "600": "Semi tebal",
+      "700": "Tebal",
+      "800": "Ekstra tebal",
+      "900": "Hitam"
+    },
+    "italic": "Miring",
+    "align": "Perataan",
+    "aligns": {
+      "left": "Rata kiri",
+      "center": "Rata tengah",
+      "right": "Rata kanan"
+    },
+    "color": "Warna",
+    "lineHeight": "Tinggi baris",
+    "letterSpacing": "Spasi huruf",
+    "maxWidth": "Lebar maksimum"
+  },
+  "look": {
+    "background": "Latar belakang",
+    "padding": "Padding",
+    "radius": "Radius",
+    "stroke": "Kontur",
+    "strokeWidth": "Lebar kontur",
+    "shadow": "Bayangan",
+    "shadowColor": "Warna bayangan",
+    "blur": "Blur",
+    "offsetX": "Offset X",
+    "offsetY": "Offset Y"
+  },
+  "textAnim": {
+    "in": "Animasi masuk",
+    "out": "Animasi keluar",
+    "duration": "Durasi",
+    "kind": {
+      "none": "Tidak ada",
+      "fade": "Fade",
+      "slideUp": "Geser ke atas",
+      "slideDown": "Geser ke bawah",
+      "slideLeft": "Geser ke kiri",
+      "slideRight": "Geser ke kanan",
+      "pop": "Pop",
+      "typewriter": "Mesin tik",
+      "wipe": "Wipe",
+      "blurIn": "Blur masuk",
+      "scaleIn": "Skala masuk"
+    }
+  },
+  "shape": {
+    "kind": "Bentuk",
+    "kinds": {
+      "rect": "Persegi panjang",
+      "ellipse": "Elips",
+      "line": "Garis",
+      "arrow": "Panah"
+    },
+    "width": "Lebar",
+    "height": "Tinggi",
+    "fill": "Isi",
+    "stroke": "Garis tepi",
+    "strokeWidth": "Lebar garis tepi",
+    "radius": "Radius sudut"
+  },
+  "region": {
+    "effect": "Efek",
+    "effects": {
+      "blur": "Blur",
+      "pixelate": "Pikselasi",
+      "spotlight": "Sorotan",
+      "magnify": "Pembesar"
+    },
+    "strength": "Kekuatan",
+    "area": "Area",
+    "rect": {
+      "x": "Kiri",
+      "y": "Atas",
+      "width": "Lebar",
+      "height": "Tinggi"
+    }
+  },
+  "subtitle": {
+    "text": "Teks subtitel",
+    "placeholder": "Teks keterangan",
+    "styleHint": "Font, warna, dan posisi semua subtitel diatur di Gaya subtitel, yang tampil saat tidak ada klip yang dipilih."
+  },
+  "multi": {
+    "title": "{{count}} klip dipilih",
+    "hint": "Perubahan berlaku untuk semua"
+  },
+  "project": {
+    "banner": "Proyek",
+    "bannerHint": "Pilih klip untuk mengeditnya",
+    "name": "Nama",
+    "size": "Kanvas",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "Kustom"
+    },
+    "width": "Lebar",
+    "height": "Tinggi",
+    "fps": "Frame rate",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "Preset latar belakang",
+    "preset": {
+      "brand": "Biru Glint ke ungu",
+      "ocean": "Biru ke sian",
+      "night": "Biru tengah malam",
+      "sunset": "Matahari terbenam",
+      "teal": "Hijau kebiruan pekat",
+      "mist": "Kabut",
+      "ink": "Tinta",
+      "white": "Putih",
+      "accent": "Biru Glint"
+    },
+    "kind": "Jenis latar belakang",
+    "kinds": {
+      "color": "Warna",
+      "gradient": "Gradasi",
+      "image": "Gambar",
+      "blur": "Blur"
+    },
+    "color": "Warna",
+    "from": "Dari",
+    "to": "Ke",
+    "angle": "Sudut",
+    "noImage": "Belum ada gambar dipilih.",
+    "chooseImage": "Pilih gambar…",
+    "imageError": "File tersebut tidak dapat digunakan sebagai gambar latar belakang.",
+    "blurAmount": "Tingkat blur"
+  },
+  "frame": {
+    "presets": "Preset bingkai",
+    "preset": {
+      "none": "Tidak ada",
+      "soft": "Lembut",
+      "floating": "Melayang"
+    },
+    "inset": "Bingkai sisipan",
+    "padding": "Padding",
+    "radius": "Radius sudut",
+    "shadow": "Bayangan"
+  },
+  "camera": {
+    "zoom": "Zoom",
+    "x": "Pusat X",
+    "y": "Pusat Y",
+    "auto": "Zoom otomatis",
+    "autoZoom": "Tingkat zoom",
+    "autoButton": "Zoom otomatis dari kursor",
+    "remove": "Hapus zoom",
+    "autoHint": "Memperbesar di tempat kursor berhenti dan mengikutinya. Menggantikan animasi kamera saat ini.",
+    "noCursor": "Zoom otomatis memerlukan rekaman layar dengan trek kursor di linimasa.",
+    "noSamples": "Trek kursor tidak memiliki pergerakan di dalam klip ini.",
+    "noDwell": "Kursor tidak pernah berhenti cukup lama untuk di-zoom.",
+    "applied": "Zoom otomatis diterapkan.",
+    "readError": "Tidak dapat membaca trek kursor."
+  },
+  "audio": {
+    "master": "Volume utama",
+    "ducking": "Ducking otomatis",
+    "duckingHint": "Menurunkan volume trek musik saat audio lain (suara) diputar.",
+    "amount": "Jumlah",
+    "musicTracks": "Trek musik",
+    "noAudioTracks": "Belum ada trek audio.",
+    "attack": "Attack",
+    "release": "Release"
+  },
+  "subStyle": {
+    "position": "Posisi",
+    "top": "Atas",
+    "bottom": "Bawah",
+    "margin": "Margin"
+  }
+}

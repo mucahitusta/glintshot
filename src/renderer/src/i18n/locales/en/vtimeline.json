@@ -1,0 +1,93 @@
+{
+  "lanes": "Timeline tracks",
+  "ruler": "Time ruler — click or drag to move the playhead, hold Shift to snap",
+  "playhead": "Playhead",
+  "tracks_one": "{{count}} track",
+  "tracks_other": "{{count}} tracks",
+  "emptyHint": "Drop media here or add a track from the toolbar",
+  "keyframe": "Keyframe ({{props}}) — drag to move, Delete to remove",
+  "hasKeyframes": "Has keyframes",
+  "hasEffects": "Has effects",
+  "muted": "Audio muted",
+  "fadeIn": "Drag to set the fade in",
+  "fadeOut": "Drag to set the fade out",
+  "transitionIn": "Transition in: {{kind}}",
+  "transitionOut": "Transition out: {{kind}}",
+  "type": {
+    "video": "Video",
+    "image": "Image",
+    "audio": "Audio",
+    "text": "Text",
+    "shape": "Shape",
+    "region": "Region effect",
+    "subtitle": "Subtitle"
+  },
+  "trackKind": {
+    "video": "Video track",
+    "overlay": "Overlay track",
+    "audio": "Audio track",
+    "subtitle": "Subtitle track"
+  },
+  "toolbar": {
+    "label": "Timeline tools",
+    "split": "Split at playhead (S)",
+    "delete": "Delete (Del)",
+    "rippleDelete": "Ripple delete (Shift+Del)",
+    "snapping": "Snapping (hold Alt to bypass)",
+    "addTrack": "Add track",
+    "time": "Playhead time / duration",
+    "zoom": "Timeline zoom",
+    "zoomIn": "Zoom in (+)",
+    "zoomOut": "Zoom out (−)",
+    "fit": "Fit the whole project"
+  },
+  "track": {
+    "name": "Track name",
+    "rename": "{{name}} — double-click to rename",
+    "renameHint": "Double-click to rename",
+    "reorder": "Reorder {{name}} (drag, or Alt+Arrow keys)",
+    "dragHint": "drag to reorder",
+    "hide": "Hide track",
+    "show": "Show track",
+    "lock": "Lock track",
+    "unlock": "Unlock track",
+    "mute": "Mute track",
+    "unmute": "Unmute track",
+    "solo": "Solo",
+    "volume": "Track volume",
+    "volumeValue": "Track volume: {{value}}%",
+    "delete": "Delete track",
+    "deleteTitle": "Delete “{{name}}”?",
+    "deleteMessage_one": "This track has {{count}} clip. It will be deleted with the track.",
+    "deleteMessage_other": "This track has {{count}} clips. They will be deleted with the track."
+  },
+  "marker": {
+    "aria": "Marker {{name}}",
+    "hint": "click to go there, drag to move, double-click to rename",
+    "name": "Marker name",
+    "unnamed": "Marker"
+  },
+  "camera": {
+    "row": "Camera",
+    "keyframe": "Camera keyframe ({{props}}) — drag to move, Delete to remove"
+  },
+  "menu": {
+    "clipLabel": "Clip actions",
+    "laneLabel": "Track actions",
+    "markerLabel": "Marker actions",
+    "split": "Split at playhead",
+    "cut": "Cut",
+    "copy": "Copy",
+    "paste": "Paste",
+    "pasteHere": "Paste here",
+    "duplicate": "Duplicate",
+    "delete": "Delete",
+    "rippleDelete": "Ripple delete",
+    "speed": "Speed {{speed}}×",
+    "muteClip": "Mute clip audio",
+    "addMarker": "Add marker here",
+    "goToMarker": "Go to marker",
+    "renameMarker": "Rename marker",
+    "deleteMarker": "Delete marker"
+  }
+}

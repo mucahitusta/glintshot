@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "Tekst",
+    "shape": "Vorm",
+    "region": "Regio-effect",
+    "subtitle": "Ondertitel",
+    "transform": "Transformeren",
+    "textLook": "Achtergrond & omlijning",
+    "textAnim": "Animatie",
+    "crop": "Bijsnijden & vorm",
+    "speedAudio": "Snelheid & audio",
+    "effects": "Effecten",
+    "transitions": "Overgangen",
+    "project": "Project",
+    "background": "Achtergrond",
+    "frame": "Kaderstijl",
+    "camera": "Camera",
+    "audio": "Audio",
+    "subtitleStyle": "Ondertitelstijl"
+  },
+  "common": {
+    "none": "Geen"
+  },
+  "kf": {
+    "add": "Keyframe toevoegen bij afspeelkop",
+    "remove": "Keyframe verwijderen bij afspeelkop",
+    "prev": "Vorige keyframe",
+    "next": "Volgende keyframe",
+    "easing": "Keyframe-easing",
+    "selected": "Easing van geselecteerd keyframe",
+    "delete": "Keyframe verwijderen",
+    "deselect": "Sluiten"
+  },
+  "easing": {
+    "linear": "Lineair",
+    "easeIn": "Ease in",
+    "easeOut": "Ease out",
+    "easeInOut": "Ease in-out",
+    "hold": "Vasthouden",
+    "back": "Back",
+    "elastic": "Elastic",
+    "bounce": "Bounce"
+  },
+  "transform": {
+    "x": "Positie X",
+    "y": "Positie Y",
+    "scale": "Schaal",
+    "rotation": "Rotatie",
+    "opacity": "Dekking",
+    "layout": "Indeling",
+    "fit": "Passend",
+    "fill": "Vullend",
+    "reset": "Transformatie herstellen",
+    "pip": {
+      "tl": "Beeld-in-beeld, linksboven",
+      "tr": "Beeld-in-beeld, rechtsboven",
+      "bl": "Beeld-in-beeld, linksonder",
+      "br": "Beeld-in-beeld, rechtsonder"
+    }
+  },
+  "crop": {
+    "left": "Links bijsnijden",
+    "right": "Rechts bijsnijden",
+    "top": "Boven bijsnijden",
+    "bottom": "Onder bijsnijden",
+    "radius": "Hoekstraal",
+    "reset": "Bijsnijden herstellen"
+  },
+  "speed": {
+    "speed": "Snelheid",
+    "presets": "Snelheidsvoorinstellingen",
+    "volume": "Volume",
+    "mute": "Dempen",
+    "fadeIn": "Fade-in",
+    "fadeOut": "Fade-out"
+  },
+  "effects": {
+    "empty": "Nog geen effecten. Voeg er hieronder een toe.",
+    "add": "Effect toevoegen",
+    "addPlaceholder": "+ Effect toevoegen…",
+    "amount": "Hoeveelheid",
+    "enable": "{{name}} inschakelen",
+    "up": "Omhoog",
+    "down": "Omlaag",
+    "remove": "Effect verwijderen",
+    "kind": {
+      "blur": "Vervagen",
+      "pixelate": "Pixeleren",
+      "brightness": "Helderheid",
+      "contrast": "Contrast",
+      "saturation": "Verzadiging",
+      "hue": "Tint",
+      "grayscale": "Grijstinten",
+      "sepia": "Sepia",
+      "vignette": "Vignet",
+      "invert": "Omkeren"
+    }
+  },
+  "transitions": {
+    "in": "Overgang in",
+    "out": "Overgang uit",
+    "duration": "Duur",
+    "kind": {
+      "crossfade": "Crossfade",
+      "dipBlack": "Via zwart",
+      "dipWhite": "Via wit",
+      "slideLeft": "Naar links schuiven",
+      "slideRight": "Naar rechts schuiven",
+      "slideUp": "Omhoog schuiven",
+      "slideDown": "Omlaag schuiven",
+      "wipeLeft": "Veeg naar links",
+      "wipeRight": "Veeg naar rechts",
+      "wipeUp": "Veeg omhoog",
+      "wipeDown": "Veeg omlaag",
+      "zoomIn": "Inzoomen",
+      "zoomOut": "Uitzoomen",
+      "blur": "Vervagen"
+    }
+  },
+  "text": {
+    "content": "Tekst",
+    "placeholder": "Typ je tekst",
+    "font": "Lettertype",
+    "size": "Grootte",
+    "weight": "Gewicht",
+    "weights": {
+      "300": "Licht",
+      "400": "Normaal",
+      "500": "Medium",
+      "600": "Halfvet",
+      "700": "Vet",
+      "800": "Extra vet",
+      "900": "Zwart"
+    },
+    "italic": "Cursief",
+    "align": "Uitlijning",
+    "aligns": {
+      "left": "Links uitlijnen",
+      "center": "Centreren",
+      "right": "Rechts uitlijnen"
+    },
+    "color": "Kleur",
+    "lineHeight": "Regelhoogte",
+    "letterSpacing": "Letterafstand",
+    "maxWidth": "Maximale breedte"
+  },
+  "look": {
+    "background": "Achtergrond",
+    "padding": "Opvulling",
+    "radius": "Straal",
+    "stroke": "Omlijning",
+    "strokeWidth": "Omlijningsbreedte",
+    "shadow": "Schaduw",
+    "shadowColor": "Schaduwkleur",
+    "blur": "Vervaging",
+    "offsetX": "Offset X",
+    "offsetY": "Offset Y"
+  },
+  "textAnim": {
+    "in": "Animatie in",
+    "out": "Animatie uit",
+    "duration": "Duur",
+    "kind": {
+      "none": "Geen",
+      "fade": "Vervagen",
+      "slideUp": "Omhoog schuiven",
+      "slideDown": "Omlaag schuiven",
+      "slideLeft": "Naar links schuiven",
+      "slideRight": "Naar rechts schuiven",
+      "pop": "Pop",
+      "typewriter": "Typemachine",
+      "wipe": "Veeg",
+      "blurIn": "Scherp worden",
+      "scaleIn": "Schaal in"
+    }
+  },
+  "shape": {
+    "kind": "Vorm",
+    "kinds": {
+      "rect": "Rechthoek",
+      "ellipse": "Ellips",
+      "line": "Lijn",
+      "arrow": "Pijl"
+    },
+    "width": "Breedte",
+    "height": "Hoogte",
+    "fill": "Vulling",
+    "stroke": "Lijn",
+    "strokeWidth": "Lijndikte",
+    "radius": "Hoekstraal"
+  },
+  "region": {
+    "effect": "Effect",
+    "effects": {
+      "blur": "Vervagen",
+      "pixelate": "Pixeleren",
+      "spotlight": "Spotlight",
+      "magnify": "Vergroten"
+    },
+    "strength": "Sterkte",
+    "area": "Gebied",
+    "rect": {
+      "x": "Links",
+      "y": "Boven",
+      "width": "Breedte",
+      "height": "Hoogte"
+    }
+  },
+  "subtitle": {
+    "text": "Ondertiteltekst",
+    "placeholder": "Tekst van ondertitel",
+    "styleHint": "Lettertype, kleuren en positie van alle ondertitels stel je in bij Ondertitelstijl, zichtbaar als er geen clip is geselecteerd."
+  },
+  "multi": {
+    "title": "{{count}} clips geselecteerd",
+    "hint": "Wijzigingen gelden voor alle"
+  },
+  "project": {
+    "banner": "Project",
+    "bannerHint": "Selecteer een clip om die te bewerken",
+    "name": "Naam",
+    "size": "Canvas",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "Aangepast"
+    },
+    "width": "Breedte",
+    "height": "Hoogte",
+    "fps": "Framerate",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "Achtergrondvoorinstellingen",
+    "preset": {
+      "brand": "Glintblauw naar paars",
+      "ocean": "Blauw naar cyaan",
+      "night": "Middernachtblauw",
+      "sunset": "Zonsondergang",
+      "teal": "Diep groenblauw",
+      "mist": "Mist",
+      "ink": "Inkt",
+      "white": "Wit",
+      "accent": "Glintblauw"
+    },
+    "kind": "Achtergrondtype",
+    "kinds": {
+      "color": "Kleur",
+      "gradient": "Kleurverloop",
+      "image": "Afbeelding",
+      "blur": "Vervaging"
+    },
+    "color": "Kleur",
+    "from": "Van",
+    "to": "Naar",
+    "angle": "Hoek",
+    "noImage": "Geen afbeelding gekozen.",
+    "chooseImage": "Afbeelding kiezen…",
+    "imageError": "Dat bestand kon niet als achtergrondafbeelding worden gebruikt.",
+    "blurAmount": "Mate van vervaging"
+  },
+  "frame": {
+    "presets": "Kadervoorinstellingen",
+    "preset": {
+      "none": "Geen",
+      "soft": "Zacht",
+      "floating": "Zwevend"
+    },
+    "inset": "Ingesprongen kader",
+    "padding": "Opvulling",
+    "radius": "Hoekstraal",
+    "shadow": "Schaduw"
+  },
+  "camera": {
+    "zoom": "Zoom",
+    "x": "Midden X",
+    "y": "Midden Y",
+    "auto": "Automatisch zoomen",
+    "autoZoom": "Zoomniveau",
+    "autoButton": "Automatisch zoomen vanaf cursor",
+    "remove": "Zoom verwijderen",
+    "autoHint": "Zoomt in waar de cursor stilstaat en volgt die. Vervangt de huidige camera-animatie.",
+    "noCursor": "Automatisch zoomen vereist een schermopname met een cursorspoor op de tijdlijn.",
+    "noSamples": "Het cursorspoor bevat geen beweging binnen deze clip.",
+    "noDwell": "De cursor bleef nergens lang genoeg stilstaan om in te zoomen.",
+    "applied": "Automatisch zoomen toegepast.",
+    "readError": "Kon het cursorspoor niet lezen."
+  },
+  "audio": {
+    "master": "Hoofdvolume",
+    "ducking": "Automatisch ducking",
+    "duckingHint": "Verlaagt de muzieksporen terwijl ander geluid (stem) wordt afgespeeld.",
+    "amount": "Hoeveelheid",
+    "musicTracks": "Muzieksporen",
+    "noAudioTracks": "Nog geen audiosporen.",
+    "attack": "Attack",
+    "release": "Release"
+  },
+  "subStyle": {
+    "position": "Positie",
+    "top": "Boven",
+    "bottom": "Onder",
+    "margin": "Marge"
+  }
+}

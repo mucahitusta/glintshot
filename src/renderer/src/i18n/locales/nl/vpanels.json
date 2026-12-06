@@ -1,0 +1,182 @@
+{
+  "panels": {
+    "text": "Tekst",
+    "elements": "Elementen",
+    "transitions": "Overgangen",
+    "effects": "Effecten"
+  },
+  "common": {
+    "noResults": "Niets komt overeen met “{{query}}”."
+  },
+  "text": {
+    "helper": "Voeg een tekstlaag of geanimeerd sjabloon toe bij de afspeelkop. Beweeg over een kaart voor een voorbeeld, sleep het naar de viewer of de tijdlijn.",
+    "addText": "Tekst toevoegen",
+    "heading": "Kop",
+    "subheading": "Subkop",
+    "body": "Lopende tekst",
+    "headingText": "Voeg een kop toe",
+    "subheadingText": "Voeg een subkop toe",
+    "bodyText": "Voeg een stukje lopende tekst toe",
+    "sample": "Aa",
+    "quickHint": "{{name}} toevoegen bij de afspeelkop",
+    "search": "Sjablonen zoeken",
+    "addHint": "“{{name}}” toevoegen bij de afspeelkop (of sleep het naar de viewer of de tijdlijn)",
+    "categories": {
+      "title": "Titels",
+      "lowerThird": "Lower thirds",
+      "callout": "Callouts",
+      "social": "Social",
+      "caption": "Bijschriften"
+    }
+  },
+  "templates": {
+    "bigTitle": "Grote titel",
+    "titleSubtitle": "Titel + ondertitel",
+    "minimalTitle": "Minimaal",
+    "cinematicTitle": "Filmisch",
+    "lowerThird": "Lower third",
+    "lowerThirdBoxed": "Lower third met kader",
+    "calloutArrow": "Pijl-callout",
+    "tag": "Label",
+    "quote": "Citaat",
+    "chapterCard": "Hoofdstukkaart",
+    "endCard": "Eindkaart",
+    "stepBadge": "Stapbadge",
+    "countdown": "Aftelling",
+    "captionBar": "Bijschriftbalk",
+    "highlightBox": "Markeringsvak",
+    "socialHandle": "Social-handle"
+  },
+  "elements": {
+    "helper": "Vormen, stickers en regio-effecten. Klik om er een toe te voegen bij de afspeelkop en verplaats of schaal hem daarna in de viewer.",
+    "shapes": "Vormen",
+    "stickers": "Stickers",
+    "steps": "Stapnummers",
+    "stepHint": "Stapnummer {{n}} toevoegen",
+    "regions": "Regio-effecten",
+    "regionsHelper": "Werken op alles eronder binnen een vak: verberg privégegevens of trek de aandacht.",
+    "addHint": "“{{name}}” toevoegen bij de afspeelkop",
+    "calloutText": "Kijk hier",
+    "subscribeText": "Abonneren",
+    "items": {
+      "rect": "Rechthoek",
+      "roundedRect": "Afgeronde rechthoek",
+      "ellipse": "Cirkel",
+      "line": "Lijn",
+      "arrow": "Pijl",
+      "highlight": "Markeringsvak",
+      "callout": "Tekstballon",
+      "subscribe": "Abonneerknop",
+      "region-blur": "Vervagingsgebied",
+      "region-pixelate": "Pixelatiegebied",
+      "region-spotlight": "Spotlight",
+      "region-magnify": "Vergrootglas"
+    }
+  },
+  "transitions": {
+    "helper": "Kies een overgang voor het begin van de geselecteerde clips. Beweeg over een kaart voor een voorbeeld.",
+    "duration": "Duur",
+    "seconds": "{{value}} s",
+    "applyAll": "{{name}} toepassen op alle sneden",
+    "applyAllHint": "Stel {{name}} in op elke clip van de videosporen die op een andere clip volgt",
+    "applyHint": "Pas “{{name}}” toe op de geselecteerde clips (of sleep het naar een clip op de tijdlijn)",
+    "selectFirst": "Selecteer een of meer clips op de tijdlijn en klik dan op een overgang om die toe te passen.",
+    "noCuts": "Er zijn nog geen sneden tussen clips op de videosporen.",
+    "appliedAll_one": "{{name}} toegepast op {{count}} snede.",
+    "appliedAll_other": "{{name}} toegepast op {{count}} sneden.",
+    "kinds": {
+      "crossfade": "Crossfade",
+      "dipBlack": "Via zwart",
+      "dipWhite": "Via wit",
+      "slideLeft": "Naar links schuiven",
+      "slideRight": "Naar rechts schuiven",
+      "slideUp": "Omhoog schuiven",
+      "slideDown": "Omlaag schuiven",
+      "wipeLeft": "Veeg naar links",
+      "wipeRight": "Veeg naar rechts",
+      "wipeUp": "Veeg omhoog",
+      "wipeDown": "Veeg omlaag",
+      "zoomIn": "Inzoomen",
+      "zoomOut": "Uitzoomen",
+      "blur": "Vervagen"
+    }
+  },
+  "effects": {
+    "helper": "Voeg effecten en looks toe aan de geselecteerde clips. Stel ze fijn af of verwijder ze in de inspector.",
+    "search": "Effecten zoeken",
+    "selectFirst": "Selecteer een video-, afbeelding-, tekst- of vormclip om er effecten aan toe te voegen.",
+    "added_one": "{{name}} toegevoegd aan {{count}} clip.",
+    "added_other": "{{name}} toegevoegd aan {{count}} clips.",
+    "addHint": "“{{name}}” toevoegen aan de geselecteerde clips",
+    "looksTitle": "Looks",
+    "effectsTitle": "Effecten",
+    "looks": {
+      "vivid": {
+        "name": "Levendig",
+        "desc": "Pittigere kleuren en contrast."
+      },
+      "blackWhite": {
+        "name": "Zwart-wit",
+        "desc": "Klassiek zwart-wit met een vleugje contrast."
+      },
+      "vintage": {
+        "name": "Vintage",
+        "desc": "Warme sepiatinten met verdonkerde hoeken."
+      },
+      "cinematic": {
+        "name": "Filmisch",
+        "desc": "Gedempte kleuren, diep contrast en een vignet."
+      },
+      "bright": {
+        "name": "Helder",
+        "desc": "Maakt donkere opnamen lichter zonder ze uit te wassen."
+      },
+      "dreamy": {
+        "name": "Dromerig",
+        "desc": "Zachte focus met een subtiele gloed."
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "Vervagen",
+        "desc": "Maakt de hele clip zachter."
+      },
+      "pixelate": {
+        "name": "Pixeleren",
+        "desc": "Verandert de clip in grote vierkante blokken."
+      },
+      "brightness": {
+        "name": "Helderheid",
+        "desc": "Maakt de clip lichter of donkerder."
+      },
+      "contrast": {
+        "name": "Contrast",
+        "desc": "Vergroot het verschil tussen licht en donker."
+      },
+      "saturation": {
+        "name": "Verzadiging",
+        "desc": "Maakt kleuren intenser of minder intens."
+      },
+      "hue": {
+        "name": "Tintverschuiving",
+        "desc": "Draait elke kleur rond het kleurenwiel."
+      },
+      "grayscale": {
+        "name": "Grijstinten",
+        "desc": "Haalt de kleur weg."
+      },
+      "sepia": {
+        "name": "Sepia",
+        "desc": "Warme bruine tinten, zoals op oude foto's."
+      },
+      "vignette": {
+        "name": "Vignet",
+        "desc": "Verdonkert de randen om het onderwerp te omlijsten."
+      },
+      "invert": {
+        "name": "Omkeren",
+        "desc": "Verwisselt elke kleur met de tegenovergestelde."
+      }
+    }
+  }
+}

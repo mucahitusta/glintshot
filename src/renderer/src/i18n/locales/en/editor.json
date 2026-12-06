@@ -39,7 +39,9 @@
     "bringForward": "Bring forward",
     "sendBackward": "Send backward",
     "bringToFront": "Bring to front",
-    "sendToBack": "Send to back"
+    "sendToBack": "Send to back",
+    "copyPath": "Copy path",
+    "copyPathTip": "Save and copy the file path"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "Color",
     "strokeWidth": "Stroke width",
     "fill": "Fill",
-    "fills": { "none": "None", "semi": "Soft", "solid": "Solid" },
+    "fills": {
+      "none": "None",
+      "semi": "Soft",
+      "solid": "Solid"
+    },
     "opacity": "Opacity",
     "shadow": "Shadow",
     "head": "Arrow head",
-    "heads": { "filled": "Filled", "open": "Open", "none": "None" },
+    "heads": {
+      "filled": "Filled",
+      "open": "Open",
+      "none": "None"
+    },
     "fontSize": "Font size",
     "bold": "Bold",
     "background": "Background box",
@@ -97,6 +107,7 @@
     "saveFailed": "Could not save the image",
     "openFailed": "Could not open that image",
     "loadFailed": "Could not load the image",
-    "exportFailed": "Could not render the image"
+    "exportFailed": "Could not render the image",
+    "pathCopied": "Path copied: {{path}}"
   }
 }

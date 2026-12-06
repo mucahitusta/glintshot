@@ -42,16 +42,20 @@
 - Floating control pill and region frame, both kept out of the recording on Windows and macOS
 
 **Edit video**
-- Timeline with filmstrip thumbnails, split, trim and delete
-- Per-segment speed (0.25×–4×)
-- Animated **zoom & pan**, **blur** and **pixelate** regions, **text** overlays
-- Fade in/out and mute
-- The preview matches the export, which is rendered by ffmpeg to MP4, GIF or WebM with progress
+- Multi-track timeline: video, image, text, shape, audio/music and subtitle tracks, with filmstrips and waveforms
+- Cut, split, trim, ripple delete, copy/paste, snapping, markers, undo/redo, per-clip speed (0.25×–4×) and crop
+- **Keyframe animation** for position, scale, rotation, opacity, volume and effect amounts, with easing curves
+- 14 **transitions** (crossfade, dip, slide, wipe, zoom, …) and 10 **effects** (blur, color, vignette, …), plus blur/pixelate regions
+- **Text templates** (titles, lower thirds, captions, call-outs) with in/out animations
+- **Audio mixing**: clip and track volume, mute/solo, fades, background music with automatic **ducking** under speech
+- **Subtitles**: write cues by hand, import/export SRT and VTT, or generate them automatically with an on-device speech model (Whisper; downloaded once, then works offline)
+- **Screen-recording polish**: auto-zoom that follows the recorded cursor, gradient/image backgrounds, padding, rounded corners and shadow, optional webcam track
+- Project files (`.glint`) with autosave and recovery; the preview matches the export (MP4, WebM, GIF)
 
 **Everywhere**
 - 16 languages: English, Türkçe, Deutsch, Français, Español, Português (Brasil), Italiano, Русский, 简体中文, 日本語, 한국어, العربية, हिन्दी, Polski, Nederlands, Bahasa Indonesia
 - Light and dark themes, a library of everything you captured, and a tray icon
-- Launch at startup, notifications
+- Launch at startup (the Windows installer offers a "Start Glintshot when Windows starts" option), notifications
 
 ## Screenshots
 
@@ -67,7 +71,7 @@ Get the installer for your platform from the [latest release](https://github.com
 
 | Platform | Files |
 |---|---|
-| Windows 10/11 | `Glintshot-x.y.z-x64-win.exe` (installer) or the portable `.exe` |
+| Windows 10/11 | `Glintshot-x.y.z-x64-setup.exe` (installer) or the portable `.exe` |
 | macOS 12+ | `.dmg` (Apple Silicon and Intel) |
 | Linux | `.AppImage`, `.deb`, `.rpm` |
 

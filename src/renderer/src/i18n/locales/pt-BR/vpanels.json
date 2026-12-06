@@ -1,0 +1,182 @@
+{
+  "panels": {
+    "text": "Texto",
+    "elements": "Elementos",
+    "transitions": "Transições",
+    "effects": "Efeitos"
+  },
+  "common": {
+    "noResults": "Nada corresponde a “{{query}}”."
+  },
+  "text": {
+    "helper": "Adicione uma camada de texto ou um modelo animado na posição de reprodução. Passe o mouse sobre um cartão para visualizar e arraste-o para o visualizador ou a linha do tempo.",
+    "addText": "Adicionar texto",
+    "heading": "Título",
+    "subheading": "Subtítulo",
+    "body": "Corpo",
+    "headingText": "Adicione um título",
+    "subheadingText": "Adicione um subtítulo",
+    "bodyText": "Adicione um pouco de texto de corpo",
+    "sample": "Aa",
+    "quickHint": "Adicionar {{name}} na posição de reprodução",
+    "search": "Pesquisar modelos",
+    "addHint": "Adicionar “{{name}}” na posição de reprodução (ou arraste para o visualizador ou a linha do tempo)",
+    "categories": {
+      "title": "Títulos",
+      "lowerThird": "Terços inferiores",
+      "callout": "Destaques",
+      "social": "Redes sociais",
+      "caption": "Legendas"
+    }
+  },
+  "templates": {
+    "bigTitle": "Título grande",
+    "titleSubtitle": "Título + subtítulo",
+    "minimalTitle": "Minimalista",
+    "cinematicTitle": "Cinematográfico",
+    "lowerThird": "Terço inferior",
+    "lowerThirdBoxed": "Terço inferior com caixa",
+    "calloutArrow": "Destaque com seta",
+    "tag": "Etiqueta",
+    "quote": "Citação",
+    "chapterCard": "Cartão de capítulo",
+    "endCard": "Cartão final",
+    "stepBadge": "Selo de etapa",
+    "countdown": "Contagem regressiva",
+    "captionBar": "Barra de legenda",
+    "highlightBox": "Caixa de destaque",
+    "socialHandle": "Usuário de rede social"
+  },
+  "elements": {
+    "helper": "Formas, adesivos e efeitos de região. Clique em um para adicioná-lo na posição de reprodução e depois mova e redimensione no visualizador.",
+    "shapes": "Formas",
+    "stickers": "Adesivos",
+    "steps": "Números de etapa",
+    "stepHint": "Adicionar número de etapa {{n}}",
+    "regions": "Efeitos de região",
+    "regionsHelper": "Afetam tudo o que está abaixo dentro de uma caixa: oculte dados privados ou chame a atenção.",
+    "addHint": "Adicionar “{{name}}” na posição de reprodução",
+    "calloutText": "Olhe aqui",
+    "subscribeText": "Inscreva-se",
+    "items": {
+      "rect": "Retângulo",
+      "roundedRect": "Retângulo arredondado",
+      "ellipse": "Círculo",
+      "line": "Linha",
+      "arrow": "Seta",
+      "highlight": "Caixa de destaque",
+      "callout": "Balão de destaque",
+      "subscribe": "Botão de inscrição",
+      "region-blur": "Área de desfoque",
+      "region-pixelate": "Área de pixelização",
+      "region-spotlight": "Holofote",
+      "region-magnify": "Lupa"
+    }
+  },
+  "transitions": {
+    "helper": "Escolha uma transição para o início dos clipes selecionados. Passe o mouse sobre um cartão para visualizar.",
+    "duration": "Duração",
+    "seconds": "{{value}} s",
+    "applyAll": "Aplicar {{name}} a todos os cortes",
+    "applyAllHint": "Definir {{name}} em todo clipe das faixas de vídeo que vem depois de outro clipe",
+    "applyHint": "Aplicar “{{name}}” aos clipes selecionados (ou arraste para um clipe na linha do tempo)",
+    "selectFirst": "Selecione um ou mais clipes na linha do tempo e clique em uma transição para aplicá-la.",
+    "noCuts": "Ainda não há cortes entre clipes nas faixas de vídeo.",
+    "appliedAll_one": "{{name}} aplicada a {{count}} corte.",
+    "appliedAll_other": "{{name}} aplicada a {{count}} cortes.",
+    "kinds": {
+      "crossfade": "Fusão cruzada",
+      "dipBlack": "Fade para preto",
+      "dipWhite": "Fade para branco",
+      "slideLeft": "Deslizar para a esquerda",
+      "slideRight": "Deslizar para a direita",
+      "slideUp": "Deslizar para cima",
+      "slideDown": "Deslizar para baixo",
+      "wipeLeft": "Cortina para a esquerda",
+      "wipeRight": "Cortina para a direita",
+      "wipeUp": "Cortina para cima",
+      "wipeDown": "Cortina para baixo",
+      "zoomIn": "Aumentar zoom",
+      "zoomOut": "Diminuir zoom",
+      "blur": "Desfoque"
+    }
+  },
+  "effects": {
+    "helper": "Adicione efeitos e estilos aos clipes selecionados. Ajuste ou remova no inspetor.",
+    "search": "Pesquisar efeitos",
+    "selectFirst": "Selecione um clipe de vídeo, imagem, texto ou forma para adicionar efeitos.",
+    "added_one": "{{name}} adicionado a {{count}} clipe.",
+    "added_other": "{{name}} adicionado a {{count}} clipes.",
+    "addHint": "Adicionar “{{name}}” aos clipes selecionados",
+    "looksTitle": "Estilos",
+    "effectsTitle": "Efeitos",
+    "looks": {
+      "vivid": {
+        "name": "Vívido",
+        "desc": "Cores e contraste mais fortes."
+      },
+      "blackWhite": {
+        "name": "Preto e branco",
+        "desc": "Monocromático clássico com um toque de contraste."
+      },
+      "vintage": {
+        "name": "Vintage",
+        "desc": "Tons sépia quentes com cantos escurecidos."
+      },
+      "cinematic": {
+        "name": "Cinematográfico",
+        "desc": "Cores suaves, contraste profundo e vinheta."
+      },
+      "bright": {
+        "name": "Brilhante",
+        "desc": "Clareia imagens escuras sem desbotá-las."
+      },
+      "dreamy": {
+        "name": "Onírico",
+        "desc": "Foco suave com um brilho delicado."
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "Desfoque",
+        "desc": "Suaviza o clipe inteiro."
+      },
+      "pixelate": {
+        "name": "Pixelização",
+        "desc": "Transforma o clipe em grandes blocos quadrados."
+      },
+      "brightness": {
+        "name": "Brilho",
+        "desc": "Deixa o clipe mais claro ou mais escuro."
+      },
+      "contrast": {
+        "name": "Contraste",
+        "desc": "Aumenta a diferença entre claros e escuros."
+      },
+      "saturation": {
+        "name": "Saturação",
+        "desc": "Deixa as cores mais ou menos intensas."
+      },
+      "hue": {
+        "name": "Mudança de matiz",
+        "desc": "Gira todas as cores pelo círculo cromático."
+      },
+      "grayscale": {
+        "name": "Tons de cinza",
+        "desc": "Remove a cor."
+      },
+      "sepia": {
+        "name": "Sépia",
+        "desc": "Tons marrons quentes de foto antiga."
+      },
+      "vignette": {
+        "name": "Vinheta",
+        "desc": "Escurece as bordas para enquadrar o assunto."
+      },
+      "invert": {
+        "name": "Inverter",
+        "desc": "Troca cada cor pela sua oposta."
+      }
+    }
+  }
+}

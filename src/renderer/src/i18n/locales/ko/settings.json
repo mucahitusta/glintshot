@@ -81,7 +81,19 @@
     "systemAudioDesc": "컴퓨터에서 재생되는 소리를 녹음합니다.",
     "systemAudioLinux": "Linux에서는 데스크톱 환경과 오디오 서버에 따라 시스템 오디오를 사용할 수 없을 수 있습니다.",
     "showCursor": "마우스 커서 표시",
-    "showCursorDesc": "녹화본에 포인터를 포함합니다."
+    "showCursorDesc": "녹화본에 포인터를 포함합니다.",
+    "webcamCard": {
+      "title": "웹캠",
+      "desc": "화면과 함께 카메라를 녹화하여 녹화 파일 옆에 별도 파일로 저장합니다."
+    },
+    "webcam": "웹캠 녹화",
+    "webcamDesc": "동영상 편집기에서 녹화 화면 위에 배치할 수 있는 별도의 카메라 영상을 저장합니다.",
+    "webcamDevice": "카메라",
+    "webcamDefault": "시스템 기본값",
+    "webcamFallback": "카메라 {{n}}",
+    "webcamMissing": "선택한 카메라 (연결되지 않음)",
+    "webcamError": "웹캠을 녹화할 수 없습니다. 화면 녹화에는 영향이 없습니다. ({{message}})",
+    "webcamDenied": "카메라 접근이 거부되었습니다. 시스템 설정의 개인정보 보호 및 보안 > 카메라에서 Glintshot을 허용하세요. 화면은 웹캠 없이 녹화됩니다."
   },
   "hotkeys": {
     "title": "키보드 단축키",

@@ -39,7 +39,9 @@
     "bringForward": "Naar voren halen",
     "sendBackward": "Naar achteren sturen",
     "bringToFront": "Op de voorgrond plaatsen",
-    "sendToBack": "Naar de achtergrond sturen"
+    "sendToBack": "Naar de achtergrond sturen",
+    "copyPath": "Pad kopiëren",
+    "copyPathTip": "Opslaan en bestandspad kopiëren"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "Kleur",
     "strokeWidth": "Lijndikte",
     "fill": "Vulling",
-    "fills": { "none": "Geen", "semi": "Zacht", "solid": "Effen" },
+    "fills": {
+      "none": "Geen",
+      "semi": "Zacht",
+      "solid": "Effen"
+    },
     "opacity": "Dekking",
     "shadow": "Schaduw",
     "head": "Pijlpunt",
-    "heads": { "filled": "Gevuld", "open": "Open", "none": "Geen" },
+    "heads": {
+      "filled": "Gevuld",
+      "open": "Open",
+      "none": "Geen"
+    },
     "fontSize": "Lettergrootte",
     "bold": "Vet",
     "background": "Achtergrondvak",
@@ -97,6 +107,7 @@
     "saveFailed": "Kan de afbeelding niet opslaan",
     "openFailed": "Kan die afbeelding niet openen",
     "loadFailed": "Kan de afbeelding niet laden",
-    "exportFailed": "Kan de afbeelding niet renderen"
+    "exportFailed": "Kan de afbeelding niet renderen",
+    "pathCopied": "Pad gekopieerd: {{path}}"
   }
 }

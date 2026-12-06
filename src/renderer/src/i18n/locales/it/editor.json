@@ -39,7 +39,9 @@
     "bringForward": "Porta avanti",
     "sendBackward": "Porta indietro",
     "bringToFront": "Porta in primo piano",
-    "sendToBack": "Porta in secondo piano"
+    "sendToBack": "Porta in secondo piano",
+    "copyPath": "Copia percorso",
+    "copyPathTip": "Salva e copia il percorso del file"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "Colore",
     "strokeWidth": "Spessore del tratto",
     "fill": "Riempimento",
-    "fills": { "none": "Nessuno", "semi": "Leggero", "solid": "Pieno" },
+    "fills": {
+      "none": "Nessuno",
+      "semi": "Leggero",
+      "solid": "Pieno"
+    },
     "opacity": "Opacità",
     "shadow": "Ombra",
     "head": "Punta della freccia",
-    "heads": { "filled": "Piena", "open": "Aperta", "none": "Nessuna" },
+    "heads": {
+      "filled": "Piena",
+      "open": "Aperta",
+      "none": "Nessuna"
+    },
     "fontSize": "Dimensione carattere",
     "bold": "Grassetto",
     "background": "Riquadro di sfondo",
@@ -97,6 +107,7 @@
     "saveFailed": "Impossibile salvare l’immagine",
     "openFailed": "Impossibile aprire questa immagine",
     "loadFailed": "Impossibile caricare l’immagine",
-    "exportFailed": "Impossibile generare l’immagine"
+    "exportFailed": "Impossibile generare l’immagine",
+    "pathCopied": "Percorso copiato: {{path}}"
   }
 }

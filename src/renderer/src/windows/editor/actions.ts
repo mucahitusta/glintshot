@@ -19,6 +19,8 @@ export interface EditorActions {
   copy: () => Promise<void>
   save: () => Promise<void>
   saveAs: (format?: ImageFormat) => Promise<void>
+  /** Save (in place, or as a new file) and copy the saved file's path. */
+  copyPath: () => Promise<void>
 }
 
 /** Copy / save operations over the current document. */
@@ -46,24 +48,33 @@ export function useEditorActions(): EditorActions {
     toast('success', t('toast.copied'))
   }), [render, run, t])
 
-  const persist = useCallback(async (format: ImageFormat, saveAs: boolean): Promise<void> => {
+  const persist = useCallback(async (format: ImageFormat, saveAs: boolean, quiet = false): Promise<string | null> => {
     const st = useEditor.getState()
     const overwritePath = st.source?.path
     const dataUrl = await render(format)
     const saved = await invoke('editor:save', dataUrl, { format, quality, saveAs, overwritePath })
-    if (!saved) return
+    if (!saved) return null
     useEditor.setState({ source: { path: saved, libraryId: st.source?.libraryId, fileName: baseName(saved) } })
     document.title = baseName(saved)
     st.markSaved()
-    toast('success', t('toast.saved', { path: saved }))
+    if (!quiet) toast('success', t('toast.saved', { path: saved }))
+    return saved
   }, [quality, render, t])
 
   const save = useCallback(() => run('toast.saveFailed', () => {
     const path = useEditor.getState().source?.path
-    return persist(extFormat(path) ?? defaultFormat, false)
+    return persist(extFormat(path) ?? defaultFormat, false).then(() => undefined)
   }), [defaultFormat, persist, run])
 
-  const saveAs = useCallback((format?: ImageFormat) => run('toast.saveFailed', () => persist(format ?? extFormat(useEditor.getState().source?.path) ?? defaultFormat, true)), [defaultFormat, persist, run])
+  const saveAs = useCallback((format?: ImageFormat) => run('toast.saveFailed', () => persist(format ?? extFormat(useEditor.getState().source?.path) ?? defaultFormat, true).then(() => undefined)), [defaultFormat, persist, run])
 
-  return { busy, copy, save, saveAs }
+  const copyPath = useCallback(() => run('toast.saveFailed', async () => {
+    const path = useEditor.getState().source?.path
+    const saved = await persist(extFormat(path) ?? defaultFormat, false, true)
+    if (!saved) return
+    await invoke('app:copyText', saved)
+    toast('success', t('toast.pathCopied', { path: saved }))
+  }), [defaultFormat, persist, run, t])
+
+  return { busy, copy, save, saveAs, copyPath }
 }

@@ -40,9 +40,18 @@ function merge(base: Settings, patch: Partial<Settings>): Settings {
   return out
 }
 
+let firstRun = false
+
+/** True when this launch found no settings file (fresh install or new profile). */
+export function isFirstRun(): boolean {
+  getSettings()
+  return firstRun
+}
+
 export function getSettings(): Settings {
   if (current) return current
   const d = defaults()
+  firstRun = !existsSync(file())
   try {
     current = existsSync(file()) ? merge(d, JSON.parse(readFileSync(file(), 'utf8'))) : d
   } catch {

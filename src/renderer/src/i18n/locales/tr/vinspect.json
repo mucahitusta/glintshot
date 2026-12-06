@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "Metin",
+    "shape": "Şekil",
+    "region": "Bölge efekti",
+    "subtitle": "Altyazı",
+    "transform": "Dönüştür",
+    "textLook": "Arka plan ve anahat",
+    "textAnim": "Animasyon",
+    "crop": "Kırpma ve şekil",
+    "speedAudio": "Hız ve ses",
+    "effects": "Efektler",
+    "transitions": "Geçişler",
+    "project": "Proje",
+    "background": "Arka plan",
+    "frame": "Çerçeve stili",
+    "camera": "Kamera",
+    "audio": "Ses",
+    "subtitleStyle": "Altyazı stili"
+  },
+  "common": {
+    "none": "Yok"
+  },
+  "kf": {
+    "add": "Oynatma çizgisine ana kare ekle",
+    "remove": "Oynatma çizgisindeki ana kareyi kaldır",
+    "prev": "Önceki ana kare",
+    "next": "Sonraki ana kare",
+    "easing": "Ana kare yumuşatma",
+    "selected": "Seçili ana kare yumuşatma",
+    "delete": "Ana kareyi sil",
+    "deselect": "Kapat"
+  },
+  "easing": {
+    "linear": "Doğrusal",
+    "easeIn": "Yavaş başla",
+    "easeOut": "Yavaş bitir",
+    "easeInOut": "Yavaş başla ve bitir",
+    "hold": "Sabit tut",
+    "back": "Geri tepme",
+    "elastic": "Elastik",
+    "bounce": "Zıplama"
+  },
+  "transform": {
+    "x": "Konum X",
+    "y": "Konum Y",
+    "scale": "Ölçek",
+    "rotation": "Döndürme",
+    "opacity": "Opaklık",
+    "layout": "Yerleşim",
+    "fit": "Sığdır",
+    "fill": "Doldur",
+    "reset": "Dönüşümü sıfırla",
+    "pip": {
+      "tl": "Resim içinde resim, sol üst",
+      "tr": "Resim içinde resim, sağ üst",
+      "bl": "Resim içinde resim, sol alt",
+      "br": "Resim içinde resim, sağ alt"
+    }
+  },
+  "crop": {
+    "left": "Soldan kırp",
+    "right": "Sağdan kırp",
+    "top": "Üstten kırp",
+    "bottom": "Alttan kırp",
+    "radius": "Köşe yarıçapı",
+    "reset": "Kırpmayı sıfırla"
+  },
+  "speed": {
+    "speed": "Hız",
+    "presets": "Hız ön ayarları",
+    "volume": "Ses düzeyi",
+    "mute": "Sessize al",
+    "fadeIn": "Giriş solması",
+    "fadeOut": "Çıkış solması"
+  },
+  "effects": {
+    "empty": "Henüz efekt yok. Aşağıdan bir tane ekleyin.",
+    "add": "Efekt ekle",
+    "addPlaceholder": "+ Efekt ekle…",
+    "amount": "Miktar",
+    "enable": "{{name}} efektini etkinleştir",
+    "up": "Yukarı taşı",
+    "down": "Aşağı taşı",
+    "remove": "Efekti kaldır",
+    "kind": {
+      "blur": "Bulanıklık",
+      "pixelate": "Pikselleştirme",
+      "brightness": "Parlaklık",
+      "contrast": "Kontrast",
+      "saturation": "Doygunluk",
+      "hue": "Ton",
+      "grayscale": "Gri tonlama",
+      "sepia": "Sepya",
+      "vignette": "Vinyet",
+      "invert": "Ters çevir"
+    }
+  },
+  "transitions": {
+    "in": "Giriş geçişi",
+    "out": "Çıkış geçişi",
+    "duration": "Süre",
+    "kind": {
+      "crossfade": "Çapraz geçiş",
+      "dipBlack": "Siyaha geçiş",
+      "dipWhite": "Beyaza geçiş",
+      "slideLeft": "Sola kaydır",
+      "slideRight": "Sağa kaydır",
+      "slideUp": "Yukarı kaydır",
+      "slideDown": "Aşağı kaydır",
+      "wipeLeft": "Sola silme",
+      "wipeRight": "Sağa silme",
+      "wipeUp": "Yukarı silme",
+      "wipeDown": "Aşağı silme",
+      "zoomIn": "Yakınlaş",
+      "zoomOut": "Uzaklaş",
+      "blur": "Bulanıklık"
+    }
+  },
+  "text": {
+    "content": "Metin",
+    "placeholder": "Metninizi yazın",
+    "font": "Yazı tipi",
+    "size": "Boyut",
+    "weight": "Kalınlık",
+    "weights": {
+      "300": "İnce",
+      "400": "Normal",
+      "500": "Orta",
+      "600": "Yarı kalın",
+      "700": "Kalın",
+      "800": "Ekstra kalın",
+      "900": "Siyah"
+    },
+    "italic": "İtalik",
+    "align": "Hizalama",
+    "aligns": {
+      "left": "Sola hizala",
+      "center": "Ortala",
+      "right": "Sağa hizala"
+    },
+    "color": "Renk",
+    "lineHeight": "Satır yüksekliği",
+    "letterSpacing": "Harf aralığı",
+    "maxWidth": "Maks. genişlik"
+  },
+  "look": {
+    "background": "Arka plan",
+    "padding": "Dolgu",
+    "radius": "Yarıçap",
+    "stroke": "Anahat",
+    "strokeWidth": "Anahat kalınlığı",
+    "shadow": "Gölge",
+    "shadowColor": "Gölge rengi",
+    "blur": "Bulanıklık",
+    "offsetX": "Kaydırma X",
+    "offsetY": "Kaydırma Y"
+  },
+  "textAnim": {
+    "in": "Giriş animasyonu",
+    "out": "Çıkış animasyonu",
+    "duration": "Süre",
+    "kind": {
+      "none": "Yok",
+      "fade": "Solma",
+      "slideUp": "Yukarı kaydır",
+      "slideDown": "Aşağı kaydır",
+      "slideLeft": "Sola kaydır",
+      "slideRight": "Sağa kaydır",
+      "pop": "Belirme",
+      "typewriter": "Daktilo",
+      "wipe": "Silme",
+      "blurIn": "Bulanıktan netliğe",
+      "scaleIn": "Büyüyerek giriş"
+    }
+  },
+  "shape": {
+    "kind": "Şekil",
+    "kinds": {
+      "rect": "Dikdörtgen",
+      "ellipse": "Elips",
+      "line": "Çizgi",
+      "arrow": "Ok"
+    },
+    "width": "Genişlik",
+    "height": "Yükseklik",
+    "fill": "Dolgu",
+    "stroke": "Kontur",
+    "strokeWidth": "Kontur kalınlığı",
+    "radius": "Köşe yarıçapı"
+  },
+  "region": {
+    "effect": "Efekt",
+    "effects": {
+      "blur": "Bulanıklık",
+      "pixelate": "Pikselleştirme",
+      "spotlight": "Spot ışığı",
+      "magnify": "Büyüteç"
+    },
+    "strength": "Güç",
+    "area": "Alan",
+    "rect": {
+      "x": "Sol",
+      "y": "Üst",
+      "width": "Genişlik",
+      "height": "Yükseklik"
+    }
+  },
+  "subtitle": {
+    "text": "Altyazı metni",
+    "placeholder": "Başlık metni",
+    "styleHint": "Tüm altyazıların yazı tipi, renkleri ve konumu, hiçbir klip seçili değilken görünen Altyazı stili bölümünden ayarlanır."
+  },
+  "multi": {
+    "title": "{{count}} klip seçildi",
+    "hint": "Değişiklikler tümüne uygulanır"
+  },
+  "project": {
+    "banner": "Proje",
+    "bannerHint": "Düzenlemek için bir klip seçin",
+    "name": "Ad",
+    "size": "Tuval",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "Özel"
+    },
+    "width": "Genişlik",
+    "height": "Yükseklik",
+    "fps": "Kare hızı",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "Arka plan ön ayarları",
+    "preset": {
+      "brand": "Glint mavisinden mora",
+      "ocean": "Maviden camgöbeğine",
+      "night": "Gece mavisi",
+      "sunset": "Gün batımı",
+      "teal": "Koyu petrol mavisi",
+      "mist": "Sis",
+      "ink": "Mürekkep",
+      "white": "Beyaz",
+      "accent": "Glint mavisi"
+    },
+    "kind": "Arka plan türü",
+    "kinds": {
+      "color": "Renk",
+      "gradient": "Gradyan",
+      "image": "Görsel",
+      "blur": "Bulanıklık"
+    },
+    "color": "Renk",
+    "from": "Başlangıç",
+    "to": "Bitiş",
+    "angle": "Açı",
+    "noImage": "Görsel seçilmedi.",
+    "chooseImage": "Görsel seç…",
+    "imageError": "Bu dosya arka plan görseli olarak kullanılamadı.",
+    "blurAmount": "Bulanıklık miktarı"
+  },
+  "frame": {
+    "presets": "Çerçeve ön ayarları",
+    "preset": {
+      "none": "Yok",
+      "soft": "Yumuşak",
+      "floating": "Yüzen"
+    },
+    "inset": "İç çerçeve",
+    "padding": "Dolgu",
+    "radius": "Köşe yarıçapı",
+    "shadow": "Gölge"
+  },
+  "camera": {
+    "zoom": "Yakınlaştırma",
+    "x": "Merkez X",
+    "y": "Merkez Y",
+    "auto": "Otomatik yakınlaştırma",
+    "autoZoom": "Yakınlaştırma düzeyi",
+    "autoButton": "İmlece göre otomatik yakınlaştır",
+    "remove": "Yakınlaştırmayı kaldır",
+    "autoHint": "İmlecin durduğu yere yakınlaşır ve onu takip eder. Mevcut kamera animasyonunun yerine geçer.",
+    "noCursor": "Otomatik yakınlaştırma için zaman çizelgesinde imleç izi olan bir ekran kaydı gerekir.",
+    "noSamples": "İmleç izinde bu klip içinde hareket yok.",
+    "noDwell": "İmleç yakınlaştırmaya yetecek kadar uzun süre durmadı.",
+    "applied": "Otomatik yakınlaştırma uygulandı.",
+    "readError": "İmleç izi okunamadı."
+  },
+  "audio": {
+    "master": "Ana ses düzeyi",
+    "ducking": "Otomatik kısma",
+    "duckingHint": "Başka sesler (konuşma) çalarken müzik parçalarını kısar.",
+    "amount": "Miktar",
+    "musicTracks": "Müzik parçaları",
+    "noAudioTracks": "Henüz ses parçası yok.",
+    "attack": "Atak",
+    "release": "Bırakma"
+  },
+  "subStyle": {
+    "position": "Konum",
+    "top": "Üst",
+    "bottom": "Alt",
+    "margin": "Kenar boşluğu"
+  }
+}

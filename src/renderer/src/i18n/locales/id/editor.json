@@ -39,7 +39,9 @@
     "bringForward": "Majukan",
     "sendBackward": "Mundurkan",
     "bringToFront": "Bawa ke depan",
-    "sendToBack": "Kirim ke belakang"
+    "sendToBack": "Kirim ke belakang",
+    "copyPath": "Salin jalur",
+    "copyPathTip": "Simpan dan salin jalur file"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "Warna",
     "strokeWidth": "Ketebalan garis",
     "fill": "Isian",
-    "fills": { "none": "Tidak ada", "semi": "Lembut", "solid": "Solid" },
+    "fills": {
+      "none": "Tidak ada",
+      "semi": "Lembut",
+      "solid": "Solid"
+    },
     "opacity": "Opasitas",
     "shadow": "Bayangan",
     "head": "Kepala panah",
-    "heads": { "filled": "Terisi", "open": "Terbuka", "none": "Tidak ada" },
+    "heads": {
+      "filled": "Terisi",
+      "open": "Terbuka",
+      "none": "Tidak ada"
+    },
     "fontSize": "Ukuran font",
     "bold": "Tebal",
     "background": "Kotak latar belakang",
@@ -96,6 +106,7 @@
     "saveFailed": "Tidak dapat menyimpan gambar",
     "openFailed": "Tidak dapat membuka gambar tersebut",
     "loadFailed": "Tidak dapat memuat gambar",
-    "exportFailed": "Tidak dapat merender gambar"
+    "exportFailed": "Tidak dapat merender gambar",
+    "pathCopied": "Jalur disalin: {{path}}"
   }
 }

@@ -1,117 +1,159 @@
 {
-  "loading": "Video wird geladen…",
-  "empty": {
-    "title": "Video öffnen, um mit dem Bearbeiten zu beginnen",
-    "description": "Ziehe eine Videodatei hierher oder wähle eine auf deinem Computer aus. Schneiden, beschleunigen, zoomen, weichzeichnen und Text hinzufügen.",
-    "open": "Video öffnen…"
-  },
-  "errors": {
-    "load": "Das Video konnte nicht geladen werden.",
-    "open": "Diese Datei konnte nicht geöffnet werden."
-  },
-  "actions": {
+  "loading": "Projekt wird geladen…",
+  "top": {
+    "projectName": "Projektname",
+    "unsaved": "Ungespeicherte Änderungen",
     "undo": "Rückgängig",
     "redo": "Wiederholen",
-    "export": "Exportieren"
-  },
-  "viewer": {
-    "editingView": "Bearbeitungsansicht (Zoom-Vorschau aus)"
-  },
-  "controls": {
-    "start": "Zum Anfang",
-    "prevFrame": "Vorheriges Einzelbild",
-    "play": "Wiedergabe",
-    "pause": "Pause",
-    "nextFrame": "Nächstes Einzelbild",
-    "end": "Zum Ende",
-    "loop": "Schleife",
-    "mute": "Ton stummschalten",
-    "unmute": "Ton einschalten"
-  },
-  "timeline": {
-    "toolbar": "Zeitleisten-Werkzeuge",
-    "zoom": "Zoom",
-    "fit": "Zeitleiste an Fenster anpassen"
-  },
-  "tools": {
-    "split": "An Abspielposition teilen",
-    "delete": "Löschen",
-    "zoom": "Zoom hinzufügen",
-    "blur": "Weichzeichner hinzufügen",
-    "pixelate": "Verpixelung hinzufügen",
-    "text": "Text hinzufügen"
-  },
-  "tracks": {
-    "video": "Video",
-    "zoom": "Zoom",
-    "blur": "Weichzeichner",
-    "text": "Text",
-    "blurLabel": "Weichzeichner",
-    "pixelateLabel": "Verpixelung",
-    "textLabel": "Text"
+    "save": "Speichern",
+    "export": "Exportieren",
+    "recovered": "Dieses Projekt wurde nach einem unerwarteten Beenden von Glintshot aus einer automatischen Sicherung wiederhergestellt.",
+    "dismiss": "Schließen"
   },
   "toast": {
-    "cannotSplit": "Setze die Abspielposition in einen Clip, mindestens 0,1 s vom Rand entfernt, um ihn zu teilen.",
-    "cannotDeleteLast": "Ein Video benötigt mindestens einen Clip, daher kann der letzte nicht gelöscht werden."
+    "saved": "Projekt gespeichert"
   },
-  "defaults": {
-    "text": "Dein Text"
+  "errors": {
+    "load": "Das Projekt konnte nicht geladen werden.",
+    "loadWithReason": "Das Projekt konnte nicht geöffnet werden: {{message}}",
+    "open": "Diese Datei konnte nicht geöffnet werden.",
+    "save": "Das Projekt konnte nicht gespeichert werden.",
+    "import": "Diese Dateien konnten nicht importiert werden.",
+    "unsupported": "Keine dieser Dateien kann in einem Video verwendet werden."
+  },
+  "panels": {
+    "label": "Bereiche",
+    "media": "Medien"
+  },
+  "media": {
+    "import": "Medien importieren",
+    "dropHint": "Videos, Bilder oder Musik hier ablegen",
+    "empty": "Importierte Dateien erscheinen hier. Ziehen Sie eine Datei in die Vorschau oder doppelklicken Sie darauf, um sie an der Abspielposition einzufügen.",
+    "addHint": "{{name}} — in die Vorschau ziehen oder doppelklicken zum Hinzufügen",
+    "webcamTrack": "Webcam"
+  },
+  "empty": {
+    "title": "Videos, Bilder oder Musik hier ablegen",
+    "description": "Alles, was Sie ablegen, wird auf der Zeitleiste platziert. Sie können auch Dateien importieren oder ein gespeichertes Projekt öffnen.",
+    "import": "Medien importieren",
+    "openProject": "Projekt öffnen",
+    "recent": "Zuletzt verwendete Projekte"
+  },
+  "viewer": {
+    "zoom": "Vorschau-Zoom",
+    "fit": "Einpassen"
+  },
+  "transport": {
+    "start": "Zum Anfang",
+    "end": "Zum Ende",
+    "prevFrame": "Vorheriges Bild",
+    "nextFrame": "Nächstes Bild",
+    "play": "Wiedergabe",
+    "pause": "Pause",
+    "loop": "Wiedergabe wiederholen",
+    "mute": "Vorschau stummschalten",
+    "unmute": "Vorschau-Ton einschalten",
+    "volume": "Vorschau-Lautstärke",
+    "fullscreen": "Vollbildvorschau"
   },
   "inspector": {
     "title": "Inspektor",
-    "nothingSelected": "Wähle einen Clip oder Effekt auf der Zeitleiste aus, um seine Eigenschaften zu bearbeiten.",
-    "segment": "Clip",
+    "empty": "Wählen Sie einen Clip aus, um seine Eigenschaften zu bearbeiten.",
+    "multiple": "{{count}} Clips ausgewählt",
+    "clip": "Clip",
+    "name": "Name",
+    "start": "Start",
+    "duration": "Dauer",
     "speed": "Geschwindigkeit",
-    "sourceIn": "Start (Quelle, s)",
-    "sourceOut": "Ende (Quelle, s)",
-    "segmentLength": "Länge auf der Zeitleiste: {{time}}",
-    "blur": "Weichzeichner",
-    "pixelate": "Verpixelung",
-    "kind": "Typ",
-    "kindBlur": "Weichzeichner",
-    "kindPixelate": "Verpixelung",
-    "strength": "Stärke",
-    "zoom": "Zoom",
-    "zoomLevel": "Zoomstufe: {{level}}×. Ändere die Größe des Rahmens in der Vorschau, um sie anzupassen.",
-    "ease": "Ein-/Auslauf glätten",
+    "volume": "Lautstärke",
+    "x": "Position X",
+    "y": "Position Y",
+    "scale": "Skalierung",
+    "rotation": "Drehung",
+    "opacity": "Deckkraft"
+  },
+  "clipType": {
+    "video": "Video",
+    "image": "Bild",
+    "audio": "Audio",
     "text": "Text",
-    "content": "Inhalt",
-    "fontSize": "Schriftgröße",
-    "color": "Textfarbe",
-    "background": "Hintergrundfeld",
-    "backgroundColor": "Hintergrundfarbe",
-    "start": "Start (s)",
-    "end": "Ende (s)",
-    "inCut": "Dieser Effekt liegt vollständig in einem entfernten Teil des Videos.",
-    "timesHint": "Die Zeiten beziehen sich auf die Ausgabe-Zeitleiste.",
-    "project": "Projekt",
-    "fadeIn": "Einblenden",
-    "fadeOut": "Ausblenden",
-    "muteAudio": "Ton stummschalten",
-    "info": "Quelle: {{w}}×{{h}} bei {{fps}} fps"
+    "shape": "Form",
+    "region": "Bereichseffekt",
+    "subtitle": "Untertitel"
+  },
+  "timeline": {
+    "label": "Zeitleiste",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "snapping": "Einrasten",
+    "resize": "Ziehen, um die Größe der Zeitleiste zu ändern"
   },
   "export": {
     "title": "Video exportieren",
     "format": "Format",
     "resolution": "Auflösung",
+    "source": "Projektgröße ({{value}})",
     "fps": "Bildrate",
     "quality": "Qualität",
-    "qualityHigh": "Hoch",
-    "qualitySmall": "Kleine Datei",
-    "source": "Quelle ({{value}})",
-    "summary": "Ausgabelänge: {{seconds}} s",
-    "start": "Exportieren…",
-    "cancel": "Export abbrechen",
+    "qualitySmall": "Kleinere Datei",
+    "qualityHigh": "Beste Qualität",
+    "range": "Bereich",
+    "rangeAll": "Alles",
+    "rangeSelection": "Auswahl",
+    "rangeMarkers": "Zwischen Markern",
+    "rangeCustom": "Benutzerdefiniert",
+    "rangeStart": "Von",
+    "rangeEnd": "Bis",
+    "summary": "{{size}} · {{duration}}",
+    "start": "Exportieren",
     "close": "Schließen",
-    "done": "Fertig",
+    "cancel": "Export abbrechen",
+    "progress": "Exportfortschritt",
+    "frames": "Bild {{done}} von {{total}}",
+    "speed": "{{fps}} fps",
+    "eta": "Noch {{time}}",
+    "preparing": "Zeit wird geschätzt…",
+    "failed": "Export fehlgeschlagen: {{message}}",
+    "complete": "Export abgeschlossen",
     "reveal": "Im Ordner anzeigen",
     "openFile": "Öffnen",
-    "progress": "Exportfortschritt",
-    "eta": "Noch etwa {{time}}",
-    "preparing": "Wird vorbereitet…",
-    "complete": "Export abgeschlossen",
-    "failed": "Export fehlgeschlagen: {{message}}",
-    "notInLibrary": "Die exportierte Datei wurde in deiner Mediathek nicht gefunden.",
+    "done": "Fertig",
+    "notInLibrary": "Die exportierte Datei wurde in der Bibliothek nicht gefunden.",
     "openFailed": "Die exportierte Datei konnte nicht geöffnet werden."
+  },
+  "close": {
+    "title": "Änderungen speichern?",
+    "message": "„{{name}}“ enthält ungespeicherte Änderungen. Vor dem Schließen speichern?",
+    "save": "Speichern",
+    "dontSave": "Nicht speichern",
+    "cancel": "Abbrechen"
+  },
+  "shortcuts": {
+    "playPause": "Wiedergabe / Pause",
+    "shuttleBack": "Zurückspringen",
+    "stop": "Stopp",
+    "shuttleForward": "Wiedergabe / schneller",
+    "prevFrame": "Vorheriges Bild",
+    "nextFrame": "Nächstes Bild",
+    "back1s": "1 Sekunde zurück",
+    "forward1s": "1 Sekunde vor",
+    "start": "Zum Anfang",
+    "end": "Zum Ende",
+    "undo": "Rückgängig",
+    "redo": "Wiederholen",
+    "save": "Speichern",
+    "saveAs": "Speichern unter",
+    "export": "Exportieren",
+    "delete": "Löschen",
+    "rippleDelete": "Löschen mit Lückenschluss",
+    "split": "An Abspielposition teilen",
+    "copy": "Kopieren",
+    "paste": "Einfügen",
+    "duplicate": "Duplizieren",
+    "selectAll": "Alles auswählen",
+    "marker": "Marker hinzufügen",
+    "deselect": "Auswahl aufheben",
+    "zoomIn": "Zeitleiste vergrößern",
+    "zoomOut": "Zeitleiste verkleinern"
   }
 }

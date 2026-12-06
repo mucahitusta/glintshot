@@ -81,7 +81,19 @@
     "systemAudioDesc": "Capturez les sons émis par votre ordinateur.",
     "systemAudioLinux": "Sous Linux, le son du système peut être indisponible selon votre bureau et votre serveur audio.",
     "showCursor": "Afficher le curseur de la souris",
-    "showCursorDesc": "Inclure le pointeur dans les enregistrements."
+    "showCursorDesc": "Inclure le pointeur dans les enregistrements.",
+    "webcamCard": {
+      "title": "Webcam",
+      "desc": "Enregistrez votre caméra en même temps que l'écran, dans un fichier séparé à côté de l'enregistrement."
+    },
+    "webcam": "Enregistrer la webcam",
+    "webcamDesc": "Enregistre une vidéo de caméra séparée que vous pouvez placer sur l'enregistrement dans l'éditeur vidéo.",
+    "webcamDevice": "Caméra",
+    "webcamDefault": "Par défaut du système",
+    "webcamFallback": "Caméra {{n}}",
+    "webcamMissing": "Caméra sélectionnée (non connectée)",
+    "webcamError": "Impossible d'enregistrer la webcam. L'enregistrement d'écran n'est pas affecté. ({{message}})",
+    "webcamDenied": "L'accès à la caméra est refusé. Autorisez Glintshot dans Confidentialité et sécurité > Caméra dans les Paramètres système. L'écran est enregistré sans la webcam."
   },
   "hotkeys": {
     "title": "Raccourcis clavier",

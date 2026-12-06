@@ -1,0 +1,91 @@
+{
+  "lanes": "Trek linimasa",
+  "ruler": "Penggaris waktu — klik atau seret untuk memindahkan playhead, tahan Shift untuk snap",
+  "playhead": "Playhead",
+  "tracks_other": "{{count}} trek",
+  "emptyHint": "Letakkan media di sini atau tambahkan trek dari bilah alat",
+  "keyframe": "Keyframe ({{props}}) — seret untuk memindahkan, Delete untuk menghapus",
+  "hasKeyframes": "Memiliki keyframe",
+  "hasEffects": "Memiliki efek",
+  "muted": "Audio dibisukan",
+  "fadeIn": "Seret untuk mengatur fade in",
+  "fadeOut": "Seret untuk mengatur fade out",
+  "transitionIn": "Transisi masuk: {{kind}}",
+  "transitionOut": "Transisi keluar: {{kind}}",
+  "type": {
+    "video": "Video",
+    "image": "Gambar",
+    "audio": "Audio",
+    "text": "Teks",
+    "shape": "Bentuk",
+    "region": "Efek area",
+    "subtitle": "Subtitel"
+  },
+  "trackKind": {
+    "video": "Trek video",
+    "overlay": "Trek overlay",
+    "audio": "Trek audio",
+    "subtitle": "Trek subtitel"
+  },
+  "toolbar": {
+    "label": "Alat linimasa",
+    "split": "Pisahkan di playhead (S)",
+    "delete": "Hapus (Del)",
+    "rippleDelete": "Hapus dan rapatkan (Shift+Del)",
+    "snapping": "Snap (tahan Alt untuk melewati)",
+    "addTrack": "Tambah trek",
+    "time": "Waktu playhead / durasi",
+    "zoom": "Zoom linimasa",
+    "zoomIn": "Perbesar (+)",
+    "zoomOut": "Perkecil (−)",
+    "fit": "Sesuaikan dengan seluruh proyek"
+  },
+  "track": {
+    "name": "Nama trek",
+    "rename": "{{name}} — klik dua kali untuk mengganti nama",
+    "renameHint": "Klik dua kali untuk mengganti nama",
+    "reorder": "Ubah urutan {{name}} (seret, atau tombol Alt+Panah)",
+    "dragHint": "seret untuk mengubah urutan",
+    "hide": "Sembunyikan trek",
+    "show": "Tampilkan trek",
+    "lock": "Kunci trek",
+    "unlock": "Buka kunci trek",
+    "mute": "Bisukan trek",
+    "unmute": "Suarakan trek",
+    "solo": "Solo",
+    "volume": "Volume trek",
+    "volumeValue": "Volume trek: {{value}}%",
+    "delete": "Hapus trek",
+    "deleteTitle": "Hapus “{{name}}”?",
+    "deleteMessage_other": "Trek ini memiliki {{count}} klip. Klip akan ikut terhapus bersama trek."
+  },
+  "marker": {
+    "aria": "Marker {{name}}",
+    "hint": "klik untuk menuju ke sana, seret untuk memindahkan, klik dua kali untuk mengganti nama",
+    "name": "Nama marker",
+    "unnamed": "Marker"
+  },
+  "camera": {
+    "row": "Kamera",
+    "keyframe": "Keyframe kamera ({{props}}) — seret untuk memindahkan, Delete untuk menghapus"
+  },
+  "menu": {
+    "clipLabel": "Aksi klip",
+    "laneLabel": "Aksi trek",
+    "markerLabel": "Aksi marker",
+    "split": "Pisahkan di playhead",
+    "cut": "Potong",
+    "copy": "Salin",
+    "paste": "Tempel",
+    "pasteHere": "Tempel di sini",
+    "duplicate": "Duplikat",
+    "delete": "Hapus",
+    "rippleDelete": "Hapus dan rapatkan",
+    "speed": "Kecepatan {{speed}}×",
+    "muteClip": "Bisukan audio klip",
+    "addMarker": "Tambah marker di sini",
+    "goToMarker": "Ke marker",
+    "renameMarker": "Ganti nama marker",
+    "deleteMarker": "Hapus marker"
+  }
+}

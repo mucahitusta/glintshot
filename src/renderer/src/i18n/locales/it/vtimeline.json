@@ -1,0 +1,93 @@
+{
+  "lanes": "Tracce della timeline",
+  "ruler": "Righello del tempo — fai clic o trascina per spostare la testina, tieni premuto Maiusc per agganciare",
+  "playhead": "Testina",
+  "tracks_one": "{{count}} traccia",
+  "tracks_other": "{{count}} tracce",
+  "emptyHint": "Trascina qui i media o aggiungi una traccia dalla barra degli strumenti",
+  "keyframe": "Fotogramma chiave ({{props}}) — trascina per spostare, Canc per rimuovere",
+  "hasKeyframes": "Ha fotogrammi chiave",
+  "hasEffects": "Ha effetti",
+  "muted": "Audio disattivato",
+  "fadeIn": "Trascina per impostare la dissolvenza in entrata",
+  "fadeOut": "Trascina per impostare la dissolvenza in uscita",
+  "transitionIn": "Transizione in entrata: {{kind}}",
+  "transitionOut": "Transizione in uscita: {{kind}}",
+  "type": {
+    "video": "Video",
+    "image": "Immagine",
+    "audio": "Audio",
+    "text": "Testo",
+    "shape": "Forma",
+    "region": "Effetto area",
+    "subtitle": "Sottotitolo"
+  },
+  "trackKind": {
+    "video": "Traccia video",
+    "overlay": "Traccia overlay",
+    "audio": "Traccia audio",
+    "subtitle": "Traccia sottotitoli"
+  },
+  "toolbar": {
+    "label": "Strumenti timeline",
+    "split": "Dividi alla testina (S)",
+    "delete": "Elimina (Del)",
+    "rippleDelete": "Elimina e chiudi spazio (Shift+Del)",
+    "snapping": "Aggancio (tieni premuto Alt per escluderlo)",
+    "addTrack": "Aggiungi traccia",
+    "time": "Tempo della testina / durata",
+    "zoom": "Zoom timeline",
+    "zoomIn": "Ingrandisci (+)",
+    "zoomOut": "Riduci (−)",
+    "fit": "Adatta all'intero progetto"
+  },
+  "track": {
+    "name": "Nome della traccia",
+    "rename": "{{name}} — doppio clic per rinominare",
+    "renameHint": "Doppio clic per rinominare",
+    "reorder": "Riordina {{name}} (trascina o usa Alt+frecce)",
+    "dragHint": "trascina per riordinare",
+    "hide": "Nascondi traccia",
+    "show": "Mostra traccia",
+    "lock": "Blocca traccia",
+    "unlock": "Sblocca traccia",
+    "mute": "Disattiva audio traccia",
+    "unmute": "Riattiva audio traccia",
+    "solo": "Solo",
+    "volume": "Volume della traccia",
+    "volumeValue": "Volume della traccia: {{value}}%",
+    "delete": "Elimina traccia",
+    "deleteTitle": "Eliminare “{{name}}”?",
+    "deleteMessage_one": "Questa traccia contiene {{count}} clip. Verrà eliminata insieme alla traccia.",
+    "deleteMessage_other": "Questa traccia contiene {{count}} clip. Verranno eliminate insieme alla traccia."
+  },
+  "marker": {
+    "aria": "Marcatore {{name}}",
+    "hint": "clic per andare al marcatore, trascina per spostare, doppio clic per rinominare",
+    "name": "Nome del marcatore",
+    "unnamed": "Marcatore"
+  },
+  "camera": {
+    "row": "Camera",
+    "keyframe": "Fotogramma chiave della camera ({{props}}) — trascina per spostare, Canc per rimuovere"
+  },
+  "menu": {
+    "clipLabel": "Azioni clip",
+    "laneLabel": "Azioni traccia",
+    "markerLabel": "Azioni marcatore",
+    "split": "Dividi alla testina",
+    "cut": "Taglia",
+    "copy": "Copia",
+    "paste": "Incolla",
+    "pasteHere": "Incolla qui",
+    "duplicate": "Duplica",
+    "delete": "Elimina",
+    "rippleDelete": "Elimina e chiudi spazio",
+    "speed": "Velocità {{speed}}×",
+    "muteClip": "Disattiva audio della clip",
+    "addMarker": "Aggiungi marcatore qui",
+    "goToMarker": "Vai al marcatore",
+    "renameMarker": "Rinomina marcatore",
+    "deleteMarker": "Elimina marcatore"
+  }
+}

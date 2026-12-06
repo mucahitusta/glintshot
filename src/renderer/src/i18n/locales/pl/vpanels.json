@@ -1,0 +1,186 @@
+{
+  "panels": {
+    "text": "Tekst",
+    "elements": "Elementy",
+    "transitions": "Przejścia",
+    "effects": "Efekty"
+  },
+  "common": {
+    "noResults": "Brak wyników dla „{{query}}”."
+  },
+  "text": {
+    "helper": "Dodaj warstwę tekstu lub animowany szablon w miejscu kursora. Najedź na kartę, aby zobaczyć podgląd, i przeciągnij ją na podgląd lub oś czasu.",
+    "addText": "Dodaj tekst",
+    "heading": "Nagłówek",
+    "subheading": "Podtytuł",
+    "body": "Tekst podstawowy",
+    "headingText": "Dodaj nagłówek",
+    "subheadingText": "Dodaj podtytuł",
+    "bodyText": "Dodaj trochę tekstu podstawowego",
+    "sample": "Aa",
+    "quickHint": "Dodaj: {{name}} w miejscu kursora",
+    "search": "Szukaj szablonów",
+    "addHint": "Dodaj „{{name}}” w miejscu kursora (lub przeciągnij na podgląd albo oś czasu)",
+    "categories": {
+      "title": "Tytuły",
+      "lowerThird": "Paski dolne",
+      "callout": "Objaśnienia",
+      "social": "Social media",
+      "caption": "Napisy"
+    }
+  },
+  "templates": {
+    "bigTitle": "Duży tytuł",
+    "titleSubtitle": "Tytuł + podtytuł",
+    "minimalTitle": "Minimalistyczny",
+    "cinematicTitle": "Filmowy",
+    "lowerThird": "Pasek dolny",
+    "lowerThirdBoxed": "Pasek dolny w ramce",
+    "calloutArrow": "Objaśnienie ze strzałką",
+    "tag": "Etykieta",
+    "quote": "Cytat",
+    "chapterCard": "Karta rozdziału",
+    "endCard": "Karta końcowa",
+    "stepBadge": "Znacznik kroku",
+    "countdown": "Odliczanie",
+    "captionBar": "Pasek napisów",
+    "highlightBox": "Ramka wyróżnienia",
+    "socialHandle": "Nazwa użytkownika"
+  },
+  "elements": {
+    "helper": "Kształty, naklejki i efekty obszaru. Kliknij, aby dodać w miejscu kursora, a potem przesuń i zmień rozmiar w podglądzie.",
+    "shapes": "Kształty",
+    "stickers": "Naklejki",
+    "steps": "Numery kroków",
+    "stepHint": "Dodaj numer kroku {{n}}",
+    "regions": "Efekty obszaru",
+    "regionsHelper": "Działają na wszystko pod nimi wewnątrz ramki: ukryj prywatne dane lub zwróć uwagę.",
+    "addHint": "Dodaj „{{name}}” w miejscu kursora",
+    "calloutText": "Spójrz tutaj",
+    "subscribeText": "Subskrybuj",
+    "items": {
+      "rect": "Prostokąt",
+      "roundedRect": "Zaokrąglony prostokąt",
+      "ellipse": "Okrąg",
+      "line": "Linia",
+      "arrow": "Strzałka",
+      "highlight": "Ramka wyróżnienia",
+      "callout": "Dymek",
+      "subscribe": "Przycisk subskrypcji",
+      "region-blur": "Obszar rozmycia",
+      "region-pixelate": "Obszar pikselizacji",
+      "region-spotlight": "Reflektor",
+      "region-magnify": "Lupa"
+    }
+  },
+  "transitions": {
+    "helper": "Wybierz przejście na początku zaznaczonych klipów. Najedź na kartę, aby zobaczyć podgląd.",
+    "duration": "Czas trwania",
+    "seconds": "{{value}} s",
+    "applyAll": "Zastosuj {{name}} do wszystkich cięć",
+    "applyAllHint": "Ustaw {{name}} na każdym klipie ścieżek wideo, który następuje po innym klipie",
+    "applyHint": "Zastosuj „{{name}}” do zaznaczonych klipów (lub przeciągnij na klip na osi czasu)",
+    "selectFirst": "Zaznacz co najmniej jeden klip na osi czasu, a potem kliknij przejście, aby je zastosować.",
+    "noCuts": "Na ścieżkach wideo nie ma jeszcze cięć między klipami.",
+    "appliedAll_one": "Zastosowano {{name}} do {{count}} cięcia.",
+    "appliedAll_few": "Zastosowano {{name}} do {{count}} cięć.",
+    "appliedAll_many": "Zastosowano {{name}} do {{count}} cięć.",
+    "appliedAll_other": "Zastosowano {{name}} do {{count}} cięcia.",
+    "kinds": {
+      "crossfade": "Zanikanie krzyżowe",
+      "dipBlack": "Przez czerń",
+      "dipWhite": "Przez biel",
+      "slideLeft": "Wsuń w lewo",
+      "slideRight": "Wsuń w prawo",
+      "slideUp": "Wsuń w górę",
+      "slideDown": "Wsuń w dół",
+      "wipeLeft": "Wymazanie w lewo",
+      "wipeRight": "Wymazanie w prawo",
+      "wipeUp": "Wymazanie w górę",
+      "wipeDown": "Wymazanie w dół",
+      "zoomIn": "Przybliżenie",
+      "zoomOut": "Oddalenie",
+      "blur": "Rozmycie"
+    }
+  },
+  "effects": {
+    "helper": "Dodaj efekty i style do zaznaczonych klipów. Dostosuj je lub usuń w inspektorze.",
+    "search": "Szukaj efektów",
+    "selectFirst": "Zaznacz klip wideo, obrazu, tekstu lub kształtu, aby dodać do niego efekty.",
+    "added_one": "Dodano {{name}} do {{count}} klipu.",
+    "added_few": "Dodano {{name}} do {{count}} klipów.",
+    "added_many": "Dodano {{name}} do {{count}} klipów.",
+    "added_other": "Dodano {{name}} do {{count}} klipu.",
+    "addHint": "Dodaj „{{name}}” do zaznaczonych klipów",
+    "looksTitle": "Style",
+    "effectsTitle": "Efekty",
+    "looks": {
+      "vivid": {
+        "name": "Intensywny",
+        "desc": "Żywsze kolory i mocniejszy kontrast."
+      },
+      "blackWhite": {
+        "name": "Czarno-biały",
+        "desc": "Klasyczna monochromia z odrobiną kontrastu."
+      },
+      "vintage": {
+        "name": "Vintage",
+        "desc": "Ciepłe tony sepii i przyciemnione rogi."
+      },
+      "cinematic": {
+        "name": "Filmowy",
+        "desc": "Przygaszone kolory, głęboki kontrast i winieta."
+      },
+      "bright": {
+        "name": "Jasny",
+        "desc": "Rozjaśnia ciemny materiał bez wypłowienia."
+      },
+      "dreamy": {
+        "name": "Marzycielski",
+        "desc": "Miękki fokus z delikatną poświatą."
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "Rozmycie",
+        "desc": "Zmiękcza cały klip."
+      },
+      "pixelate": {
+        "name": "Pikselizacja",
+        "desc": "Zamienia klip w duże kwadratowe bloki."
+      },
+      "brightness": {
+        "name": "Jasność",
+        "desc": "Rozjaśnia lub przyciemnia klip."
+      },
+      "contrast": {
+        "name": "Kontrast",
+        "desc": "Zwiększa różnicę między jasnymi i ciemnymi partiami."
+      },
+      "saturation": {
+        "name": "Nasycenie",
+        "desc": "Wzmacnia lub osłabia kolory."
+      },
+      "hue": {
+        "name": "Przesunięcie odcienia",
+        "desc": "Obraca wszystkie kolory po kole barw."
+      },
+      "grayscale": {
+        "name": "Skala szarości",
+        "desc": "Usuwa kolor."
+      },
+      "sepia": {
+        "name": "Sepia",
+        "desc": "Ciepłe, brązowe tony starych zdjęć."
+      },
+      "vignette": {
+        "name": "Winieta",
+        "desc": "Przyciemnia krawędzie, aby podkreślić obiekt."
+      },
+      "invert": {
+        "name": "Negatyw",
+        "desc": "Zamienia każdy kolor na przeciwny."
+      }
+    }
+  }
+}

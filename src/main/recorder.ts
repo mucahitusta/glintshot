@@ -2,14 +2,17 @@
 // file; when recording ends the file is cropped / transcoded with ffmpeg into the library.
 import {
   app, BrowserWindow, desktopCapturer, Notification, screen, session, shell, systemPreferences,
-  type Display, type DesktopCapturerSource
+  type Display, type DesktopCapturerSource, type DownloadItem
 } from 'electron'
 import { createWriteStream, mkdirSync, statSync, type WriteStream } from 'node:fs'
-import { copyFile, rm } from 'node:fs/promises'
+import { copyFile, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { basename, join } from 'node:path'
-import type { RecorderState, RecorderStatus, RecordingRequest, Settings } from '../shared/types'
-import { buildTranscodeArgs, computeCrop, hudPosition, HUD_SIZE } from '../shared/recording'
+import type { RecorderState, RecorderStatus, RecordingRequest, Rect, Settings } from '../shared/types'
+import {
+  buildCursorTrack, buildTranscodeArgs, buildWebcamTranscodeArgs, computeCrop, CURSOR_SAMPLE_MS, hudPosition, HUD_SIZE,
+  normalizeWebcam, pushCursorSample, sidecarPath, WEBCAM_DOWNLOAD_NAME, WEBCAM_ERROR_DOWNLOAD_NAME, type RawCursorSample
+} from '../shared/recording'
 import { runFfmpeg, probeVideo, type FfmpegRun } from './ffmpeg'
 import { t } from './i18n-main'
 import { broadcast, handle, send } from './ipc'
@@ -20,6 +23,37 @@ import { createWindow } from './windows'
 const REGION_GAP = 3
 const FINISH_TIMEOUT_MS = 15_000
 const READY_TIMEOUT_MS = 10_000
+/** How long to wait, once the screen recording is flushed, for the webcam file to start / finish arriving. */
+const WEBCAM_START_TIMEOUT_MS = 5_000
+const WEBCAM_DONE_TIMEOUT_MS = 120_000
+
+/** Cursor positions in absolute screen DIP, timed on the output video's timeline. */
+interface CursorClock {
+  raw: RawCursorSample[]
+  /** Wall time of t = 0 */
+  originAt: number
+  pausedMs: number
+  /** Wall time the current pause began, 0 when not paused */
+  pausedSince: number
+  /** True once the hidden window reported that MediaRecorder actually started */
+  synced: boolean
+}
+
+/**
+ * The webcam is recorded by a second MediaRecorder in the hidden window. Its file reaches main as a download of a blob
+ * URL (intercepted with `will-download`), and failures as a download of a tiny data: URL, so no extra IPC is needed.
+ */
+interface WebcamState {
+  tempPath: string
+  error?: string
+  /** Error toast already shown */
+  notified: boolean
+  item?: DownloadItem
+  started: Promise<void>
+  done: Promise<boolean>
+  markStarted: () => void
+  markDone: (ok: boolean) => void
+}
 
 interface Session {
   req: RecordingRequest
@@ -31,6 +65,8 @@ interface Session {
   stream: WriteStream
   writeError?: Error
   bytes: number
+  cursor: CursorClock
+  webcam: WebcamState | null
 }
 
 let session_: Session | null = null
@@ -41,6 +77,7 @@ let pausedAt = 0
 let pausedTotal = 0
 let tick: NodeJS.Timeout | null = null
 let countdownTimer: NodeJS.Timeout | null = null
+let cursorTimer: NodeJS.Timeout | null = null
 let recWin: BrowserWindow | null = null
 let hudWin: BrowserWindow | null = null
 let frameWin: BrowserWindow | null = null
@@ -182,12 +219,170 @@ function closeOverlays(): void {
 function clearTimers(): void {
   if (tick) { clearInterval(tick); tick = null }
   if (countdownTimer) { clearInterval(countdownTimer); countdownTimer = null }
+  if (cursorTimer) { clearInterval(cursorTimer); cursorTimer = null }
+}
+
+// ---------------------------------------------------------------- cursor track
+
+/** Recorded area in screen DIP. A raw (uncropped) fallback always covers the full display. */
+function recordedArea(s: Session, raw = false): Rect {
+  const b = s.display.bounds
+  const r = raw ? undefined : s.req.region
+  return r ? { x: b.x + r.x, y: b.y + r.y, width: r.width, height: r.height } : { x: b.x, y: b.y, width: b.width, height: b.height }
+}
+
+function sampleCursor(c: CursorClock): void {
+  if (c.pausedSince) return
+  const now = Date.now()
+  const p = screen.getCursorScreenPoint()
+  pushCursorSample(c.raw, { t: now - c.originAt - c.pausedMs, x: p.x, y: p.y })
+}
+
+function startCursor(s: Session): void {
+  const c = s.cursor
+  c.raw = []; c.originAt = Date.now(); c.pausedMs = 0; c.pausedSince = 0; c.synced = false
+  if (cursorTimer) clearInterval(cursorTimer)
+  sampleCursor(c)
+  cursorTimer = setInterval(() => sampleCursor(c), CURSOR_SAMPLE_MS)
+}
+
+/** MediaRecorder really started now: restart the cursor timeline so t = 0 matches the first video frame. */
+function syncCursor(s: Session): void {
+  const c = s.cursor
+  if (c.synced || !cursorTimer) return
+  const now = Date.now()
+  c.synced = true
+  c.raw = []; c.originAt = now; c.pausedMs = 0
+  if (c.pausedSince) c.pausedSince = now
+  else sampleCursor(c)
+}
+
+function pauseCursor(s: Session): void {
+  if (!s.cursor.pausedSince) s.cursor.pausedSince = Date.now()
+}
+
+function resumeCursor(s: Session): void {
+  const c = s.cursor
+  if (!c.pausedSince) return
+  c.pausedMs += Date.now() - c.pausedSince
+  c.pausedSince = 0
+}
+
+async function writeCursorTrack(s: Session, outPath: string, size: { width: number; height: number }, raw: boolean): Promise<string | undefined> {
+  const path = sidecarPath(outPath, 'cursor.json')
+  try {
+    await writeFile(path, JSON.stringify(buildCursorTrack(s.cursor.raw, recordedArea(s, raw), size)))
+    return path
+  } catch {
+    await rm(path, { force: true }).catch(() => undefined)
+    return undefined
+  }
+}
+
+// ---------------------------------------------------------------- webcam
+
+function createWebcamState(tempPath: string): WebcamState {
+  let markStarted!: () => void
+  let markDone!: (ok: boolean) => void
+  const started = new Promise<void>((resolve) => { markStarted = resolve })
+  const done = new Promise<boolean>((resolve) => { markDone = resolve })
+  return { tempPath, notified: false, started, done, markStarted, markDone }
+}
+
+/** The camera part failed: the screen recording carries on; tell the user once. */
+function webcamFailed(s: Session, message: string, messageKey = 'settings:recording.webcamError'): void {
+  const w = s.webcam
+  if (!w) return
+  w.error ??= message
+  w.markStarted()
+  w.markDone(false)
+  if (!w.notified && state !== 'idle') {
+    w.notified = true
+    toast('error', messageKey, { message: w.error })
+  }
+}
+
+const delay = <T>(ms: number, value: T): Promise<T> => new Promise((resolve) => setTimeout(() => resolve(value), ms))
+
+/** Wait for the webcam file the hidden window hands over after stopping. False if it failed or never arrived. */
+async function waitWebcam(w: WebcamState): Promise<boolean> {
+  if (w.error) return false
+  const started = await Promise.race([w.started.then(() => true), delay(WEBCAM_START_TIMEOUT_MS, false)])
+  if (!started) return false
+  return Promise.race([w.done, delay(WEBCAM_DONE_TIMEOUT_MS, false)])
+}
+
+function installDownloadHandler(): void {
+  session.defaultSession.on('will-download', (event, item, wc) => {
+    if (!recWin || recWin.isDestroyed() || wc !== recWin.webContents) return
+    const s = session_
+    const w = s?.webcam
+    if (!s || !w) { event.preventDefault(); return }
+    const name = item.getFilename()
+    if (name === WEBCAM_ERROR_DOWNLOAD_NAME && item.getURL().startsWith('data:')) {
+      event.preventDefault()
+      const url = item.getURL()
+      let message = ''
+      try { message = decodeURIComponent(url.slice(url.indexOf(',') + 1)) } catch { /* keep the generic text */ }
+      webcamFailed(s, message || t('recorder:errors.noData'))
+      return
+    }
+    if (name !== WEBCAM_DOWNLOAD_NAME || w.error || w.item) { event.preventDefault(); return }
+    item.setSavePath(w.tempPath)
+    w.item = item
+    w.markStarted()
+    item.once('done', (_e, st) => {
+      if (st === 'completed') w.markDone(true)
+      else webcamFailed(s, st)
+    })
+  })
+}
+
+/** Move / transcode the webcam recording next to the output. Returns its final path, if any. */
+async function saveWebcam(s: Session, outPath: string, raw: boolean, ok: boolean): Promise<string | undefined> {
+  const w = s.webcam
+  if (!w) return undefined
+  let size: number
+  try { size = statSync(w.tempPath).size } catch { size = 0 }
+  if (!ok || size === 0) {
+    webcamFailed(s, w.error ?? t('recorder:errors.noData'))
+    return undefined
+  }
+  const webmDest = sidecarPath(outPath, 'webcam.webm')
+  if (!raw && !quitting && s.settings.format === 'mp4') {
+    const dest = sidecarPath(outPath, 'webcam.mp4')
+    try {
+      ffmpegRun = runFfmpeg(buildWebcamTranscodeArgs(w.tempPath, dest, s.settings.quality))
+      await ffmpegRun.done
+      return dest
+    } catch {
+      await rm(dest, { force: true }).catch(() => undefined)
+      // fall back to the original webm below
+    } finally {
+      ffmpegRun = null
+    }
+  }
+  try {
+    await copyFile(w.tempPath, webmDest)
+    return webmDest
+  } catch (e) {
+    await rm(webmDest, { force: true }).catch(() => undefined)
+    webcamFailed(s, e instanceof Error ? e.message : String(e))
+    return undefined
+  }
 }
 
 async function discardTemp(s: Session | null): Promise<void> {
   if (!s) return
   s.stream.destroy()
   await rm(s.tempPath, { force: true }).catch(() => undefined)
+  if (s.webcam) {
+    // A download still in flight is cancelled with its window; give it no chance to recreate the file.
+    s.webcam.error ??= 'discarded'
+    s.webcam.markStarted(); s.webcam.markDone(false)
+    if (s.webcam.item?.getState() === 'progressing') s.webcam.item.cancel()
+    await rm(s.webcam.tempPath, { force: true }).catch(() => undefined)
+  }
 }
 
 function resetToIdle(patch: Partial<RecorderStatus> = {}): void {
@@ -237,6 +432,11 @@ export async function startRecording(req: RecordingRequest): Promise<void> {
     if (microphone && process.platform === 'darwin') {
       microphone = await systemPreferences.askForMediaAccess('microphone').catch(() => false)
     }
+    const webcamSettings = normalizeWebcam(rec.webcam)
+    let webcamDenied = false
+    if (webcamSettings.enabled && process.platform === 'darwin') {
+      webcamDenied = !(await systemPreferences.askForMediaAccess('camera').catch(() => false))
+    }
 
     const sources = await desktopCapturer.getSources({ types: ['screen'], thumbnailSize: { width: 0, height: 0 } })
     const source = pickSource(sources, display)
@@ -246,12 +446,18 @@ export async function startRecording(req: RecordingRequest): Promise<void> {
     mkdirSync(dir, { recursive: true })
     const tempPath = join(dir, `rec-${Date.now()}.webm`)
     const stream = createWriteStream(tempPath)
-    const s: Session = { req, display, settings: rec, microphone, source, tempPath, stream, bytes: 0 }
+    const stamp = basename(tempPath, '.webm')
+    const s: Session = {
+      req, display, settings: rec, microphone, source, tempPath, stream, bytes: 0,
+      cursor: { raw: [], originAt: 0, pausedMs: 0, pausedSince: 0, synced: false },
+      webcam: webcamSettings.enabled ? createWebcamState(join(dir, `${stamp}.webcam.webm`)) : null
+    }
     stream.on('error', (e) => { s.writeError = e })
     session_ = s
 
     installDisplayMediaHandler(s)
     publish({ state: 'countdown', elapsedMs: 0, countdown: rec.countdownSeconds || undefined, error: undefined, outputPath: undefined })
+    if (webcamDenied) webcamFailed(s, 'denied', 'settings:recording.webcamDenied')
 
     const win = openRecorderWindow()
     openHud(display, req.region)
@@ -281,6 +487,7 @@ export async function startRecording(req: RecordingRequest): Promise<void> {
     startedAt = Date.now(); pausedAt = 0; pausedTotal = 0
     publish({ state: 'recording', countdown: undefined })
     tick = setInterval(() => publish(), 250)
+    startCursor(s)
 
     // A short-lived user gesture lets getDisplayMedia run in the hidden window without a visible click.
     await recWin?.webContents.executeJavaScript('void 0', true).catch(() => undefined)
@@ -316,6 +523,7 @@ export async function stopRecording(): Promise<void> {
 export function pauseRecording(): void {
   if (state !== 'recording') return
   pausedAt = Date.now()
+  if (session_) pauseCursor(session_)
   send(recWin, 'recorder:command', { type: 'pause' })
   publish({ state: 'paused' })
 }
@@ -324,6 +532,7 @@ export function resumeRecording(): void {
   if (state !== 'paused') return
   pausedTotal += Date.now() - pausedAt
   pausedAt = 0
+  if (session_) resumeCursor(session_)
   send(recWin, 'recorder:command', { type: 'resume' })
   publish({ state: 'recording' })
 }
@@ -384,12 +593,14 @@ function notifySaved(path: string, raw: boolean): void {
 
 async function finalize(s: Session, rendererError?: string): Promise<void> {
   await closeStream(s)
-  closeWindow(recWin); recWin = null
   let size: number
   try { size = statSync(s.tempPath).size } catch { size = 0 }
   if (size === 0 || s.writeError) {
     return fail(rendererError ?? s.writeError?.message ?? t('recorder:errors.noData'))
   }
+  // The webcam file is handed over as a download from the hidden window: it must stay open until that completes.
+  const webcamOk = s.webcam ? await waitWebcam(s.webcam) : false
+  closeWindow(recWin); recWin = null
 
   const rec = s.settings
   let outPath: string | undefined
@@ -444,12 +655,16 @@ async function finalize(s: Session, rendererError?: string): Promise<void> {
     }
   }
 
+  const cursorPath = await writeCursorTrack(s, outPath, { width, height }, raw)
+  const webcamPath = await saveWebcam(s, outPath, raw, webcamOk)
   try {
-    addItem({ kind: 'video', path: outPath, width, height, durationMs })
+    addItem({ kind: 'video', path: outPath, width, height, durationMs, cursorPath, webcamPath })
   } catch (e) {
+    for (const p of [cursorPath, webcamPath]) if (p) await rm(p, { force: true }).catch(() => undefined)
     return fail(e instanceof Error ? e.message : String(e))
   }
   await rm(s.tempPath, { force: true }).catch(() => undefined)
+  if (s.webcam) await rm(s.webcam.tempPath, { force: true }).catch(() => undefined)
   resetToIdle({ outputPath: outPath })
   toast('success', raw ? 'recorder:toast.savedRaw' : 'recorder:toast.saved', { name: basename(outPath) })
   notifySaved(outPath, raw)
@@ -459,6 +674,7 @@ async function finalize(s: Session, rendererError?: string): Promise<void> {
 
 export function registerRecorder(): void {
   installPermissionHandlers()
+  installDownloadHandler()
 
   handle('recorder:start', async (_win, req) => { await startRecording(req) })
   handle('recorder:stop', async () => { await stopRecording() })
@@ -468,6 +684,8 @@ export function registerRecorder(): void {
   handle('recorder:status', (win) => {
     // The hidden host calls this once its command listener is registered: that is its "ready" signal.
     if (win && win === recWin && readyResolve) { readyResolve(); readyResolve = null }
+    // ...and calls it again right after MediaRecorder.start(): that aligns the cursor track with the first frame.
+    else if (win && win === recWin && session_ && (state === 'recording' || state === 'paused')) syncCursor(session_)
     return getRecorderStatus()
   })
   handle('recorder:chunk', async (win, data) => {

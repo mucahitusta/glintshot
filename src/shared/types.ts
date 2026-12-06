@@ -33,6 +33,14 @@ export interface RecordingSettings {
   format: 'mp4' | 'gif'
   /** 0..51 (x264 CRF). Lower = better. */
   quality: number
+  /** Also record a camera into a separate `<name>.webcam.(webm|mp4)` file next to the recording. */
+  webcam: WebcamSettings
+}
+
+export interface WebcamSettings {
+  enabled: boolean
+  /** MediaDeviceInfo.deviceId of the camera; null = system default */
+  deviceId: string | null
 }
 
 export interface Settings {
@@ -63,6 +71,10 @@ export interface LibraryItem {
   height: number
   bytes: number
   durationMs?: number
+  /** Video only: `<name>.cursor.json` sidecar (see `parseCursorTrack` in shared/recording) */
+  cursorPath?: string
+  /** Video only: separate webcam recording (`<name>.webcam.mp4` or `.webm`) */
+  webcamPath?: string
 }
 
 export interface Rect { x: number; y: number; width: number; height: number }

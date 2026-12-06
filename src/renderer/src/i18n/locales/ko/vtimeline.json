@@ -1,0 +1,91 @@
+{
+  "lanes": "타임라인 트랙",
+  "ruler": "시간 눈금자 — 클릭하거나 끌어서 재생 헤드를 이동하고, Shift를 누르면 스냅됩니다",
+  "playhead": "재생 헤드",
+  "tracks_other": "트랙 {{count}}개",
+  "emptyHint": "여기에 미디어를 끌어다 놓거나 도구 모음에서 트랙을 추가하세요",
+  "keyframe": "키프레임 ({{props}}) — 끌어서 이동, Delete로 삭제",
+  "hasKeyframes": "키프레임 있음",
+  "hasEffects": "효과 있음",
+  "muted": "오디오 음소거됨",
+  "fadeIn": "끌어서 페이드 인 설정",
+  "fadeOut": "끌어서 페이드 아웃 설정",
+  "transitionIn": "시작 전환: {{kind}}",
+  "transitionOut": "끝 전환: {{kind}}",
+  "type": {
+    "video": "동영상",
+    "image": "이미지",
+    "audio": "오디오",
+    "text": "텍스트",
+    "shape": "도형",
+    "region": "영역 효과",
+    "subtitle": "자막"
+  },
+  "trackKind": {
+    "video": "동영상 트랙",
+    "overlay": "오버레이 트랙",
+    "audio": "오디오 트랙",
+    "subtitle": "자막 트랙"
+  },
+  "toolbar": {
+    "label": "타임라인 도구",
+    "split": "재생 헤드에서 분할 (S)",
+    "delete": "삭제 (Del)",
+    "rippleDelete": "리플 삭제 (Shift+Del)",
+    "snapping": "스냅 (Alt를 누르면 일시 해제)",
+    "addTrack": "트랙 추가",
+    "time": "재생 헤드 시간 / 길이",
+    "zoom": "타임라인 확대/축소",
+    "zoomIn": "확대 (+)",
+    "zoomOut": "축소 (−)",
+    "fit": "프로젝트 전체 보기"
+  },
+  "track": {
+    "name": "트랙 이름",
+    "rename": "{{name}} — 두 번 클릭하여 이름 변경",
+    "renameHint": "두 번 클릭하여 이름 변경",
+    "reorder": "{{name}} 순서 변경 (끌기 또는 Alt+방향키)",
+    "dragHint": "끌어서 순서 변경",
+    "hide": "트랙 숨기기",
+    "show": "트랙 표시",
+    "lock": "트랙 잠금",
+    "unlock": "트랙 잠금 해제",
+    "mute": "트랙 음소거",
+    "unmute": "트랙 음소거 해제",
+    "solo": "솔로",
+    "volume": "트랙 볼륨",
+    "volumeValue": "트랙 볼륨: {{value}}%",
+    "delete": "트랙 삭제",
+    "deleteTitle": "“{{name}}”을(를) 삭제할까요?",
+    "deleteMessage_other": "이 트랙에는 클립이 {{count}}개 있습니다. 트랙과 함께 삭제됩니다."
+  },
+  "marker": {
+    "aria": "마커 {{name}}",
+    "hint": "클릭하면 이동, 끌면 위치 변경, 두 번 클릭하면 이름 변경",
+    "name": "마커 이름",
+    "unnamed": "마커"
+  },
+  "camera": {
+    "row": "카메라",
+    "keyframe": "카메라 키프레임 ({{props}}) — 끌어서 이동, Delete로 삭제"
+  },
+  "menu": {
+    "clipLabel": "클립 작업",
+    "laneLabel": "트랙 작업",
+    "markerLabel": "마커 작업",
+    "split": "재생 헤드에서 분할",
+    "cut": "잘라내기",
+    "copy": "복사",
+    "paste": "붙여넣기",
+    "pasteHere": "여기에 붙여넣기",
+    "duplicate": "복제",
+    "delete": "삭제",
+    "rippleDelete": "리플 삭제",
+    "speed": "속도 {{speed}}×",
+    "muteClip": "클립 오디오 음소거",
+    "addMarker": "여기에 마커 추가",
+    "goToMarker": "마커로 이동",
+    "renameMarker": "마커 이름 변경",
+    "deleteMarker": "마커 삭제"
+  }
+}

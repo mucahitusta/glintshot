@@ -1,0 +1,93 @@
+{
+  "lanes": "Pistes de la timeline",
+  "ruler": "Règle temporelle — cliquez ou faites glisser pour déplacer la tête de lecture, maintenez Maj pour aimanter",
+  "playhead": "Tête de lecture",
+  "tracks_one": "{{count}} piste",
+  "tracks_other": "{{count}} pistes",
+  "emptyHint": "Déposez des médias ici ou ajoutez une piste depuis la barre d'outils",
+  "keyframe": "Image clé ({{props}}) — glisser pour déplacer, Suppr pour retirer",
+  "hasKeyframes": "Contient des images clés",
+  "hasEffects": "Contient des effets",
+  "muted": "Audio coupé",
+  "fadeIn": "Faites glisser pour régler le fondu d'entrée",
+  "fadeOut": "Faites glisser pour régler le fondu de sortie",
+  "transitionIn": "Transition d'entrée : {{kind}}",
+  "transitionOut": "Transition de sortie : {{kind}}",
+  "type": {
+    "video": "Vidéo",
+    "image": "Image",
+    "audio": "Audio",
+    "text": "Texte",
+    "shape": "Forme",
+    "region": "Effet de zone",
+    "subtitle": "Sous-titre"
+  },
+  "trackKind": {
+    "video": "Piste vidéo",
+    "overlay": "Piste de superposition",
+    "audio": "Piste audio",
+    "subtitle": "Piste de sous-titres"
+  },
+  "toolbar": {
+    "label": "Outils de la timeline",
+    "split": "Diviser à la tête de lecture (S)",
+    "delete": "Supprimer (Del)",
+    "rippleDelete": "Supprimer et combler (Shift+Del)",
+    "snapping": "Magnétisme (maintenez Alt pour l'ignorer)",
+    "addTrack": "Ajouter une piste",
+    "time": "Position de la tête de lecture / durée",
+    "zoom": "Zoom de la timeline",
+    "zoomIn": "Zoom avant (+)",
+    "zoomOut": "Zoom arrière (−)",
+    "fit": "Ajuster à tout le projet"
+  },
+  "track": {
+    "name": "Nom de la piste",
+    "rename": "{{name}} — double-cliquez pour renommer",
+    "renameHint": "Double-cliquez pour renommer",
+    "reorder": "Réorganiser {{name}} (glisser, ou Alt+touches fléchées)",
+    "dragHint": "glisser pour réorganiser",
+    "hide": "Masquer la piste",
+    "show": "Afficher la piste",
+    "lock": "Verrouiller la piste",
+    "unlock": "Déverrouiller la piste",
+    "mute": "Couper le son de la piste",
+    "unmute": "Réactiver le son de la piste",
+    "solo": "Solo",
+    "volume": "Volume de la piste",
+    "volumeValue": "Volume de la piste : {{value}} %",
+    "delete": "Supprimer la piste",
+    "deleteTitle": "Supprimer « {{name}} » ?",
+    "deleteMessage_one": "Cette piste contient {{count}} clip. Il sera supprimé avec la piste.",
+    "deleteMessage_other": "Cette piste contient {{count}} clips. Ils seront supprimés avec la piste."
+  },
+  "marker": {
+    "aria": "Marqueur {{name}}",
+    "hint": "cliquer pour y aller, glisser pour déplacer, double-cliquer pour renommer",
+    "name": "Nom du marqueur",
+    "unnamed": "Marqueur"
+  },
+  "camera": {
+    "row": "Caméra",
+    "keyframe": "Image clé de caméra ({{props}}) — glisser pour déplacer, Suppr pour retirer"
+  },
+  "menu": {
+    "clipLabel": "Actions du clip",
+    "laneLabel": "Actions de la piste",
+    "markerLabel": "Actions du marqueur",
+    "split": "Diviser à la tête de lecture",
+    "cut": "Couper",
+    "copy": "Copier",
+    "paste": "Coller",
+    "pasteHere": "Coller ici",
+    "duplicate": "Dupliquer",
+    "delete": "Supprimer",
+    "rippleDelete": "Supprimer et combler",
+    "speed": "Vitesse {{speed}}×",
+    "muteClip": "Couper le son du clip",
+    "addMarker": "Ajouter un marqueur ici",
+    "goToMarker": "Aller au marqueur",
+    "renameMarker": "Renommer le marqueur",
+    "deleteMarker": "Supprimer le marqueur"
+  }
+}

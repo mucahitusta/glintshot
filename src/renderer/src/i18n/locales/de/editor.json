@@ -39,7 +39,9 @@
     "bringForward": "Eine Ebene nach vorne",
     "sendBackward": "Eine Ebene nach hinten",
     "bringToFront": "In den Vordergrund",
-    "sendToBack": "In den Hintergrund"
+    "sendToBack": "In den Hintergrund",
+    "copyPath": "Pfad kopieren",
+    "copyPathTip": "Speichern und Dateipfad kopieren"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "Farbe",
     "strokeWidth": "Linienstärke",
     "fill": "Füllung",
-    "fills": { "none": "Keine", "semi": "Transparent", "solid": "Deckend" },
+    "fills": {
+      "none": "Keine",
+      "semi": "Transparent",
+      "solid": "Deckend"
+    },
     "opacity": "Deckkraft",
     "shadow": "Schatten",
     "head": "Pfeilspitze",
-    "heads": { "filled": "Gefüllt", "open": "Offen", "none": "Keine" },
+    "heads": {
+      "filled": "Gefüllt",
+      "open": "Offen",
+      "none": "Keine"
+    },
     "fontSize": "Schriftgröße",
     "bold": "Fett",
     "background": "Hintergrundfeld",
@@ -97,6 +107,7 @@
     "saveFailed": "Das Bild konnte nicht gespeichert werden",
     "openFailed": "Dieses Bild konnte nicht geöffnet werden",
     "loadFailed": "Das Bild konnte nicht geladen werden",
-    "exportFailed": "Das Bild konnte nicht gerendert werden"
+    "exportFailed": "Das Bild konnte nicht gerendert werden",
+    "pathCopied": "Pfad kopiert: {{path}}"
   }
 }

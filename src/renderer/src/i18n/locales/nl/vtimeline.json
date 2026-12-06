@@ -1,0 +1,93 @@
+{
+  "lanes": "Tijdlijnsporen",
+  "ruler": "Tijdliniaal — klik of sleep om de afspeelkop te verplaatsen, houd Shift ingedrukt om vast te klikken",
+  "playhead": "Afspeelkop",
+  "tracks_one": "{{count}} spoor",
+  "tracks_other": "{{count}} sporen",
+  "emptyHint": "Sleep media hierheen of voeg een spoor toe via de werkbalk",
+  "keyframe": "Keyframe ({{props}}) — sleep om te verplaatsen, Delete om te verwijderen",
+  "hasKeyframes": "Heeft keyframes",
+  "hasEffects": "Heeft effecten",
+  "muted": "Audio gedempt",
+  "fadeIn": "Sleep om de fade-in in te stellen",
+  "fadeOut": "Sleep om de fade-out in te stellen",
+  "transitionIn": "Overgang in: {{kind}}",
+  "transitionOut": "Overgang uit: {{kind}}",
+  "type": {
+    "video": "Video",
+    "image": "Afbeelding",
+    "audio": "Audio",
+    "text": "Tekst",
+    "shape": "Vorm",
+    "region": "Regio-effect",
+    "subtitle": "Ondertitel"
+  },
+  "trackKind": {
+    "video": "Videospoor",
+    "overlay": "Overlayspoor",
+    "audio": "Audiospoor",
+    "subtitle": "Ondertitelspoor"
+  },
+  "toolbar": {
+    "label": "Tijdlijngereedschap",
+    "split": "Splitsen bij afspeelkop (S)",
+    "delete": "Verwijderen (Del)",
+    "rippleDelete": "Verwijderen met opschuiven (Shift+Del)",
+    "snapping": "Magnetisch uitlijnen (houd Alt ingedrukt om te negeren)",
+    "addTrack": "Spoor toevoegen",
+    "time": "Tijd van afspeelkop / duur",
+    "zoom": "Tijdlijn zoomen",
+    "zoomIn": "Inzoomen (+)",
+    "zoomOut": "Uitzoomen (−)",
+    "fit": "Hele project passend maken"
+  },
+  "track": {
+    "name": "Spoornaam",
+    "rename": "{{name}} — dubbelklik om de naam te wijzigen",
+    "renameHint": "Dubbelklik om de naam te wijzigen",
+    "reorder": "{{name}} herschikken (slepen, of Alt+pijltoetsen)",
+    "dragHint": "sleep om te herschikken",
+    "hide": "Spoor verbergen",
+    "show": "Spoor tonen",
+    "lock": "Spoor vergrendelen",
+    "unlock": "Spoor ontgrendelen",
+    "mute": "Spoor dempen",
+    "unmute": "Spoor dempen opheffen",
+    "solo": "Solo",
+    "volume": "Spoorvolume",
+    "volumeValue": "Spoorvolume: {{value}}%",
+    "delete": "Spoor verwijderen",
+    "deleteTitle": "“{{name}}” verwijderen?",
+    "deleteMessage_one": "Dit spoor bevat {{count}} clip. De clip wordt samen met het spoor verwijderd.",
+    "deleteMessage_other": "Dit spoor bevat {{count}} clips. De clips worden samen met het spoor verwijderd."
+  },
+  "marker": {
+    "aria": "Markering {{name}}",
+    "hint": "klik om ernaartoe te gaan, sleep om te verplaatsen, dubbelklik om de naam te wijzigen",
+    "name": "Naam van markering",
+    "unnamed": "Markering"
+  },
+  "camera": {
+    "row": "Camera",
+    "keyframe": "Camerakeyframe ({{props}}) — sleep om te verplaatsen, Delete om te verwijderen"
+  },
+  "menu": {
+    "clipLabel": "Clipacties",
+    "laneLabel": "Spoonacties",
+    "markerLabel": "Markeringsacties",
+    "split": "Splitsen bij afspeelkop",
+    "cut": "Knippen",
+    "copy": "Kopiëren",
+    "paste": "Plakken",
+    "pasteHere": "Hier plakken",
+    "duplicate": "Dupliceren",
+    "delete": "Verwijderen",
+    "rippleDelete": "Verwijderen met opschuiven",
+    "speed": "Snelheid {{speed}}×",
+    "muteClip": "Clipaudio dempen",
+    "addMarker": "Hier markering toevoegen",
+    "goToMarker": "Naar markering",
+    "renameMarker": "Markering hernoemen",
+    "deleteMarker": "Markering verwijderen"
+  }
+}

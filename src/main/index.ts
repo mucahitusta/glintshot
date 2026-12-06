@@ -1,13 +1,14 @@
 import { app, BrowserWindow, dialog, Menu, shell } from 'electron'
 import { handle } from './ipc'
-import { registerSettingsIpc, getSettings, onSettingsChanged } from './settings'
+import { copyText } from './clipboard'
+import { registerSettingsIpc, getSettings, isFirstRun, onSettingsChanged, setSettings } from './settings'
 import { registerLibraryIpc } from './library'
 import { showMainWindow } from './windows'
 import { registerCapture, startCapture } from './capture'
 import { existsSync } from 'node:fs'
 import { parseCliAction } from '../shared/cli'
 import { openImageInEditor } from './editor'
-import { openVideoInEditor } from './video'
+import { openVideoEditor, registerComp } from './comp'
 import { stopRecording } from './recorder'
 import { registerHotkeys, unregisterHotkeys } from './hotkeys'
 import { createTray } from './tray'
@@ -30,7 +31,7 @@ if (!app.requestSingleInstanceLock()) {
       case 'stopRecording': void stopRecording(); break
       case 'open': showMainWindow(action.route); break
       case 'edit': if (existsSync(action.path)) openImageInEditor(action.path); break
-      case 'video': void openVideoInEditor(action.path && existsSync(action.path) ? action.path : undefined); break
+      case 'video': void openVideoEditor(action.path && existsSync(action.path) ? action.path : undefined); break
     }
     return true
   }
@@ -58,24 +59,32 @@ if (!app.requestSingleInstanceLock()) {
     })
     handle('app:showMainWindow', (_w, route) => { showMainWindow(route) })
     handle('app:quit', () => app.quit())
+    handle('app:copyText', (_w, text) => { copyText(text) })
 
     registerCapture()
     registerEditor()
     registerRecorder()
     registerVideo()
+    registerComp()
     registerHotkeys()
     createTray()
 
+    // The Windows installer writes the same Run entry ("Glintshot", --hidden) when "Start with Windows" is ticked.
+    const loginOpts = { args: ['--hidden'], ...(process.platform === 'win32' ? { name: 'Glintshot' } : {}) }
     const applyLogin = (): void => {
       if (process.platform === 'linux') return
-      app.setLoginItemSettings({ openAtLogin: getSettings().launchAtStartup, args: ['--hidden'] })
+      app.setLoginItemSettings({ ...loginOpts, openAtLogin: getSettings().launchAtStartup })
+    }
+    if (process.platform === 'win32' && isFirstRun() && app.getLoginItemSettings(loginOpts).openAtLogin) {
+      setSettings({ launchAtStartup: true })
     }
     applyLogin()
     onSettingsChanged((s, prev) => { if (s.launchAtStartup !== prev.launchAtStartup) applyLogin() })
 
     if (!runCli(process.argv) && !startHidden) showMainWindow()
 
-    app.on('activate', () => { if (BrowserWindow.getAllWindows().length === 0) showMainWindow() })
+    // Hidden windows (pre-warmed capture overlays) do not count.
+    app.on('activate', () => { if (BrowserWindow.getAllWindows().every((w) => !w.isVisible())) showMainWindow() })
   })
 
   // Keep running in the tray when all windows are closed.

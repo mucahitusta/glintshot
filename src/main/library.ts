@@ -88,8 +88,12 @@ export function removeItem(id: string, deleteFile: boolean): void {
   const idx = list.findIndex((i) => i.id === id)
   if (idx < 0) return
   const [item] = list.splice(idx, 1)
-  if (deleteFile && existsSync(item.path)) {
-    try { unlinkSync(item.path) } catch { /* file locked or already gone */ }
+  if (deleteFile) {
+    // Recording sidecars (cursor track, webcam) go with the video.
+    for (const p of [item.path, item.cursorPath, item.webcamPath]) {
+      if (!p || !existsSync(p)) continue
+      try { unlinkSync(p) } catch { /* file locked or already gone */ }
+    }
   }
   persist()
 }

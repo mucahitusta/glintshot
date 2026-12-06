@@ -2,7 +2,7 @@
 import { BrowserWindow, dialog, nativeImage, type NativeImage } from 'electron'
 import { existsSync } from 'node:fs'
 import { mkdir, writeFile } from 'node:fs/promises'
-import { basename, dirname, extname, join } from 'node:path'
+import { basename, dirname, extname, join, resolve } from 'node:path'
 import type { ImageFormat } from '../shared/types'
 import { copyImage } from './clipboard'
 import { handle } from './ipc'
@@ -83,6 +83,7 @@ async function saveEditedImage(win: BrowserWindow | null, dataUrl: string, opts:
   } else {
     target = nextOutputPath(ext, 'edit')
   }
+  target = resolve(target)
   await mkdir(dirname(target), { recursive: true })
   await writeFile(target, buffer)
   // The picked file name may carry another extension than the data we hold; the data wins for library metadata.

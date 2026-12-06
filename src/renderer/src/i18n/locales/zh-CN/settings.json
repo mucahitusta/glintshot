@@ -81,7 +81,19 @@
     "systemAudioDesc": "录制电脑播放的声音。",
     "systemAudioLinux": "在 Linux 上，系统音频可能不可用，具体取决于桌面环境和音频服务器。",
     "showCursor": "显示鼠标光标",
-    "showCursorDesc": "在录像中包含鼠标指针。"
+    "showCursorDesc": "在录像中包含鼠标指针。",
+    "webcamCard": {
+      "title": "摄像头",
+      "desc": "在录制屏幕的同时录制摄像头画面，并另存为录制文件旁的单独文件。"
+    },
+    "webcam": "录制摄像头",
+    "webcamDesc": "保存一段单独的摄像头视频，可在视频编辑器中叠放到录屏上。",
+    "webcamDevice": "摄像头",
+    "webcamDefault": "系统默认",
+    "webcamFallback": "摄像头 {{n}}",
+    "webcamMissing": "所选摄像头（未连接）",
+    "webcamError": "无法录制摄像头。屏幕录制不受影响。（{{message}}）",
+    "webcamDenied": "摄像头访问被拒绝。请在系统设置的“隐私与安全性”>“摄像头”中允许 Glintshot。屏幕将在不含摄像头的情况下录制。"
   },
   "hotkeys": {
     "title": "键盘快捷键",

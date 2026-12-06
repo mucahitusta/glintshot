@@ -1,0 +1,182 @@
+{
+  "panels": {
+    "text": "Testo",
+    "elements": "Elementi",
+    "transitions": "Transizioni",
+    "effects": "Effetti"
+  },
+  "common": {
+    "noResults": "Nessun risultato per “{{query}}”."
+  },
+  "text": {
+    "helper": "Aggiungi un livello di testo o un modello animato alla testina. Passa il mouse su una scheda per l'anteprima, trascinala sul visualizzatore o sulla timeline.",
+    "addText": "Aggiungi testo",
+    "heading": "Titolo",
+    "subheading": "Sottotitolo",
+    "body": "Corpo",
+    "headingText": "Aggiungi un titolo",
+    "subheadingText": "Aggiungi un sottotitolo",
+    "bodyText": "Aggiungi un breve testo",
+    "sample": "Aa",
+    "quickHint": "Aggiungi {{name}} alla testina",
+    "search": "Cerca modelli",
+    "addHint": "Aggiungi “{{name}}” alla testina (o trascinalo sul visualizzatore o sulla timeline)",
+    "categories": {
+      "title": "Titoli",
+      "lowerThird": "Terzi inferiori",
+      "callout": "Callout",
+      "social": "Social",
+      "caption": "Didascalie"
+    }
+  },
+  "templates": {
+    "bigTitle": "Titolo grande",
+    "titleSubtitle": "Titolo + sottotitolo",
+    "minimalTitle": "Minimale",
+    "cinematicTitle": "Cinematografico",
+    "lowerThird": "Terzo inferiore",
+    "lowerThirdBoxed": "Terzo inferiore con riquadro",
+    "calloutArrow": "Callout con freccia",
+    "tag": "Tag",
+    "quote": "Citazione",
+    "chapterCard": "Scheda capitolo",
+    "endCard": "Scheda finale",
+    "stepBadge": "Badge del passaggio",
+    "countdown": "Conto alla rovescia",
+    "captionBar": "Barra didascalia",
+    "highlightBox": "Riquadro evidenziato",
+    "socialHandle": "Nome utente social"
+  },
+  "elements": {
+    "helper": "Forme, adesivi ed effetti area. Fai clic su uno per aggiungerlo alla testina, poi spostalo e ridimensionalo nel visualizzatore.",
+    "shapes": "Forme",
+    "stickers": "Adesivi",
+    "steps": "Numeri dei passaggi",
+    "stepHint": "Aggiungi il passaggio numero {{n}}",
+    "regions": "Effetti area",
+    "regionsHelper": "Agiscono su tutto ciò che sta sotto, dentro un riquadro: nascondi dati privati o attira l'attenzione.",
+    "addHint": "Aggiungi “{{name}}” alla testina",
+    "calloutText": "Guarda qui",
+    "subscribeText": "Iscriviti",
+    "items": {
+      "rect": "Rettangolo",
+      "roundedRect": "Rettangolo arrotondato",
+      "ellipse": "Cerchio",
+      "line": "Linea",
+      "arrow": "Freccia",
+      "highlight": "Riquadro evidenziato",
+      "callout": "Fumetto",
+      "subscribe": "Pulsante Iscriviti",
+      "region-blur": "Area sfocata",
+      "region-pixelate": "Area pixelata",
+      "region-spotlight": "Riflettore",
+      "region-magnify": "Lente d'ingrandimento"
+    }
+  },
+  "transitions": {
+    "helper": "Scegli una transizione per l'inizio delle clip selezionate. Passa il mouse su una scheda per l'anteprima.",
+    "duration": "Durata",
+    "seconds": "{{value}} s",
+    "applyAll": "Applica {{name}} a tutti i tagli",
+    "applyAllHint": "Imposta {{name}} su ogni clip delle tracce video che segue un'altra clip",
+    "applyHint": "Applica “{{name}}” alle clip selezionate (o trascinala su una clip nella timeline)",
+    "selectFirst": "Seleziona una o più clip nella timeline, poi fai clic su una transizione per applicarla.",
+    "noCuts": "Non ci sono ancora tagli tra le clip nelle tracce video.",
+    "appliedAll_one": "{{name}} applicata a {{count}} taglio.",
+    "appliedAll_other": "{{name}} applicata a {{count}} tagli.",
+    "kinds": {
+      "crossfade": "Dissolvenza incrociata",
+      "dipBlack": "Dissolvenza al nero",
+      "dipWhite": "Dissolvenza al bianco",
+      "slideLeft": "Scorrimento a sinistra",
+      "slideRight": "Scorrimento a destra",
+      "slideUp": "Scorrimento verso l'alto",
+      "slideDown": "Scorrimento verso il basso",
+      "wipeLeft": "Tendina a sinistra",
+      "wipeRight": "Tendina a destra",
+      "wipeUp": "Tendina verso l'alto",
+      "wipeDown": "Tendina verso il basso",
+      "zoomIn": "Zoom avanti",
+      "zoomOut": "Zoom indietro",
+      "blur": "Sfocatura"
+    }
+  },
+  "effects": {
+    "helper": "Aggiungi effetti e look alle clip selezionate. Regolali o rimuovili nell'ispettore.",
+    "search": "Cerca effetti",
+    "selectFirst": "Seleziona una clip video, immagine, testo o forma per aggiungere effetti.",
+    "added_one": "{{name}} aggiunto a {{count}} clip.",
+    "added_other": "{{name}} aggiunto a {{count}} clip.",
+    "addHint": "Aggiungi “{{name}}” alle clip selezionate",
+    "looksTitle": "Look",
+    "effectsTitle": "Effetti",
+    "looks": {
+      "vivid": {
+        "name": "Vivido",
+        "desc": "Colori e contrasto più intensi."
+      },
+      "blackWhite": {
+        "name": "Bianco e nero",
+        "desc": "Monocromatico classico con un tocco di contrasto."
+      },
+      "vintage": {
+        "name": "Vintage",
+        "desc": "Toni seppia caldi con angoli scuriti."
+      },
+      "cinematic": {
+        "name": "Cinematografico",
+        "desc": "Colori tenui, contrasto profondo e vignettatura."
+      },
+      "bright": {
+        "name": "Luminoso",
+        "desc": "Schiarisce i filmati scuri senza appiattirli."
+      },
+      "dreamy": {
+        "name": "Onirico",
+        "desc": "Messa a fuoco morbida con un delicato alone."
+      }
+    },
+    "items": {
+      "blur": {
+        "name": "Sfocatura",
+        "desc": "Ammorbidisce l'intera clip."
+      },
+      "pixelate": {
+        "name": "Pixel",
+        "desc": "Trasforma la clip in grandi blocchi quadrati."
+      },
+      "brightness": {
+        "name": "Luminosità",
+        "desc": "Rende la clip più chiara o più scura."
+      },
+      "contrast": {
+        "name": "Contrasto",
+        "desc": "Aumenta la differenza tra luci e ombre."
+      },
+      "saturation": {
+        "name": "Saturazione",
+        "desc": "Rende i colori più o meno intensi."
+      },
+      "hue": {
+        "name": "Rotazione tonalità",
+        "desc": "Ruota ogni colore lungo la ruota dei colori."
+      },
+      "grayscale": {
+        "name": "Scala di grigi",
+        "desc": "Rimuove il colore."
+      },
+      "sepia": {
+        "name": "Seppia",
+        "desc": "Toni marroni caldi da foto d'epoca."
+      },
+      "vignette": {
+        "name": "Vignettatura",
+        "desc": "Scurisce i bordi per incorniciare il soggetto."
+      },
+      "invert": {
+        "name": "Inverti",
+        "desc": "Scambia ogni colore con il suo opposto."
+      }
+    }
+  }
+}

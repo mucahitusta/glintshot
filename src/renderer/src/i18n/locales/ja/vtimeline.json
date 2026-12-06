@@ -1,0 +1,91 @@
+{
+  "lanes": "タイムライントラック",
+  "ruler": "タイムルーラー — クリックまたはドラッグで再生ヘッドを移動、Shift を押しながらスナップ",
+  "playhead": "再生ヘッド",
+  "tracks_other": "{{count}} 本のトラック",
+  "emptyHint": "ここにメディアをドロップするか、ツールバーからトラックを追加します",
+  "keyframe": "キーフレーム ({{props}}) — ドラッグで移動、Delete で削除",
+  "hasKeyframes": "キーフレームあり",
+  "hasEffects": "エフェクトあり",
+  "muted": "オーディオはミュート中",
+  "fadeIn": "ドラッグしてフェードインを設定",
+  "fadeOut": "ドラッグしてフェードアウトを設定",
+  "transitionIn": "開始トランジション: {{kind}}",
+  "transitionOut": "終了トランジション: {{kind}}",
+  "type": {
+    "video": "動画",
+    "image": "画像",
+    "audio": "オーディオ",
+    "text": "テキスト",
+    "shape": "図形",
+    "region": "領域エフェクト",
+    "subtitle": "字幕"
+  },
+  "trackKind": {
+    "video": "動画トラック",
+    "overlay": "オーバーレイトラック",
+    "audio": "オーディオトラック",
+    "subtitle": "字幕トラック"
+  },
+  "toolbar": {
+    "label": "タイムラインツール",
+    "split": "再生ヘッドで分割 (S)",
+    "delete": "削除 (Del)",
+    "rippleDelete": "リップル削除 (Shift+Del)",
+    "snapping": "スナップ (Alt を押している間は無効)",
+    "addTrack": "トラックを追加",
+    "time": "再生ヘッドの時間 / 長さ",
+    "zoom": "タイムラインのズーム",
+    "zoomIn": "拡大 (+)",
+    "zoomOut": "縮小 (−)",
+    "fit": "プロジェクト全体を表示"
+  },
+  "track": {
+    "name": "トラック名",
+    "rename": "{{name}} — ダブルクリックで名前を変更",
+    "renameHint": "ダブルクリックで名前を変更",
+    "reorder": "{{name}} を並べ替え (ドラッグ、または Alt+矢印キー)",
+    "dragHint": "ドラッグで並べ替え",
+    "hide": "トラックを非表示",
+    "show": "トラックを表示",
+    "lock": "トラックをロック",
+    "unlock": "トラックのロックを解除",
+    "mute": "トラックをミュート",
+    "unmute": "トラックのミュートを解除",
+    "solo": "ソロ",
+    "volume": "トラック音量",
+    "volumeValue": "トラック音量: {{value}}%",
+    "delete": "トラックを削除",
+    "deleteTitle": "「{{name}}」を削除しますか?",
+    "deleteMessage_other": "このトラックには {{count}} 個のクリップがあります。トラックと一緒に削除されます。"
+  },
+  "marker": {
+    "aria": "マーカー {{name}}",
+    "hint": "クリックで移動、ドラッグで位置変更、ダブルクリックで名前を変更",
+    "name": "マーカー名",
+    "unnamed": "マーカー"
+  },
+  "camera": {
+    "row": "カメラ",
+    "keyframe": "カメラキーフレーム ({{props}}) — ドラッグで移動、Delete で削除"
+  },
+  "menu": {
+    "clipLabel": "クリップの操作",
+    "laneLabel": "トラックの操作",
+    "markerLabel": "マーカーの操作",
+    "split": "再生ヘッドで分割",
+    "cut": "切り取り",
+    "copy": "コピー",
+    "paste": "貼り付け",
+    "pasteHere": "ここに貼り付け",
+    "duplicate": "複製",
+    "delete": "削除",
+    "rippleDelete": "リップル削除",
+    "speed": "速度 {{speed}}×",
+    "muteClip": "クリップのオーディオをミュート",
+    "addMarker": "ここにマーカーを追加",
+    "goToMarker": "マーカーへ移動",
+    "renameMarker": "マーカーの名前を変更",
+    "deleteMarker": "マーカーを削除"
+  }
+}

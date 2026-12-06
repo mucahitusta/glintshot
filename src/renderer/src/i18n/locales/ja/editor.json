@@ -39,7 +39,9 @@
     "bringForward": "前面へ移動",
     "sendBackward": "背面へ移動",
     "bringToFront": "最前面へ移動",
-    "sendToBack": "最背面へ移動"
+    "sendToBack": "最背面へ移動",
+    "copyPath": "パスをコピー",
+    "copyPathTip": "保存してファイルパスをコピー"
   },
   "formats": {
     "png": "PNG",
@@ -51,11 +53,19 @@
     "color": "色",
     "strokeWidth": "線の太さ",
     "fill": "塗りつぶし",
-    "fills": { "none": "なし", "semi": "薄く", "solid": "べた塗り" },
+    "fills": {
+      "none": "なし",
+      "semi": "薄く",
+      "solid": "べた塗り"
+    },
     "opacity": "不透明度",
     "shadow": "影",
     "head": "矢じり",
-    "heads": { "filled": "塗りつぶし", "open": "開いた形", "none": "なし" },
+    "heads": {
+      "filled": "塗りつぶし",
+      "open": "開いた形",
+      "none": "なし"
+    },
     "fontSize": "フォントサイズ",
     "bold": "太字",
     "background": "背景ボックス",
@@ -96,6 +106,7 @@
     "saveFailed": "画像を保存できませんでした",
     "openFailed": "その画像を開けませんでした",
     "loadFailed": "画像を読み込めませんでした",
-    "exportFailed": "画像をレンダリングできませんでした"
+    "exportFailed": "画像をレンダリングできませんでした",
+    "pathCopied": "パスをコピーしました: {{path}}"
   }
 }

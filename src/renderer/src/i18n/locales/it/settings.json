@@ -81,7 +81,19 @@
     "systemAudioDesc": "Cattura i suoni riprodotti dal computer.",
     "systemAudioLinux": "Su Linux l’audio di sistema potrebbe non essere disponibile, a seconda del desktop e del server audio.",
     "showCursor": "Mostra cursore del mouse",
-    "showCursorDesc": "Includi il puntatore nelle registrazioni."
+    "showCursorDesc": "Includi il puntatore nelle registrazioni.",
+    "webcamCard": {
+      "title": "Webcam",
+      "desc": "Registra la fotocamera insieme allo schermo, salvata come file separato accanto alla registrazione."
+    },
+    "webcam": "Registra la webcam",
+    "webcamDesc": "Salva un video separato della fotocamera che puoi posizionare sopra la registrazione nell'editor video.",
+    "webcamDevice": "Fotocamera",
+    "webcamDefault": "Predefinita di sistema",
+    "webcamFallback": "Fotocamera {{n}}",
+    "webcamMissing": "Fotocamera selezionata (non collegata)",
+    "webcamError": "Impossibile registrare la webcam. La registrazione dello schermo non è interessata. ({{message}})",
+    "webcamDenied": "L'accesso alla fotocamera è negato. Consenti Glintshot in Privacy e sicurezza > Fotocamera nelle Impostazioni di Sistema. Lo schermo viene registrato senza la webcam."
   },
   "hotkeys": {
     "title": "Scorciatoie da tastiera",

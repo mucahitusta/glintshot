@@ -1,0 +1,308 @@
+{
+  "sections": {
+    "text": "Tekst",
+    "shape": "Kształt",
+    "region": "Efekt obszaru",
+    "subtitle": "Napisy",
+    "transform": "Przekształcenie",
+    "textLook": "Tło i obrys",
+    "textAnim": "Animacja",
+    "crop": "Kadrowanie i kształt",
+    "speedAudio": "Prędkość i dźwięk",
+    "effects": "Efekty",
+    "transitions": "Przejścia",
+    "project": "Projekt",
+    "background": "Tło",
+    "frame": "Styl ramki",
+    "camera": "Kamera",
+    "audio": "Dźwięk",
+    "subtitleStyle": "Styl napisów"
+  },
+  "common": {
+    "none": "Brak"
+  },
+  "kf": {
+    "add": "Dodaj klatkę kluczową w miejscu kursora",
+    "remove": "Usuń klatkę kluczową w miejscu kursora",
+    "prev": "Poprzednia klatka kluczowa",
+    "next": "Następna klatka kluczowa",
+    "easing": "Wygładzanie klatki kluczowej",
+    "selected": "Wygładzanie wybranej klatki kluczowej",
+    "delete": "Usuń klatkę kluczową",
+    "deselect": "Zamknij"
+  },
+  "easing": {
+    "linear": "Liniowe",
+    "easeIn": "Ease in",
+    "easeOut": "Ease out",
+    "easeInOut": "Ease in-out",
+    "hold": "Przytrzymanie",
+    "back": "Back",
+    "elastic": "Elastic",
+    "bounce": "Bounce"
+  },
+  "transform": {
+    "x": "Pozycja X",
+    "y": "Pozycja Y",
+    "scale": "Skala",
+    "rotation": "Obrót",
+    "opacity": "Krycie",
+    "layout": "Układ",
+    "fit": "Dopasuj",
+    "fill": "Wypełnij",
+    "reset": "Resetuj przekształcenie",
+    "pip": {
+      "tl": "Obraz w obrazie, lewy górny róg",
+      "tr": "Obraz w obrazie, prawy górny róg",
+      "bl": "Obraz w obrazie, lewy dolny róg",
+      "br": "Obraz w obrazie, prawy dolny róg"
+    }
+  },
+  "crop": {
+    "left": "Przytnij z lewej",
+    "right": "Przytnij z prawej",
+    "top": "Przytnij z góry",
+    "bottom": "Przytnij z dołu",
+    "radius": "Promień rogów",
+    "reset": "Resetuj kadrowanie"
+  },
+  "speed": {
+    "speed": "Prędkość",
+    "presets": "Ustawienia prędkości",
+    "volume": "Głośność",
+    "mute": "Wycisz",
+    "fadeIn": "Narastanie",
+    "fadeOut": "Wyciszanie"
+  },
+  "effects": {
+    "empty": "Brak efektów. Dodaj jeden poniżej.",
+    "add": "Dodaj efekt",
+    "addPlaceholder": "+ Dodaj efekt…",
+    "amount": "Ilość",
+    "enable": "Włącz: {{name}}",
+    "up": "Przesuń w górę",
+    "down": "Przesuń w dół",
+    "remove": "Usuń efekt",
+    "kind": {
+      "blur": "Rozmycie",
+      "pixelate": "Pikselizacja",
+      "brightness": "Jasność",
+      "contrast": "Kontrast",
+      "saturation": "Nasycenie",
+      "hue": "Odcień",
+      "grayscale": "Skala szarości",
+      "sepia": "Sepia",
+      "vignette": "Winieta",
+      "invert": "Negatyw"
+    }
+  },
+  "transitions": {
+    "in": "Przejście wejściowe",
+    "out": "Przejście wyjściowe",
+    "duration": "Czas trwania",
+    "kind": {
+      "crossfade": "Zanikanie krzyżowe",
+      "dipBlack": "Przez czerń",
+      "dipWhite": "Przez biel",
+      "slideLeft": "Wsuń w lewo",
+      "slideRight": "Wsuń w prawo",
+      "slideUp": "Wsuń w górę",
+      "slideDown": "Wsuń w dół",
+      "wipeLeft": "Wymazanie w lewo",
+      "wipeRight": "Wymazanie w prawo",
+      "wipeUp": "Wymazanie w górę",
+      "wipeDown": "Wymazanie w dół",
+      "zoomIn": "Przybliżenie",
+      "zoomOut": "Oddalenie",
+      "blur": "Rozmycie"
+    }
+  },
+  "text": {
+    "content": "Tekst",
+    "placeholder": "Wpisz tekst",
+    "font": "Czcionka",
+    "size": "Rozmiar",
+    "weight": "Grubość",
+    "weights": {
+      "300": "Cienka",
+      "400": "Zwykła",
+      "500": "Średnia",
+      "600": "Półgruba",
+      "700": "Gruba",
+      "800": "Bardzo gruba",
+      "900": "Czarna"
+    },
+    "italic": "Kursywa",
+    "align": "Wyrównanie",
+    "aligns": {
+      "left": "Do lewej",
+      "center": "Do środka",
+      "right": "Do prawej"
+    },
+    "color": "Kolor",
+    "lineHeight": "Wysokość wiersza",
+    "letterSpacing": "Odstęp między literami",
+    "maxWidth": "Maks. szerokość"
+  },
+  "look": {
+    "background": "Tło",
+    "padding": "Margines wewnętrzny",
+    "radius": "Promień",
+    "stroke": "Obrys",
+    "strokeWidth": "Grubość obrysu",
+    "shadow": "Cień",
+    "shadowColor": "Kolor cienia",
+    "blur": "Rozmycie",
+    "offsetX": "Przesunięcie X",
+    "offsetY": "Przesunięcie Y"
+  },
+  "textAnim": {
+    "in": "Animacja wejścia",
+    "out": "Animacja wyjścia",
+    "duration": "Czas trwania",
+    "kind": {
+      "none": "Brak",
+      "fade": "Zanikanie",
+      "slideUp": "Wsuń w górę",
+      "slideDown": "Wsuń w dół",
+      "slideLeft": "Wsuń w lewo",
+      "slideRight": "Wsuń w prawo",
+      "pop": "Pop",
+      "typewriter": "Maszyna do pisania",
+      "wipe": "Wymazanie",
+      "blurIn": "Wyostrzenie",
+      "scaleIn": "Skalowanie"
+    }
+  },
+  "shape": {
+    "kind": "Kształt",
+    "kinds": {
+      "rect": "Prostokąt",
+      "ellipse": "Elipsa",
+      "line": "Linia",
+      "arrow": "Strzałka"
+    },
+    "width": "Szerokość",
+    "height": "Wysokość",
+    "fill": "Wypełnienie",
+    "stroke": "Obrys",
+    "strokeWidth": "Grubość obrysu",
+    "radius": "Promień rogów"
+  },
+  "region": {
+    "effect": "Efekt",
+    "effects": {
+      "blur": "Rozmycie",
+      "pixelate": "Pikselizacja",
+      "spotlight": "Reflektor",
+      "magnify": "Lupa"
+    },
+    "strength": "Siła",
+    "area": "Obszar",
+    "rect": {
+      "x": "Lewo",
+      "y": "Góra",
+      "width": "Szerokość",
+      "height": "Wysokość"
+    }
+  },
+  "subtitle": {
+    "text": "Tekst napisu",
+    "placeholder": "Tekst napisu",
+    "styleHint": "Czcionka, kolory i położenie wszystkich napisów ustawia się w sekcji Styl napisów, widocznej, gdy nie wybrano żadnego klipu."
+  },
+  "multi": {
+    "title": "Wybrane klipy: {{count}}",
+    "hint": "Zmiany dotyczą wszystkich"
+  },
+  "project": {
+    "banner": "Projekt",
+    "bannerHint": "Wybierz klip, aby go edytować",
+    "name": "Nazwa",
+    "size": "Płótno",
+    "sizes": {
+      "hd": "16:9",
+      "4k": "4K",
+      "vertical": "9:16",
+      "square": "1:1",
+      "portrait": "4:5",
+      "custom": "Własne"
+    },
+    "width": "Szerokość",
+    "height": "Wysokość",
+    "fps": "Liczba klatek na sekundę",
+    "fpsValue": "{{fps}} fps"
+  },
+  "background": {
+    "presets": "Gotowe tła",
+    "preset": {
+      "brand": "Błękit Glint do fioletu",
+      "ocean": "Błękit do cyjanu",
+      "night": "Granat nocy",
+      "sunset": "Zachód słońca",
+      "teal": "Głęboki morski",
+      "mist": "Mgła",
+      "ink": "Atrament",
+      "white": "Biały",
+      "accent": "Błękit Glint"
+    },
+    "kind": "Typ tła",
+    "kinds": {
+      "color": "Kolor",
+      "gradient": "Gradient",
+      "image": "Obraz",
+      "blur": "Rozmycie"
+    },
+    "color": "Kolor",
+    "from": "Od",
+    "to": "Do",
+    "angle": "Kąt",
+    "noImage": "Nie wybrano obrazu.",
+    "chooseImage": "Wybierz obraz…",
+    "imageError": "Nie można użyć tego pliku jako obrazu tła.",
+    "blurAmount": "Siła rozmycia"
+  },
+  "frame": {
+    "presets": "Gotowe ramki",
+    "preset": {
+      "none": "Brak",
+      "soft": "Delikatna",
+      "floating": "Unosząca się"
+    },
+    "inset": "Ramka z marginesem",
+    "padding": "Margines wewnętrzny",
+    "radius": "Promień rogów",
+    "shadow": "Cień"
+  },
+  "camera": {
+    "zoom": "Powiększenie",
+    "x": "Środek X",
+    "y": "Środek Y",
+    "auto": "Automatyczne powiększenie",
+    "autoZoom": "Poziom powiększenia",
+    "autoButton": "Automatyczne powiększenie według kursora",
+    "remove": "Usuń powiększenie",
+    "autoHint": "Przybliża w miejscu, gdzie zatrzymuje się kursor, i podąża za nim. Zastępuje bieżącą animację kamery.",
+    "noCursor": "Automatyczne powiększenie wymaga nagrania ekranu ze ścieżką kursora na osi czasu.",
+    "noSamples": "Ścieżka kursora nie zawiera ruchu w tym klipie.",
+    "noDwell": "Kursor nigdy nie zatrzymał się na tyle długo, by przybliżyć.",
+    "applied": "Zastosowano automatyczne powiększenie.",
+    "readError": "Nie można odczytać ścieżki kursora."
+  },
+  "audio": {
+    "master": "Głośność główna",
+    "ducking": "Automatyczne wyciszanie (ducking)",
+    "duckingHint": "Zmniejsza głośność ścieżek muzycznych, gdy odtwarzany jest inny dźwięk (głos).",
+    "amount": "Ilość",
+    "musicTracks": "Ścieżki muzyczne",
+    "noAudioTracks": "Brak ścieżek dźwiękowych.",
+    "attack": "Attack",
+    "release": "Release"
+  },
+  "subStyle": {
+    "position": "Położenie",
+    "top": "Góra",
+    "bottom": "Dół",
+    "margin": "Margines"
+  }
+}

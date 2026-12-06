@@ -81,7 +81,19 @@
     "systemAudioDesc": "Przechwytuj dźwięk odtwarzany przez komputer.",
     "systemAudioLinux": "W systemie Linux dźwięk systemowy może być niedostępny, zależnie od środowiska pulpitu i serwera dźwięku.",
     "showCursor": "Pokazuj kursor myszy",
-    "showCursorDesc": "Uwzględnij wskaźnik w nagraniach."
+    "showCursorDesc": "Uwzględnij wskaźnik w nagraniach.",
+    "webcamCard": {
+      "title": "Kamera internetowa",
+      "desc": "Nagrywaj obraz z kamery razem z ekranem, zapisany jako osobny plik obok nagrania."
+    },
+    "webcam": "Nagrywaj kamerę internetową",
+    "webcamDesc": "Zapisuje osobne wideo z kamery, które można umieścić nad nagraniem w edytorze wideo.",
+    "webcamDevice": "Kamera",
+    "webcamDefault": "Domyślna systemowa",
+    "webcamFallback": "Kamera {{n}}",
+    "webcamMissing": "Wybrana kamera (niepodłączona)",
+    "webcamError": "Nie udało się nagrać obrazu z kamery. Nagranie ekranu nie jest naruszone. ({{message}})",
+    "webcamDenied": "Dostęp do kamery jest zablokowany. Zezwól aplikacji Glintshot w Ustawieniach systemowych > Prywatność i zabezpieczenia > Kamera. Ekran jest nagrywany bez kamery internetowej."
   },
   "hotkeys": {
     "title": "Skróty klawiszowe",

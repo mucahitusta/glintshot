@@ -1,0 +1,134 @@
+{
+  "panels": {
+    "text": "Text",
+    "elements": "Elements",
+    "transitions": "Transitions",
+    "effects": "Effects"
+  },
+  "common": {
+    "noResults": "Nothing matches “{{query}}”."
+  },
+  "text": {
+    "helper": "Add a text layer or an animated template at the playhead. Hover a card to preview it, drag it onto the viewer or the timeline.",
+    "addText": "Add text",
+    "heading": "Heading",
+    "subheading": "Subheading",
+    "body": "Body",
+    "headingText": "Add a heading",
+    "subheadingText": "Add a subheading",
+    "bodyText": "Add a little bit of body text",
+    "sample": "Aa",
+    "quickHint": "Add a {{name}} at the playhead",
+    "search": "Search templates",
+    "addHint": "Add “{{name}}” at the playhead (or drag it onto the viewer or the timeline)",
+    "categories": {
+      "title": "Titles",
+      "lowerThird": "Lower thirds",
+      "callout": "Callouts",
+      "social": "Social",
+      "caption": "Captions"
+    }
+  },
+  "templates": {
+    "bigTitle": "Big title",
+    "titleSubtitle": "Title + subtitle",
+    "minimalTitle": "Minimal",
+    "cinematicTitle": "Cinematic",
+    "lowerThird": "Lower third",
+    "lowerThirdBoxed": "Boxed lower third",
+    "calloutArrow": "Arrow callout",
+    "tag": "Tag",
+    "quote": "Quote",
+    "chapterCard": "Chapter card",
+    "endCard": "End card",
+    "stepBadge": "Step badge",
+    "countdown": "Countdown",
+    "captionBar": "Caption bar",
+    "highlightBox": "Highlight box",
+    "socialHandle": "Social handle"
+  },
+  "elements": {
+    "helper": "Shapes, stickers and region effects. Click one to add it at the playhead, then move and resize it in the viewer.",
+    "shapes": "Shapes",
+    "stickers": "Stickers",
+    "steps": "Step numbers",
+    "stepHint": "Add step number {{n}}",
+    "regions": "Region effects",
+    "regionsHelper": "Affect everything below them inside a box: hide private data or draw the eye.",
+    "addHint": "Add “{{name}}” at the playhead",
+    "calloutText": "Look here",
+    "subscribeText": "Subscribe",
+    "items": {
+      "rect": "Rectangle",
+      "roundedRect": "Rounded rectangle",
+      "ellipse": "Circle",
+      "line": "Line",
+      "arrow": "Arrow",
+      "highlight": "Highlight box",
+      "callout": "Callout bubble",
+      "subscribe": "Subscribe button",
+      "region-blur": "Blur area",
+      "region-pixelate": "Pixelate area",
+      "region-spotlight": "Spotlight",
+      "region-magnify": "Magnifier"
+    }
+  },
+  "transitions": {
+    "helper": "Pick a transition for the start of the selected clips. Hover a card to preview it.",
+    "duration": "Duration",
+    "seconds": "{{value}} s",
+    "applyAll": "Apply {{name}} to all cuts",
+    "applyAllHint": "Set {{name}} on every clip of the video tracks that follows another clip",
+    "applyHint": "Apply “{{name}}” to the selected clips (or drag it onto a clip in the timeline)",
+    "selectFirst": "Select one or more clips in the timeline, then click a transition to apply it.",
+    "noCuts": "There are no cuts between clips on the video tracks yet.",
+    "appliedAll_one": "{{name}} applied to {{count}} cut.",
+    "appliedAll_other": "{{name}} applied to {{count}} cuts.",
+    "kinds": {
+      "crossfade": "Crossfade",
+      "dipBlack": "Dip to black",
+      "dipWhite": "Dip to white",
+      "slideLeft": "Slide left",
+      "slideRight": "Slide right",
+      "slideUp": "Slide up",
+      "slideDown": "Slide down",
+      "wipeLeft": "Wipe left",
+      "wipeRight": "Wipe right",
+      "wipeUp": "Wipe up",
+      "wipeDown": "Wipe down",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "blur": "Blur"
+    }
+  },
+  "effects": {
+    "helper": "Add effects and looks to the selected clips. Fine-tune or remove them in the inspector.",
+    "search": "Search effects",
+    "selectFirst": "Select a video, image, text or shape clip to add effects to it.",
+    "added_one": "{{name}} added to {{count}} clip.",
+    "added_other": "{{name}} added to {{count}} clips.",
+    "addHint": "Add “{{name}}” to the selected clips",
+    "looksTitle": "Looks",
+    "effectsTitle": "Effects",
+    "looks": {
+      "vivid": { "name": "Vivid", "desc": "Punchier colours and contrast." },
+      "blackWhite": { "name": "Black & white", "desc": "Classic monochrome with a touch of contrast." },
+      "vintage": { "name": "Vintage", "desc": "Warm sepia tones with darkened corners." },
+      "cinematic": { "name": "Cinematic", "desc": "Muted colours, deep contrast and a vignette." },
+      "bright": { "name": "Bright", "desc": "Lifts dark footage without washing it out." },
+      "dreamy": { "name": "Dreamy", "desc": "Soft focus with a gentle glow." }
+    },
+    "items": {
+      "blur": { "name": "Blur", "desc": "Softens the whole clip." },
+      "pixelate": { "name": "Pixelate", "desc": "Turns the clip into large square blocks." },
+      "brightness": { "name": "Brightness", "desc": "Makes the clip lighter or darker." },
+      "contrast": { "name": "Contrast", "desc": "Increases the difference between lights and darks." },
+      "saturation": { "name": "Saturation", "desc": "Makes colours more or less intense." },
+      "hue": { "name": "Hue shift", "desc": "Rotates every colour around the colour wheel." },
+      "grayscale": { "name": "Grayscale", "desc": "Removes the colour." },
+      "sepia": { "name": "Sepia", "desc": "Warm brown, old-photo tones." },
+      "vignette": { "name": "Vignette", "desc": "Darkens the edges to frame the subject." },
+      "invert": { "name": "Invert", "desc": "Swaps every colour for its opposite." }
+    }
+  }
+}

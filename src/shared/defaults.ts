@@ -29,6 +29,9 @@ export function defaultSettings(saveDir: string, platform: string, language: Set
     showNotifications: true,
     playSound: true,
     alwaysSaveToDisk: true,
-    recording: { fps: 30, microphone: false, systemAudio: false, countdownSeconds: 3, showCursor: true, format: 'mp4', quality: 23 }
+    recording: {
+      fps: 30, microphone: false, systemAudio: false, countdownSeconds: 3, showCursor: true, format: 'mp4', quality: 23,
+      webcam: { enabled: false, deviceId: null }
+    }
   }
 }

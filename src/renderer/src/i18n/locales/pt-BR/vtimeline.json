@@ -1,0 +1,93 @@
+{
+  "lanes": "Faixas da linha do tempo",
+  "ruler": "Régua de tempo — clique ou arraste para mover a posição de reprodução, mantenha Shift para ajustar",
+  "playhead": "Posição de reprodução",
+  "tracks_one": "{{count}} faixa",
+  "tracks_other": "{{count}} faixas",
+  "emptyHint": "Solte mídia aqui ou adicione uma faixa pela barra de ferramentas",
+  "keyframe": "Quadro-chave ({{props}}) — arraste para mover, Delete para remover",
+  "hasKeyframes": "Tem quadros-chave",
+  "hasEffects": "Tem efeitos",
+  "muted": "Áudio silenciado",
+  "fadeIn": "Arraste para definir o fade in",
+  "fadeOut": "Arraste para definir o fade out",
+  "transitionIn": "Transição de entrada: {{kind}}",
+  "transitionOut": "Transição de saída: {{kind}}",
+  "type": {
+    "video": "Vídeo",
+    "image": "Imagem",
+    "audio": "Áudio",
+    "text": "Texto",
+    "shape": "Forma",
+    "region": "Efeito de região",
+    "subtitle": "Legenda"
+  },
+  "trackKind": {
+    "video": "Faixa de vídeo",
+    "overlay": "Faixa de sobreposição",
+    "audio": "Faixa de áudio",
+    "subtitle": "Faixa de legendas"
+  },
+  "toolbar": {
+    "label": "Ferramentas da linha do tempo",
+    "split": "Dividir na posição de reprodução (S)",
+    "delete": "Excluir (Del)",
+    "rippleDelete": "Excluir e fechar lacuna (Shift+Del)",
+    "snapping": "Ajuste magnético (mantenha Alt para ignorar)",
+    "addTrack": "Adicionar faixa",
+    "time": "Tempo da posição de reprodução / duração",
+    "zoom": "Zoom da linha do tempo",
+    "zoomIn": "Aumentar zoom (+)",
+    "zoomOut": "Diminuir zoom (−)",
+    "fit": "Ajustar a todo o projeto"
+  },
+  "track": {
+    "name": "Nome da faixa",
+    "rename": "{{name}} — clique duas vezes para renomear",
+    "renameHint": "Clique duas vezes para renomear",
+    "reorder": "Reordenar {{name}} (arraste ou Alt+teclas de seta)",
+    "dragHint": "arraste para reordenar",
+    "hide": "Ocultar faixa",
+    "show": "Mostrar faixa",
+    "lock": "Bloquear faixa",
+    "unlock": "Desbloquear faixa",
+    "mute": "Silenciar faixa",
+    "unmute": "Ativar som da faixa",
+    "solo": "Solo",
+    "volume": "Volume da faixa",
+    "volumeValue": "Volume da faixa: {{value}}%",
+    "delete": "Excluir faixa",
+    "deleteTitle": "Excluir “{{name}}”?",
+    "deleteMessage_one": "Esta faixa tem {{count}} clipe. Ele será excluído junto com a faixa.",
+    "deleteMessage_other": "Esta faixa tem {{count}} clipes. Eles serão excluídos junto com a faixa."
+  },
+  "marker": {
+    "aria": "Marcador {{name}}",
+    "hint": "clique para ir até lá, arraste para mover, clique duas vezes para renomear",
+    "name": "Nome do marcador",
+    "unnamed": "Marcador"
+  },
+  "camera": {
+    "row": "Câmera",
+    "keyframe": "Quadro-chave de câmera ({{props}}) — arraste para mover, Delete para remover"
+  },
+  "menu": {
+    "clipLabel": "Ações do clipe",
+    "laneLabel": "Ações da faixa",
+    "markerLabel": "Ações do marcador",
+    "split": "Dividir na posição de reprodução",
+    "cut": "Recortar",
+    "copy": "Copiar",
+    "paste": "Colar",
+    "pasteHere": "Colar aqui",
+    "duplicate": "Duplicar",
+    "delete": "Excluir",
+    "rippleDelete": "Excluir e fechar lacuna",
+    "speed": "Velocidade {{speed}}×",
+    "muteClip": "Silenciar áudio do clipe",
+    "addMarker": "Adicionar marcador aqui",
+    "goToMarker": "Ir para o marcador",
+    "renameMarker": "Renomear marcador",
+    "deleteMarker": "Excluir marcador"
+  }
+}
