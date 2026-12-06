@@ -53,6 +53,7 @@ linux:
     - '!**/*.map'
     - '!node_modules/ffprobe-static/bin/{win32,darwin}/**'
   category: Graphics
+  maintainer: Glintshot contributors <mucahitusta@users.noreply.github.com>
   artifactName: ${productName}-${version}-${arch}.${ext}
 publish:
   provider: github
