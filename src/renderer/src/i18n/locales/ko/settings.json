@@ -1,0 +1,126 @@
+{
+  "title": "설정",
+  "nav": {
+    "general": "일반",
+    "capture": "캡처",
+    "recording": "녹화",
+    "hotkeys": "단축키",
+    "language": "언어",
+    "about": "정보",
+    "label": "설정 섹션"
+  },
+  "general": {
+    "appearance": {
+      "title": "모양",
+      "desc": "Glintshot의 모양을 선택합니다.",
+      "theme": "테마",
+      "system": "시스템",
+      "light": "라이트",
+      "dark": "다크"
+    },
+    "behavior": {
+      "title": "동작",
+      "desc": "Glintshot이 시작되고 알려 주는 방식입니다."
+    },
+    "launchAtStartup": "시작 시 실행",
+    "launchAtStartupDesc": "로그인할 때 Glintshot을 백그라운드에서 시작합니다.",
+    "notifications": "알림 표시",
+    "notificationsDesc": "캡처나 녹화본이 저장되면 알려 줍니다.",
+    "sound": "소리 재생",
+    "soundDesc": "캡처 후 셔터 소리를 재생합니다."
+  },
+  "capture": {
+    "saving": {
+      "title": "저장",
+      "desc": "스크린샷을 저장할 위치와 방식입니다."
+    },
+    "saveDir": "저장 폴더",
+    "fileName": "파일 이름 템플릿",
+    "fileNameHint": "토큰을 클릭하면 삽입됩니다.",
+    "preview": "미리 보기",
+    "format": "이미지 형식",
+    "quality": "이미지 품질",
+    "alwaysSave": "항상 디스크에 저장",
+    "alwaysSaveDesc": "클립보드에만 복사하더라도 파일 사본을 보관합니다.",
+    "tokens": {
+      "app": "앱 이름",
+      "date": "날짜",
+      "time": "시간",
+      "yyyy": "연도",
+      "MM": "월",
+      "dd": "일",
+      "HH": "시",
+      "mm": "분",
+      "ss": "초",
+      "mode": "캡처 모드",
+      "counter": "카운터"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "비디오",
+      "desc": "화면 녹화의 품질과 출력 설정입니다."
+    },
+    "audio": {
+      "title": "오디오 및 커서",
+      "desc": "화면과 함께 녹화할 항목입니다."
+    },
+    "fps": "프레임 속도",
+    "fpsValue": "{{n}} fps",
+    "countdown": "카운트다운",
+    "countdownOff": "끔",
+    "countdownSeconds": "{{n}}초",
+    "format": "형식",
+    "quality": "품질",
+    "qualityHigh": "고품질",
+    "qualitySmall": "작은 파일",
+    "gifNote": "GIF 녹화에는 오디오가 없으며 팔레트가 고정되어 있습니다.",
+    "microphone": "마이크 녹음",
+    "microphoneDesc": "녹화본에 내 목소리를 추가합니다.",
+    "systemAudio": "시스템 오디오 녹음",
+    "systemAudioDesc": "컴퓨터에서 재생되는 소리를 녹음합니다.",
+    "systemAudioLinux": "Linux에서는 데스크톱 환경과 오디오 서버에 따라 시스템 오디오를 사용할 수 없을 수 있습니다.",
+    "showCursor": "마우스 커서 표시",
+    "showCursorDesc": "녹화본에 포인터를 포함합니다."
+  },
+  "hotkeys": {
+    "title": "키보드 단축키",
+    "desc": "전역 단축키는 어디서든 작동합니다. 변경…을 클릭한 다음 새 조합을 누르세요.",
+    "action": "동작",
+    "shortcut": "단축키",
+    "recording": "단축키를 누르세요…",
+    "escToCancel": "Esc로 취소",
+    "disabled": "사용 안 함",
+    "resetAll": "모두 기본값으로 초기화",
+    "resetOne": "기본값으로 초기화",
+    "errors": {
+      "invalid": "올바르지 않은 조합입니다.",
+      "taken": "다른 앱에서 이미 사용 중입니다.",
+      "duplicate": "이미 “{{action}}”에 할당되어 있습니다.",
+      "needModifier": "보조 키(Ctrl, Alt, Shift 또는 ⌘)를 하나 이상 포함하세요."
+    }
+  },
+  "language": {
+    "title": "언어",
+    "desc": "인터페이스 언어를 선택합니다."
+  },
+  "about": {
+    "title": "Glintshot 정보",
+    "desc": "오픈 소스 스크린샷, 화면 녹화, 동영상 편집 도구입니다.",
+    "version": "버전 {{version}}",
+    "license": "라이선스",
+    "licenseValue": "MIT 라이선스",
+    "source": "소스 코드",
+    "github": "GitHub에서 보기",
+    "platform": "플랫폼",
+    "reset": {
+      "title": "모든 설정 초기화",
+      "desc": "단축키를 포함한 모든 설정을 기본값으로 되돌립니다. 보관함에는 영향을 주지 않습니다.",
+      "button": "모든 설정 초기화",
+      "confirmTitle": "모든 설정을 초기화하시겠습니까?",
+      "confirmMessage": "모든 환경설정이 기본값으로 돌아갑니다. 이 작업은 되돌릴 수 없습니다.",
+      "confirm": "초기화",
+      "done": "설정이 초기화되었습니다"
+    }
+  }
+}

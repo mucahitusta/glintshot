@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "Seret untuk memilih area. Klik untuk menangkap seluruh layar.",
+    "hintRecord": "Seret untuk memilih area yang akan direkam. Klik untuk merekam seluruh layar.",
+    "hintWindow": "Pilih jendela yang akan ditangkap",
+    "hintWindowKeys": "Tombol panah untuk bernavigasi, Enter untuk menangkap, Esc untuk membatalkan",
+    "noWindows": "Tidak ada jendela yang dapat ditangkap.",
+    "untitledWindow": "Jendela tanpa judul",
+    "selection": "Area yang dipilih",
+    "toolbar": "Tindakan penangkapan",
+    "pickColor": "Warna di bawah kursor",
+    "hintEsc": "Tekan Esc untuk membatalkan"
+  },
+  "actions": {
+    "confirm": "Konfirmasi",
+    "copy": "Salin",
+    "save": "Simpan",
+    "edit": "Edit",
+    "cancel": "Batal",
+    "startRecording": "Mulai merekam",
+    "microphone": "Mikrofon",
+    "systemAudio": "Audio sistem"
+  },
+  "tray": {
+    "captureRegion": "Tangkap area",
+    "captureRegionEdit": "Tangkap area dan edit",
+    "captureWindow": "Tangkap jendela",
+    "captureFullscreen": "Tangkap layar penuh",
+    "recordRegion": "Rekam area",
+    "recordFullscreen": "Rekam layar penuh",
+    "stopRecording": "Hentikan perekaman",
+    "videoEditor": "Buka editor video",
+    "library": "Pustaka",
+    "settings": "Pengaturan",
+    "open": "Buka Glintshot",
+    "quit": "Keluar dari Glintshot"
+  },
+  "notify": {
+    "copiedTitle": "Tangkapan layar disalin",
+    "copiedBody": "{{width}} × {{height}} px disalin ke papan klip.",
+    "copiedSavedBody": "Disalin ke papan klip dan disimpan di {{path}}",
+    "pathTitle": "Jalur disalin",
+    "savedTitle": "Disimpan ke disk"
+  },
+  "permission": {
+    "title": "Penangkapan layar tidak diizinkan",
+    "message": "Glintshot belum dapat menangkap layar Anda.",
+    "detailMac": "Buka Pengaturan Sistem > Privasi & Keamanan > Perekaman Layar, aktifkan Glintshot, lalu mulai ulang aplikasi dan coba lagi.",
+    "detailOther": "Sistem Anda mengembalikan gambar kosong. Pastikan penangkapan layar diizinkan untuk Glintshot, lalu coba lagi.",
+    "openSettings": "Buka Pengaturan Sistem",
+    "close": "Tutup"
+  },
+  "errors": {
+    "title": "Penangkapan gagal",
+    "body": "Penangkapan tidak dapat diselesaikan: {{message}}",
+    "saveBody": "Tangkapan layar tidak dapat disimpan: {{message}}"
+  }
+}

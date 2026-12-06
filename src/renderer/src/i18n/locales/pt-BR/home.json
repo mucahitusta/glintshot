@@ -1,0 +1,46 @@
+{
+  "title": "Início",
+  "hero": {
+    "title": "Capture qualquer coisa",
+    "subtitle": "Tire um print, grave sua tela ou edite um vídeo. Tudo a um atalho de distância."
+  },
+  "tiles": {
+    "region": {
+      "title": "Região",
+      "desc": "Selecione qualquer área da tela"
+    },
+    "window": {
+      "title": "Janela",
+      "desc": "Capture uma única janela de app"
+    },
+    "fullscreen": {
+      "title": "Tela inteira",
+      "desc": "Capture o monitor inteiro"
+    },
+    "recordRegion": {
+      "title": "Gravar região",
+      "desc": "Grave uma área selecionada em vídeo"
+    },
+    "recordScreen": {
+      "title": "Gravar tela",
+      "desc": "Grave o monitor inteiro"
+    },
+    "videoEditor": {
+      "title": "Editor de vídeo",
+      "desc": "Corte, recorte e exporte gravações"
+    }
+  },
+  "recent": {
+    "title": "Recentes",
+    "viewAll": "Ver tudo",
+    "empty": "Nada capturado ainda",
+    "emptyDesc": "Seus prints e gravações aparecerão aqui."
+  },
+  "shortcuts": {
+    "title": "Atalhos",
+    "desc": "Os atalhos globais funcionam mesmo com o Glintshot em segundo plano.",
+    "edit": "Editar atalhos",
+    "unassigned": "Não definido"
+  },
+  "startError": "Não foi possível iniciar a captura."
+}

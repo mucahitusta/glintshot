@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "Ekran kaydı denetimleri",
+    "recording": "Kaydediliyor",
+    "paused": "Duraklatıldı",
+    "pause": "Duraklat",
+    "resume": "Devam et",
+    "stop": "Durdur ve kaydet",
+    "cancel": "Kaydı sil",
+    "confirmDiscard": "Silmek için tekrar tıklayın",
+    "saving": "Kaydediliyor…",
+    "startingIn": "{{count}} saniye sonra başlıyor",
+    "elapsed": "Geçen süre {{time}}"
+  },
+  "notify": {
+    "savedTitle": "Kayıt kaydedildi",
+    "savedBody": "{{name}} hazır. Açmak için tıklayın.",
+    "rawBody": "Dönüştürme başarısız oldu; özgün kayıt {{name}} olarak saklandı."
+  },
+  "toast": {
+    "saved": "Kayıt {{name}} olarak kaydedildi",
+    "savedRaw": "Dönüştürme başarısız oldu. Özgün kayıt {{name}} olarak saklandı",
+    "error": "Kayıt başarısız oldu: {{message}}"
+  },
+  "errors": {
+    "crashed": "Kaydedici beklenmedik şekilde durdu.",
+    "screenAccess": "Ekran kaydı izni gerekli. Sistem Ayarları'ndan Glintshot'a izin verip yeniden deneyin.",
+    "noDisplay": "Kaydedilecek bir ekran bulunamadı.",
+    "notReady": "Kaydedici zamanında başlatılamadı.",
+    "stopTimeout": "Kaydedici zamanında tamamlanamadı.",
+    "noData": "Hiçbir şey kaydedilmedi."
+  }
+}

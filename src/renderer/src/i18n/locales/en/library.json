@@ -1,0 +1,20 @@
+{
+  "title": "Library",
+  "search": "Search by file name",
+  "tabs": { "all": "All", "image": "Screenshots", "video": "Recordings", "label": "Filter library" },
+  "sort": { "label": "Sort", "newest": "Newest first", "oldest": "Oldest first", "largest": "Largest first" },
+  "empty": { "title": "Your library is empty", "desc": "Screenshots and recordings you take are collected here.", "action": "Capture a region" },
+  "noResults": { "title": "No matches", "desc": "Try a different search or filter." },
+  "image": "Screenshot",
+  "video": "Recording",
+  "copied": "Image copied to clipboard",
+  "pathCopied": "Path copied to clipboard",
+  "deleted": "Removed from library",
+  "delete": {
+    "title": "Delete this item?",
+    "message": "“{{name}}” will be removed from your library.",
+    "alsoFile": "Also delete the file from disk",
+    "confirm": "Delete"
+  },
+  "actionFailed": "That action failed. The file may have been moved or deleted."
+}

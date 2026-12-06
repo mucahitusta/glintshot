@@ -1,0 +1,126 @@
+{
+  "title": "Pengaturan",
+  "nav": {
+    "general": "Umum",
+    "capture": "Penangkapan",
+    "recording": "Perekaman",
+    "hotkeys": "Pintasan",
+    "language": "Bahasa",
+    "about": "Tentang",
+    "label": "Bagian pengaturan"
+  },
+  "general": {
+    "appearance": {
+      "title": "Tampilan",
+      "desc": "Pilih tampilan Glintshot.",
+      "theme": "Tema",
+      "system": "Sistem",
+      "light": "Terang",
+      "dark": "Gelap"
+    },
+    "behavior": {
+      "title": "Perilaku",
+      "desc": "Cara Glintshot dimulai dan memberi tahu Anda."
+    },
+    "launchAtStartup": "Jalankan saat startup",
+    "launchAtStartupDesc": "Jalankan Glintshot di latar belakang saat Anda masuk.",
+    "notifications": "Tampilkan notifikasi",
+    "notificationsDesc": "Beri tahu saat tangkapan atau rekaman tersimpan.",
+    "sound": "Putar suara",
+    "soundDesc": "Putar suara rana setelah menangkap."
+  },
+  "capture": {
+    "saving": {
+      "title": "Penyimpanan",
+      "desc": "Lokasi dan cara tangkapan layar disimpan."
+    },
+    "saveDir": "Folder penyimpanan",
+    "fileName": "Templat nama file",
+    "fileNameHint": "Klik token untuk menyisipkannya.",
+    "preview": "Pratinjau",
+    "format": "Format gambar",
+    "quality": "Kualitas gambar",
+    "alwaysSave": "Selalu simpan ke disk",
+    "alwaysSaveDesc": "Simpan salinan file meskipun Anda hanya menyalin ke papan klip.",
+    "tokens": {
+      "app": "Nama aplikasi",
+      "date": "Tanggal",
+      "time": "Waktu",
+      "yyyy": "Tahun",
+      "MM": "Bulan",
+      "dd": "Hari",
+      "HH": "Jam",
+      "mm": "Menit",
+      "ss": "Detik",
+      "mode": "Mode penangkapan",
+      "counter": "Penghitung"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "Video",
+      "desc": "Kualitas dan keluaran perekaman layar."
+    },
+    "audio": {
+      "title": "Audio dan kursor",
+      "desc": "Apa yang direkam bersama layar."
+    },
+    "fps": "Kecepatan bingkai",
+    "fpsValue": "{{n}} fps",
+    "countdown": "Hitung mundur",
+    "countdownOff": "Mati",
+    "countdownSeconds": "{{n}} dtk",
+    "format": "Format",
+    "quality": "Kualitas",
+    "qualityHigh": "Kualitas tinggi",
+    "qualitySmall": "File kecil",
+    "gifNote": "Rekaman GIF tidak memiliki audio dan palet warnanya tetap.",
+    "microphone": "Rekam mikrofon",
+    "microphoneDesc": "Tambahkan suara Anda ke rekaman.",
+    "systemAudio": "Rekam audio sistem",
+    "systemAudioDesc": "Tangkap suara yang diputar oleh komputer Anda.",
+    "systemAudioLinux": "Di Linux, audio sistem mungkin tidak tersedia, tergantung desktop dan server audio Anda.",
+    "showCursor": "Tampilkan kursor mouse",
+    "showCursorDesc": "Sertakan penunjuk dalam rekaman."
+  },
+  "hotkeys": {
+    "title": "Pintasan keyboard",
+    "desc": "Pintasan global berfungsi di mana saja. Klik Ubah, lalu tekan kombinasi baru.",
+    "action": "Tindakan",
+    "shortcut": "Pintasan",
+    "recording": "Tekan pintasan…",
+    "escToCancel": "Tekan Esc untuk membatalkan",
+    "disabled": "Nonaktif",
+    "resetAll": "Atur ulang semua ke default",
+    "resetOne": "Atur ulang ke default",
+    "errors": {
+      "invalid": "Kombinasi ini tidak valid.",
+      "taken": "Sudah digunakan oleh aplikasi lain.",
+      "duplicate": "Sudah ditetapkan untuk “{{action}}”.",
+      "needModifier": "Sertakan setidaknya satu tombol pengubah (Ctrl, Alt, Shift, atau ⌘)."
+    }
+  },
+  "language": {
+    "title": "Bahasa",
+    "desc": "Pilih bahasa antarmuka."
+  },
+  "about": {
+    "title": "Tentang Glintshot",
+    "desc": "Tangkapan layar, perekaman layar, dan pengeditan video sumber terbuka.",
+    "version": "Versi {{version}}",
+    "license": "Lisensi",
+    "licenseValue": "Lisensi MIT",
+    "source": "Kode sumber",
+    "github": "Lihat di GitHub",
+    "platform": "Platform",
+    "reset": {
+      "title": "Atur ulang semua pengaturan",
+      "desc": "Kembalikan setiap pengaturan, termasuk pintasan, ke nilai default. Pustaka Anda tidak terpengaruh.",
+      "button": "Atur ulang semua pengaturan",
+      "confirmTitle": "Atur ulang semua pengaturan?",
+      "confirmMessage": "Semua preferensi akan kembali ke default. Tindakan ini tidak dapat dibatalkan.",
+      "confirm": "Atur ulang",
+      "done": "Pengaturan telah diatur ulang"
+    }
+  }
+}

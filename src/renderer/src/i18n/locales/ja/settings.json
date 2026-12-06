@@ -1,0 +1,126 @@
+{
+  "title": "設定",
+  "nav": {
+    "general": "一般",
+    "capture": "キャプチャ",
+    "recording": "録画",
+    "hotkeys": "ホットキー",
+    "language": "言語",
+    "about": "情報",
+    "label": "設定のセクション"
+  },
+  "general": {
+    "appearance": {
+      "title": "外観",
+      "desc": "Glintshot の表示を選択します。",
+      "theme": "テーマ",
+      "system": "システム",
+      "light": "ライト",
+      "dark": "ダーク"
+    },
+    "behavior": {
+      "title": "動作",
+      "desc": "Glintshot の起動方法と通知の設定です。"
+    },
+    "launchAtStartup": "ログイン時に起動",
+    "launchAtStartupDesc": "サインイン時に Glintshot をバックグラウンドで起動します。",
+    "notifications": "通知を表示",
+    "notificationsDesc": "キャプチャや録画を保存したときに通知します。",
+    "sound": "サウンドを再生",
+    "soundDesc": "キャプチャ後にシャッター音を再生します。"
+  },
+  "capture": {
+    "saving": {
+      "title": "保存",
+      "desc": "スクリーンショットの保存先と方法です。"
+    },
+    "saveDir": "保存先フォルダー",
+    "fileName": "ファイル名テンプレート",
+    "fileNameHint": "トークンをクリックして挿入します。",
+    "preview": "プレビュー",
+    "format": "画像形式",
+    "quality": "画質",
+    "alwaysSave": "常にディスクに保存",
+    "alwaysSaveDesc": "クリップボードにコピーするだけの場合でも、ファイルを保存します。",
+    "tokens": {
+      "app": "アプリ名",
+      "date": "日付",
+      "time": "時刻",
+      "yyyy": "年",
+      "MM": "月",
+      "dd": "日",
+      "HH": "時",
+      "mm": "分",
+      "ss": "秒",
+      "mode": "キャプチャモード",
+      "counter": "連番"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "ビデオ",
+      "desc": "画面録画の画質と出力です。"
+    },
+    "audio": {
+      "title": "オーディオとカーソル",
+      "desc": "画面と一緒に録画する内容です。"
+    },
+    "fps": "フレームレート",
+    "fpsValue": "{{n}} fps",
+    "countdown": "カウントダウン",
+    "countdownOff": "オフ",
+    "countdownSeconds": "{{n}} 秒",
+    "format": "形式",
+    "quality": "画質",
+    "qualityHigh": "高画質",
+    "qualitySmall": "小さいファイル",
+    "gifNote": "GIF 録画には音声がなく、パレットは固定です。",
+    "microphone": "マイクを録音",
+    "microphoneDesc": "録画に自分の声を追加します。",
+    "systemAudio": "システム音声を録音",
+    "systemAudioDesc": "コンピューターで再生されている音を録音します。",
+    "systemAudioLinux": "Linux では、デスクトップ環境やオーディオサーバーによってシステム音声を利用できない場合があります。",
+    "showCursor": "マウスカーソルを表示",
+    "showCursorDesc": "録画にポインターを含めます。"
+  },
+  "hotkeys": {
+    "title": "キーボードショートカット",
+    "desc": "グローバルショートカットはどこからでも使えます。[変更…] をクリックして、新しいキーの組み合わせを押してください。",
+    "action": "操作",
+    "shortcut": "ショートカット",
+    "recording": "ショートカットを押してください…",
+    "escToCancel": "Esc でキャンセル",
+    "disabled": "無効",
+    "resetAll": "すべて初期設定に戻す",
+    "resetOne": "初期設定に戻す",
+    "errors": {
+      "invalid": "この組み合わせは無効です。",
+      "taken": "ほかのアプリですでに使用されています。",
+      "duplicate": "「{{action}}」にすでに割り当てられています。",
+      "needModifier": "修飾キー(Ctrl、Alt、Shift、⌘)を1つ以上含めてください。"
+    }
+  },
+  "language": {
+    "title": "言語",
+    "desc": "インターフェイスの言語を選択します。"
+  },
+  "about": {
+    "title": "Glintshot について",
+    "desc": "オープンソースのスクリーンショット、画面録画、動画編集ツールです。",
+    "version": "バージョン {{version}}",
+    "license": "ライセンス",
+    "licenseValue": "MIT ライセンス",
+    "source": "ソースコード",
+    "github": "GitHub で表示",
+    "platform": "プラットフォーム",
+    "reset": {
+      "title": "すべての設定をリセット",
+      "desc": "ホットキーを含むすべての設定を初期値に戻します。ライブラリには影響しません。",
+      "button": "すべての設定をリセット",
+      "confirmTitle": "すべての設定をリセットしますか?",
+      "confirmMessage": "すべての環境設定が初期値に戻ります。この操作は取り消せません。",
+      "confirm": "リセット",
+      "done": "設定をリセットしました"
+    }
+  }
+}

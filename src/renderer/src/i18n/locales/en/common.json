@@ -1,0 +1,61 @@
+{
+  "app": { "name": "Glintshot", "tagline": "Capture, annotate, record" },
+  "nav": {
+    "home": "Home",
+    "library": "Library",
+    "videoEditor": "Video Editor",
+    "settings": "Settings",
+    "about": "About",
+    "main": "Main navigation"
+  },
+  "actions": {
+    "copy": "Copy",
+    "copyPath": "Copy path",
+    "save": "Save",
+    "saveAs": "Save as…",
+    "open": "Open",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "close": "Close",
+    "reveal": "Show in folder",
+    "reset": "Reset",
+    "apply": "Apply",
+    "export": "Export",
+    "undo": "Undo",
+    "redo": "Redo",
+    "confirm": "Confirm",
+    "change": "Change…",
+    "clear": "Clear",
+    "retry": "Try again"
+  },
+  "intents": {
+    "copy": "Copy to clipboard",
+    "copyPath": "Copy file path",
+    "edit": "Open in editor",
+    "save": "Save to disk",
+    "record": "Record"
+  },
+  "modes": {
+    "region": "Region",
+    "window": "Window",
+    "fullscreen": "Fullscreen"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Capture region and copy",
+    "captureRegionCopyPath": "Capture region and copy path",
+    "captureRegionEdit": "Capture region and edit",
+    "captureRegionSave": "Capture region and save",
+    "captureFullscreen": "Capture fullscreen",
+    "captureWindow": "Capture window",
+    "recordRegion": "Record region",
+    "recordFullscreen": "Record screen",
+    "recordStop": "Stop recording",
+    "openApp": "Open Glintshot",
+    "registerFailed": "Could not register these global shortcuts (already in use?): {{keys}}"
+  },
+  "quick": { "captureRegion": "Capture region", "recordScreen": "Record screen" },
+  "color": { "label": "Color", "custom": "Custom color" },
+  "toast": { "region": "Notifications" },
+  "error": { "generic": "Something went wrong. Please try again." }
+}

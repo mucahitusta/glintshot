@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "ドラッグして領域を選択します。クリックすると画面全体をキャプチャします。",
+    "hintRecord": "ドラッグして録画する領域を選択します。クリックすると画面全体を録画します。",
+    "hintWindow": "キャプチャするウィンドウを選択してください",
+    "hintWindowKeys": "矢印キーで移動、Enter でキャプチャ、Esc でキャンセル",
+    "noWindows": "キャプチャできるウィンドウが見つかりませんでした。",
+    "untitledWindow": "無題のウィンドウ",
+    "selection": "選択範囲",
+    "toolbar": "キャプチャの操作",
+    "pickColor": "カーソル位置の色",
+    "hintEsc": "Esc キーでキャンセル"
+  },
+  "actions": {
+    "confirm": "確認",
+    "copy": "コピー",
+    "save": "保存",
+    "edit": "編集",
+    "cancel": "キャンセル",
+    "startRecording": "録画を開始",
+    "microphone": "マイク",
+    "systemAudio": "システム音声"
+  },
+  "tray": {
+    "captureRegion": "範囲をキャプチャ",
+    "captureRegionEdit": "範囲をキャプチャして編集",
+    "captureWindow": "ウィンドウをキャプチャ",
+    "captureFullscreen": "全画面をキャプチャ",
+    "recordRegion": "範囲を録画",
+    "recordFullscreen": "全画面を録画",
+    "stopRecording": "録画を停止",
+    "videoEditor": "動画エディターを開く",
+    "library": "ライブラリ",
+    "settings": "設定",
+    "open": "Glintshot を開く",
+    "quit": "Glintshot を終了"
+  },
+  "notify": {
+    "copiedTitle": "スクリーンショットをコピーしました",
+    "copiedBody": "{{width}} × {{height}} px をクリップボードにコピーしました。",
+    "copiedSavedBody": "クリップボードにコピーし、{{path}} に保存しました",
+    "pathTitle": "パスをコピーしました",
+    "savedTitle": "ディスクに保存しました"
+  },
+  "permission": {
+    "title": "画面のキャプチャが許可されていません",
+    "message": "Glintshot はまだ画面をキャプチャできません。",
+    "detailMac": "システム設定 > プライバシーとセキュリティ > 画面収録 を開いて Glintshot をオンにし、アプリを再起動してからもう一度お試しください。",
+    "detailOther": "システムから空の画像が返されました。Glintshot に画面キャプチャが許可されているか確認して、もう一度お試しください。",
+    "openSettings": "システム設定を開く",
+    "close": "閉じる"
+  },
+  "errors": {
+    "title": "キャプチャに失敗しました",
+    "body": "キャプチャを完了できませんでした: {{message}}",
+    "saveBody": "スクリーンショットを保存できませんでした: {{message}}"
+  }
+}

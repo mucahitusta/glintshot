@@ -1,0 +1,46 @@
+{
+  "title": "Inicio",
+  "hero": {
+    "title": "Captura lo que quieras",
+    "subtitle": "Haz una captura de pantalla, graba tu pantalla o edita un vídeo. Todo a un atajo de distancia."
+  },
+  "tiles": {
+    "region": {
+      "title": "Región",
+      "desc": "Selecciona cualquier zona de la pantalla"
+    },
+    "window": {
+      "title": "Ventana",
+      "desc": "Captura una sola ventana de una app"
+    },
+    "fullscreen": {
+      "title": "Pantalla completa",
+      "desc": "Captura toda la pantalla"
+    },
+    "recordRegion": {
+      "title": "Grabar región",
+      "desc": "Graba una zona seleccionada en vídeo"
+    },
+    "recordScreen": {
+      "title": "Grabar pantalla",
+      "desc": "Graba toda la pantalla"
+    },
+    "videoEditor": {
+      "title": "Editor de vídeo",
+      "desc": "Recorta, ajusta y exporta grabaciones"
+    }
+  },
+  "recent": {
+    "title": "Recientes",
+    "viewAll": "Ver todo",
+    "empty": "Aún no hay capturas",
+    "emptyDesc": "Tus capturas de pantalla y grabaciones aparecerán aquí."
+  },
+  "shortcuts": {
+    "title": "Atajos",
+    "desc": "Los atajos globales funcionan incluso con Glintshot en segundo plano.",
+    "edit": "Editar atajos",
+    "unassigned": "Sin asignar"
+  },
+  "startError": "No se pudo iniciar la captura."
+}

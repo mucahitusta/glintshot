@@ -1,0 +1,117 @@
+{
+  "loading": "Caricamento del video…",
+  "empty": {
+    "title": "Apri un video per iniziare a modificare",
+    "description": "Trascina qui un file video o sceglilo dal computer. Taglia, accelera, ingrandisci, sfoca e aggiungi testo.",
+    "open": "Apri video…"
+  },
+  "errors": {
+    "load": "Impossibile caricare il video.",
+    "open": "Impossibile aprire il file."
+  },
+  "actions": {
+    "undo": "Annulla",
+    "redo": "Ripeti",
+    "export": "Esporta"
+  },
+  "viewer": {
+    "editingView": "Vista di modifica (anteprima zoom disattivata)"
+  },
+  "controls": {
+    "start": "Vai all’inizio",
+    "prevFrame": "Fotogramma precedente",
+    "play": "Riproduci",
+    "pause": "Pausa",
+    "nextFrame": "Fotogramma successivo",
+    "end": "Vai alla fine",
+    "loop": "Ripeti in loop",
+    "mute": "Disattiva audio",
+    "unmute": "Attiva audio"
+  },
+  "timeline": {
+    "toolbar": "Strumenti della timeline",
+    "zoom": "Zoom",
+    "fit": "Adatta la timeline alla finestra"
+  },
+  "tools": {
+    "split": "Dividi alla testina",
+    "delete": "Elimina",
+    "zoom": "Aggiungi zoom",
+    "blur": "Aggiungi sfocatura",
+    "pixelate": "Aggiungi pixelatura",
+    "text": "Aggiungi testo"
+  },
+  "tracks": {
+    "video": "Video",
+    "zoom": "Zoom",
+    "blur": "Sfocatura",
+    "text": "Testo",
+    "blurLabel": "Sfocatura",
+    "pixelateLabel": "Pixelatura",
+    "textLabel": "Testo"
+  },
+  "toast": {
+    "cannotSplit": "Posiziona la testina all’interno di una clip, ad almeno 0,1 s dai bordi, per dividerla.",
+    "cannotDeleteLast": "Un video richiede almeno una clip, quindi l’ultima non può essere eliminata."
+  },
+  "defaults": {
+    "text": "Il tuo testo"
+  },
+  "inspector": {
+    "title": "Ispettore",
+    "nothingSelected": "Seleziona una clip o un effetto sulla timeline per modificarne le proprietà.",
+    "segment": "Clip",
+    "speed": "Velocità",
+    "sourceIn": "Ingresso (sorgente, s)",
+    "sourceOut": "Uscita (sorgente, s)",
+    "segmentLength": "Durata sulla timeline: {{time}}",
+    "blur": "Sfocatura",
+    "pixelate": "Pixelatura",
+    "kind": "Tipo",
+    "kindBlur": "Sfocatura",
+    "kindPixelate": "Pixelatura",
+    "strength": "Intensità",
+    "zoom": "Zoom",
+    "zoomLevel": "Livello di zoom: {{level}}×. Ridimensiona il riquadro nell’anteprima per modificarlo.",
+    "ease": "Attenuazione in entrata / uscita",
+    "text": "Testo",
+    "content": "Contenuto",
+    "fontSize": "Dimensione carattere",
+    "color": "Colore del testo",
+    "background": "Riquadro di sfondo",
+    "backgroundColor": "Colore di sfondo",
+    "start": "Inizio (s)",
+    "end": "Fine (s)",
+    "inCut": "Questo effetto si trova interamente in una parte rimossa del video.",
+    "timesHint": "I tempi seguono la timeline di output.",
+    "project": "Progetto",
+    "fadeIn": "Dissolvenza in entrata",
+    "fadeOut": "Dissolvenza in uscita",
+    "muteAudio": "Disattiva audio",
+    "info": "Sorgente: {{w}}×{{h}} a {{fps}} fps"
+  },
+  "export": {
+    "title": "Esporta video",
+    "format": "Formato",
+    "resolution": "Risoluzione",
+    "fps": "Frequenza fotogrammi",
+    "quality": "Qualità",
+    "qualityHigh": "Alta",
+    "qualitySmall": "File piccolo",
+    "source": "Sorgente ({{value}})",
+    "summary": "Durata output: {{seconds}} s",
+    "start": "Esporta…",
+    "cancel": "Annulla esportazione",
+    "close": "Chiudi",
+    "done": "Fatto",
+    "reveal": "Mostra nella cartella",
+    "openFile": "Apri",
+    "progress": "Avanzamento esportazione",
+    "eta": "Circa {{time}} rimanenti",
+    "preparing": "Preparazione…",
+    "complete": "Esportazione completata",
+    "failed": "Esportazione non riuscita: {{message}}",
+    "notInLibrary": "Il file esportato non è stato trovato nella libreria.",
+    "openFailed": "Impossibile aprire il file esportato."
+  }
+}

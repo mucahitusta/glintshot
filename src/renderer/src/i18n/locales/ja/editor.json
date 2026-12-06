@@ -1,0 +1,101 @@
+{
+  "title": "画像エディター",
+  "untitled": "無題",
+  "loading": "画像を読み込み中…",
+  "tools": {
+    "label": "ツール",
+    "select": "選択",
+    "rect": "長方形",
+    "ellipse": "楕円",
+    "arrow": "矢印",
+    "line": "線",
+    "pen": "ペン",
+    "highlighter": "蛍光ペン",
+    "text": "テキスト",
+    "step": "ステップ番号",
+    "blur": "ぼかし",
+    "pixelate": "モザイク",
+    "spotlight": "スポットライト",
+    "crop": "トリミング"
+  },
+  "zoom": {
+    "label": "ズーム",
+    "in": "拡大",
+    "out": "縮小",
+    "fit": "ウィンドウに合わせる",
+    "actual": "実際のサイズ (100%)"
+  },
+  "actions": {
+    "undo": "元に戻す",
+    "redo": "やり直す",
+    "copy": "コピー",
+    "copyTip": "画像をクリップボードにコピー",
+    "save": "保存",
+    "saveAs": "名前を付けて保存…",
+    "export": "書き出し形式",
+    "open": "画像を開く…",
+    "delete": "削除",
+    "duplicate": "複製",
+    "bringForward": "前面へ移動",
+    "sendBackward": "背面へ移動",
+    "bringToFront": "最前面へ移動",
+    "sendToBack": "最背面へ移動"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "プロパティ",
+    "color": "色",
+    "strokeWidth": "線の太さ",
+    "fill": "塗りつぶし",
+    "fills": { "none": "なし", "semi": "薄く", "solid": "べた塗り" },
+    "opacity": "不透明度",
+    "shadow": "影",
+    "head": "矢じり",
+    "heads": { "filled": "塗りつぶし", "open": "開いた形", "none": "なし" },
+    "fontSize": "フォントサイズ",
+    "bold": "太字",
+    "background": "背景ボックス",
+    "strength": "ぼかしの強さ",
+    "blockSize": "ブロックサイズ",
+    "size": "サイズ",
+    "dim": "暗さ",
+    "arrange": "重ね順",
+    "selected_other": "{{count}} 個の項目を選択中",
+    "defaults": "新しい{{tool}}の初期設定",
+    "noOptions": "このツールにはオプションがありません。",
+    "selectHint": "左側のツールを選ぶか、注釈をクリックして編集します。"
+  },
+  "crop": {
+    "hint": "ドラッグして残す範囲を選択します。Enter で適用、Esc でキャンセルします。",
+    "apply": "トリミングを適用",
+    "cancel": "キャンセル",
+    "reset": "トリミングを解除",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "テキストを入力…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "トリミング済み",
+    "unsaved": "未保存の変更があります"
+  },
+  "empty": {
+    "title": "開いている画像はありません",
+    "description": "画像を開いて注釈を付けるか、スクリーンショットをキャプチャして「編集」を選択します。",
+    "action": "画像を開く…"
+  },
+  "toast": {
+    "copied": "画像をクリップボードにコピーしました",
+    "copyFailed": "画像をコピーできませんでした",
+    "saved": "{{path}} に保存しました",
+    "saveFailed": "画像を保存できませんでした",
+    "openFailed": "その画像を開けませんでした",
+    "loadFailed": "画像を読み込めませんでした",
+    "exportFailed": "画像をレンダリングできませんでした"
+  }
+}

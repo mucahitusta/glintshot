@@ -1,0 +1,126 @@
+{
+  "title": "Ustawienia",
+  "nav": {
+    "general": "Ogólne",
+    "capture": "Przechwytywanie",
+    "recording": "Nagrywanie",
+    "hotkeys": "Skróty klawiszowe",
+    "language": "Język",
+    "about": "Informacje",
+    "label": "Sekcje ustawień"
+  },
+  "general": {
+    "appearance": {
+      "title": "Wygląd",
+      "desc": "Wybierz wygląd aplikacji Glintshot.",
+      "theme": "Motyw",
+      "system": "Systemowy",
+      "light": "Jasny",
+      "dark": "Ciemny"
+    },
+    "behavior": {
+      "title": "Zachowanie",
+      "desc": "Jak Glintshot się uruchamia i jak Cię powiadamia."
+    },
+    "launchAtStartup": "Uruchamiaj przy starcie systemu",
+    "launchAtStartupDesc": "Uruchamiaj Glintshot w tle po zalogowaniu.",
+    "notifications": "Pokazuj powiadomienia",
+    "notificationsDesc": "Powiadamiaj o zapisaniu zrzutu ekranu lub nagrania.",
+    "sound": "Odtwarzaj dźwięki",
+    "soundDesc": "Odtwarzaj dźwięk migawki po przechwyceniu."
+  },
+  "capture": {
+    "saving": {
+      "title": "Zapisywanie",
+      "desc": "Gdzie i jak zapisywane są zrzuty ekranu."
+    },
+    "saveDir": "Folder zapisu",
+    "fileName": "Szablon nazwy pliku",
+    "fileNameHint": "Kliknij token, aby go wstawić.",
+    "preview": "Podgląd",
+    "format": "Format obrazu",
+    "quality": "Jakość obrazu",
+    "alwaysSave": "Zawsze zapisuj na dysku",
+    "alwaysSaveDesc": "Zachowaj kopię pliku, nawet gdy kopiujesz tylko do schowka.",
+    "tokens": {
+      "app": "Nazwa aplikacji",
+      "date": "Data",
+      "time": "Godzina",
+      "yyyy": "Rok",
+      "MM": "Miesiąc",
+      "dd": "Dzień",
+      "HH": "Godzina",
+      "mm": "Minuta",
+      "ss": "Sekunda",
+      "mode": "Tryb przechwytywania",
+      "counter": "Licznik"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "Wideo",
+      "desc": "Jakość i wynik nagrań ekranu."
+    },
+    "audio": {
+      "title": "Dźwięk i kursor",
+      "desc": "Co jest nagrywane razem z ekranem."
+    },
+    "fps": "Liczba klatek",
+    "fpsValue": "{{n}} kl./s",
+    "countdown": "Odliczanie",
+    "countdownOff": "Wyłączone",
+    "countdownSeconds": "{{n}} s",
+    "format": "Format",
+    "quality": "Jakość",
+    "qualityHigh": "Wysoka jakość",
+    "qualitySmall": "Mały plik",
+    "gifNote": "Nagrania GIF nie mają dźwięku i używają stałej palety kolorów.",
+    "microphone": "Nagrywaj mikrofon",
+    "microphoneDesc": "Dodaj swój głos do nagrania.",
+    "systemAudio": "Nagrywaj dźwięk systemowy",
+    "systemAudioDesc": "Przechwytuj dźwięk odtwarzany przez komputer.",
+    "systemAudioLinux": "W systemie Linux dźwięk systemowy może być niedostępny, zależnie od środowiska pulpitu i serwera dźwięku.",
+    "showCursor": "Pokazuj kursor myszy",
+    "showCursorDesc": "Uwzględnij wskaźnik w nagraniach."
+  },
+  "hotkeys": {
+    "title": "Skróty klawiszowe",
+    "desc": "Skróty globalne działają z każdego miejsca. Kliknij Zmień, a następnie naciśnij nową kombinację.",
+    "action": "Akcja",
+    "shortcut": "Skrót",
+    "recording": "Naciśnij skrót…",
+    "escToCancel": "Esc, aby anulować",
+    "disabled": "Wyłączony",
+    "resetAll": "Przywróć wszystkie domyślne",
+    "resetOne": "Przywróć domyślny",
+    "errors": {
+      "invalid": "Ta kombinacja jest nieprawidłowa.",
+      "taken": "Jest już używana przez inną aplikację.",
+      "duplicate": "Jest już przypisana do akcji „{{action}}”.",
+      "needModifier": "Dodaj co najmniej jeden klawisz modyfikujący (Ctrl, Alt, Shift lub ⌘)."
+    }
+  },
+  "language": {
+    "title": "Język",
+    "desc": "Wybierz język interfejsu."
+  },
+  "about": {
+    "title": "O aplikacji Glintshot",
+    "desc": "Otwartoźródłowe zrzuty ekranu, nagrywanie ekranu i edycja wideo.",
+    "version": "Wersja {{version}}",
+    "license": "Licencja",
+    "licenseValue": "Licencja MIT",
+    "source": "Kod źródłowy",
+    "github": "Zobacz na GitHubie",
+    "platform": "Platforma",
+    "reset": {
+      "title": "Resetuj wszystkie ustawienia",
+      "desc": "Przywróć wszystkie ustawienia, w tym skróty klawiszowe, do wartości domyślnych. Biblioteka pozostanie bez zmian.",
+      "button": "Resetuj wszystkie ustawienia",
+      "confirmTitle": "Zresetować wszystkie ustawienia?",
+      "confirmMessage": "Wszystkie preferencje wrócą do wartości domyślnych. Tej operacji nie można cofnąć.",
+      "confirm": "Resetuj",
+      "done": "Ustawienia zostały zresetowane"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "拖动以选择区域，点击以截取整个屏幕。",
+    "hintRecord": "拖动以选择要录制的区域，点击以录制整个屏幕。",
+    "hintWindow": "选择要截取的窗口",
+    "hintWindowKeys": "方向键导航，回车截取，Esc 取消",
+    "noWindows": "未找到可截取的窗口。",
+    "untitledWindow": "无标题窗口",
+    "selection": "所选区域",
+    "toolbar": "截图操作",
+    "pickColor": "光标下的颜色",
+    "hintEsc": "按 Esc 取消"
+  },
+  "actions": {
+    "confirm": "确认",
+    "copy": "复制",
+    "save": "保存",
+    "edit": "编辑",
+    "cancel": "取消",
+    "startRecording": "开始录制",
+    "microphone": "麦克风",
+    "systemAudio": "系统音频"
+  },
+  "tray": {
+    "captureRegion": "截取区域",
+    "captureRegionEdit": "截取区域并编辑",
+    "captureWindow": "截取窗口",
+    "captureFullscreen": "截取全屏",
+    "recordRegion": "录制区域",
+    "recordFullscreen": "录制全屏",
+    "stopRecording": "停止录制",
+    "videoEditor": "打开视频编辑器",
+    "library": "图库",
+    "settings": "设置",
+    "open": "打开 Glintshot",
+    "quit": "退出 Glintshot"
+  },
+  "notify": {
+    "copiedTitle": "截图已复制",
+    "copiedBody": "{{width}} × {{height}} 像素已复制到剪贴板。",
+    "copiedSavedBody": "已复制到剪贴板并保存到 {{path}}",
+    "pathTitle": "路径已复制",
+    "savedTitle": "已保存到磁盘"
+  },
+  "permission": {
+    "title": "不允许屏幕截取",
+    "message": "Glintshot 暂时无法截取你的屏幕。",
+    "detailMac": "请打开“系统设置”>“隐私与安全性”>“屏幕录制”，开启 Glintshot，然后重启应用并重试。",
+    "detailOther": "系统返回了空图像。请确认已允许 Glintshot 截取屏幕，然后重试。",
+    "openSettings": "打开系统设置",
+    "close": "关闭"
+  },
+  "errors": {
+    "title": "截取失败",
+    "body": "无法完成截取：{{message}}",
+    "saveBody": "无法保存截图：{{message}}"
+  }
+}

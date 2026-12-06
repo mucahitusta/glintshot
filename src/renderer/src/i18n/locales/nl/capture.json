@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "Sleep om een gebied te selecteren. Klik om het hele scherm vast te leggen.",
+    "hintRecord": "Sleep om het op te nemen gebied te selecteren. Klik om het hele scherm op te nemen.",
+    "hintWindow": "Kies een venster om vast te leggen",
+    "hintWindowKeys": "Pijltjestoetsen om te navigeren, Enter om vast te leggen, Esc om te annuleren",
+    "noWindows": "Er zijn geen vast te leggen vensters gevonden.",
+    "untitledWindow": "Naamloos venster",
+    "selection": "Geselecteerd gebied",
+    "toolbar": "Acties voor vastleggen",
+    "pickColor": "Kleur onder de cursor",
+    "hintEsc": "Druk op Esc om te annuleren"
+  },
+  "actions": {
+    "confirm": "Bevestigen",
+    "copy": "Kopiëren",
+    "save": "Opslaan",
+    "edit": "Bewerken",
+    "cancel": "Annuleren",
+    "startRecording": "Opname starten",
+    "microphone": "Microfoon",
+    "systemAudio": "Systeemaudio"
+  },
+  "tray": {
+    "captureRegion": "Gebied vastleggen",
+    "captureRegionEdit": "Gebied vastleggen en bewerken",
+    "captureWindow": "Venster vastleggen",
+    "captureFullscreen": "Volledig scherm vastleggen",
+    "recordRegion": "Gebied opnemen",
+    "recordFullscreen": "Volledig scherm opnemen",
+    "stopRecording": "Opname stoppen",
+    "videoEditor": "Video-editor openen",
+    "library": "Bibliotheek",
+    "settings": "Instellingen",
+    "open": "Glintshot openen",
+    "quit": "Glintshot afsluiten"
+  },
+  "notify": {
+    "copiedTitle": "Screenshot gekopieerd",
+    "copiedBody": "{{width}} × {{height}} px gekopieerd naar het klembord.",
+    "copiedSavedBody": "Gekopieerd naar het klembord en opgeslagen in {{path}}",
+    "pathTitle": "Pad gekopieerd",
+    "savedTitle": "Opgeslagen op schijf"
+  },
+  "permission": {
+    "title": "Schermopname is niet toegestaan",
+    "message": "Glintshot kan je scherm nog niet vastleggen.",
+    "detailMac": "Open Systeeminstellingen > Privacy en beveiliging > Schermopname, schakel Glintshot in, start de app opnieuw op en probeer het nog eens.",
+    "detailOther": "Je systeem gaf een lege afbeelding terug. Controleer of schermopname is toegestaan voor Glintshot en probeer het opnieuw.",
+    "openSettings": "Systeeminstellingen openen",
+    "close": "Sluiten"
+  },
+  "errors": {
+    "title": "Vastleggen mislukt",
+    "body": "Het vastleggen kon niet worden voltooid: {{message}}",
+    "saveBody": "De screenshot kon niet worden opgeslagen: {{message}}"
+  }
+}

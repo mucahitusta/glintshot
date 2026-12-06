@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "截图、标注、录屏"
+  },
+  "nav": {
+    "home": "主页",
+    "library": "图库",
+    "videoEditor": "视频编辑器",
+    "settings": "设置",
+    "about": "关于",
+    "main": "主导航"
+  },
+  "actions": {
+    "copy": "复制",
+    "copyPath": "复制路径",
+    "save": "保存",
+    "saveAs": "另存为…",
+    "open": "打开",
+    "edit": "编辑",
+    "delete": "删除",
+    "cancel": "取消",
+    "close": "关闭",
+    "reveal": "在文件夹中显示",
+    "reset": "重置",
+    "apply": "应用",
+    "export": "导出",
+    "undo": "撤销",
+    "redo": "重做",
+    "confirm": "确认",
+    "change": "更改…",
+    "clear": "清除",
+    "retry": "重试"
+  },
+  "intents": {
+    "copy": "复制到剪贴板",
+    "copyPath": "复制文件路径",
+    "edit": "在编辑器中打开",
+    "save": "保存到磁盘",
+    "record": "录制"
+  },
+  "modes": {
+    "region": "区域",
+    "window": "窗口",
+    "fullscreen": "全屏"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "截取区域并复制",
+    "captureRegionCopyPath": "截取区域并复制路径",
+    "captureRegionEdit": "截取区域并编辑",
+    "captureRegionSave": "截取区域并保存",
+    "captureFullscreen": "截取全屏",
+    "captureWindow": "截取窗口",
+    "recordRegion": "录制区域",
+    "recordFullscreen": "录制屏幕",
+    "recordStop": "停止录制",
+    "openApp": "打开 Glintshot",
+    "registerFailed": "无法注册以下全局快捷键（可能已被占用）：{{keys}}"
+  },
+  "quick": {
+    "captureRegion": "截取区域",
+    "recordScreen": "录制屏幕"
+  },
+  "color": {
+    "label": "颜色",
+    "custom": "自定义颜色"
+  },
+  "toast": {
+    "region": "通知"
+  },
+  "error": {
+    "generic": "出了点问题，请重试。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Accueil",
+  "hero": {
+    "title": "Capturez tout",
+    "subtitle": "Faites une capture d’écran, enregistrez votre écran ou modifiez une vidéo. Tout est à un raccourci de distance."
+  },
+  "tiles": {
+    "region": {
+      "title": "Zone",
+      "desc": "Sélectionnez n’importe quelle zone de l’écran"
+    },
+    "window": {
+      "title": "Fenêtre",
+      "desc": "Capturez une seule fenêtre d’app"
+    },
+    "fullscreen": {
+      "title": "Plein écran",
+      "desc": "Capturez tout l’écran"
+    },
+    "recordRegion": {
+      "title": "Enregistrer une zone",
+      "desc": "Enregistrez une zone sélectionnée en vidéo"
+    },
+    "recordScreen": {
+      "title": "Enregistrer l’écran",
+      "desc": "Enregistrez tout l’écran"
+    },
+    "videoEditor": {
+      "title": "Éditeur vidéo",
+      "desc": "Découpez, recadrez et exportez vos enregistrements"
+    }
+  },
+  "recent": {
+    "title": "Récents",
+    "viewAll": "Tout afficher",
+    "empty": "Aucune capture pour l’instant",
+    "emptyDesc": "Vos captures d’écran et enregistrements apparaîtront ici."
+  },
+  "shortcuts": {
+    "title": "Raccourcis",
+    "desc": "Les raccourcis globaux fonctionnent même lorsque Glintshot est en arrière-plan.",
+    "edit": "Modifier les raccourcis",
+    "unassigned": "Non défini"
+  },
+  "startError": "Impossible de lancer la capture."
+}

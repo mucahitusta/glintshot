@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "التقاط وتعليق وتسجيل"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "library": "المكتبة",
+    "videoEditor": "محرّر الفيديو",
+    "settings": "الإعدادات",
+    "about": "حول",
+    "main": "التنقل الرئيسي"
+  },
+  "actions": {
+    "copy": "نسخ",
+    "copyPath": "نسخ المسار",
+    "save": "حفظ",
+    "saveAs": "حفظ باسم…",
+    "open": "فتح",
+    "edit": "تحرير",
+    "delete": "حذف",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "reveal": "إظهار في المجلد",
+    "reset": "إعادة ضبط",
+    "apply": "تطبيق",
+    "export": "تصدير",
+    "undo": "تراجع",
+    "redo": "إعادة",
+    "confirm": "تأكيد",
+    "change": "تغيير…",
+    "clear": "مسح",
+    "retry": "إعادة المحاولة"
+  },
+  "intents": {
+    "copy": "نسخ إلى الحافظة",
+    "copyPath": "نسخ مسار الملف",
+    "edit": "فتح في المحرّر",
+    "save": "حفظ على القرص",
+    "record": "تسجيل"
+  },
+  "modes": {
+    "region": "منطقة",
+    "window": "نافذة",
+    "fullscreen": "ملء الشاشة"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "التقاط منطقة ونسخها",
+    "captureRegionCopyPath": "التقاط منطقة ونسخ مسارها",
+    "captureRegionEdit": "التقاط منطقة وتحريرها",
+    "captureRegionSave": "التقاط منطقة وحفظها",
+    "captureFullscreen": "التقاط ملء الشاشة",
+    "captureWindow": "التقاط نافذة",
+    "recordRegion": "تسجيل منطقة",
+    "recordFullscreen": "تسجيل الشاشة",
+    "recordStop": "إيقاف التسجيل",
+    "openApp": "فتح Glintshot",
+    "registerFailed": "تعذّر تسجيل اختصارات النظام التالية (ربما تكون قيد الاستخدام): {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "التقاط منطقة",
+    "recordScreen": "تسجيل الشاشة"
+  },
+  "color": {
+    "label": "اللون",
+    "custom": "لون مخصّص"
+  },
+  "toast": {
+    "region": "الإشعارات"
+  },
+  "error": {
+    "generic": "حدث خطأ ما. يُرجى المحاولة مرة أخرى."
+  }
+}

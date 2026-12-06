@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "Cattura, annota, registra"
+  },
+  "nav": {
+    "home": "Home",
+    "library": "Libreria",
+    "videoEditor": "Editor video",
+    "settings": "Impostazioni",
+    "about": "Informazioni",
+    "main": "Navigazione principale"
+  },
+  "actions": {
+    "copy": "Copia",
+    "copyPath": "Copia percorso",
+    "save": "Salva",
+    "saveAs": "Salva con nome…",
+    "open": "Apri",
+    "edit": "Modifica",
+    "delete": "Elimina",
+    "cancel": "Annulla",
+    "close": "Chiudi",
+    "reveal": "Mostra nella cartella",
+    "reset": "Ripristina",
+    "apply": "Applica",
+    "export": "Esporta",
+    "undo": "Annulla",
+    "redo": "Ripeti",
+    "confirm": "Conferma",
+    "change": "Cambia…",
+    "clear": "Cancella",
+    "retry": "Riprova"
+  },
+  "intents": {
+    "copy": "Copia negli appunti",
+    "copyPath": "Copia percorso del file",
+    "edit": "Apri nell’editor",
+    "save": "Salva su disco",
+    "record": "Registra"
+  },
+  "modes": {
+    "region": "Area",
+    "window": "Finestra",
+    "fullscreen": "Schermo intero"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Cattura area e copia",
+    "captureRegionCopyPath": "Cattura area e copia percorso",
+    "captureRegionEdit": "Cattura area e modifica",
+    "captureRegionSave": "Cattura area e salva",
+    "captureFullscreen": "Cattura schermo intero",
+    "captureWindow": "Cattura finestra",
+    "recordRegion": "Registra area",
+    "recordFullscreen": "Registra schermo",
+    "recordStop": "Interrompi registrazione",
+    "openApp": "Apri Glintshot",
+    "registerFailed": "Impossibile registrare queste scorciatoie globali (già in uso?): {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "Cattura area",
+    "recordScreen": "Registra schermo"
+  },
+  "color": {
+    "label": "Colore",
+    "custom": "Colore personalizzato"
+  },
+  "toast": {
+    "region": "Notifiche"
+  },
+  "error": {
+    "generic": "Si è verificato un errore. Riprova."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Libreria",
+  "search": "Cerca per nome file",
+  "tabs": {
+    "all": "Tutti",
+    "image": "Screenshot",
+    "video": "Registrazioni",
+    "label": "Filtra libreria"
+  },
+  "sort": {
+    "label": "Ordina",
+    "newest": "Più recenti prima",
+    "oldest": "Più vecchi prima",
+    "largest": "Più grandi prima"
+  },
+  "empty": {
+    "title": "La tua libreria è vuota",
+    "desc": "Gli screenshot e le registrazioni che crei vengono raccolti qui.",
+    "action": "Cattura un’area"
+  },
+  "noResults": {
+    "title": "Nessun risultato",
+    "desc": "Prova con un’altra ricerca o un altro filtro."
+  },
+  "image": "Screenshot",
+  "video": "Registrazione",
+  "copied": "Immagine copiata negli appunti",
+  "pathCopied": "Percorso copiato negli appunti",
+  "deleted": "Rimosso dalla libreria",
+  "delete": {
+    "title": "Eliminare questo elemento?",
+    "message": "“{{name}}” verrà rimosso dalla libreria.",
+    "alsoFile": "Elimina anche il file dal disco",
+    "confirm": "Elimina"
+  },
+  "actionFailed": "Azione non riuscita. Il file potrebbe essere stato spostato o eliminato."
+}

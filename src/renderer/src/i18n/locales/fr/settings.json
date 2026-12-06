@@ -1,0 +1,126 @@
+{
+  "title": "Réglages",
+  "nav": {
+    "general": "Général",
+    "capture": "Capture",
+    "recording": "Enregistrement",
+    "hotkeys": "Raccourcis",
+    "language": "Langue",
+    "about": "À propos",
+    "label": "Sections des réglages"
+  },
+  "general": {
+    "appearance": {
+      "title": "Apparence",
+      "desc": "Choisissez l’apparence de Glintshot.",
+      "theme": "Thème",
+      "system": "Système",
+      "light": "Clair",
+      "dark": "Sombre"
+    },
+    "behavior": {
+      "title": "Comportement",
+      "desc": "Comment Glintshot démarre et vous informe."
+    },
+    "launchAtStartup": "Lancer au démarrage",
+    "launchAtStartupDesc": "Démarrer Glintshot en arrière-plan à l’ouverture de session.",
+    "notifications": "Afficher les notifications",
+    "notificationsDesc": "Notifier lorsqu’une capture ou un enregistrement est sauvegardé.",
+    "sound": "Activer les sons",
+    "soundDesc": "Jouer un son d’obturateur après une capture."
+  },
+  "capture": {
+    "saving": {
+      "title": "Sauvegarde",
+      "desc": "Où et comment les captures d’écran sont stockées."
+    },
+    "saveDir": "Dossier de sauvegarde",
+    "fileName": "Modèle de nom de fichier",
+    "fileNameHint": "Cliquez sur un élément pour l’insérer.",
+    "preview": "Aperçu",
+    "format": "Format d’image",
+    "quality": "Qualité d’image",
+    "alwaysSave": "Toujours enregistrer sur le disque",
+    "alwaysSaveDesc": "Conserver un fichier même si vous copiez uniquement dans le presse-papiers.",
+    "tokens": {
+      "app": "Nom de l’app",
+      "date": "Date",
+      "time": "Heure",
+      "yyyy": "Année",
+      "MM": "Mois",
+      "dd": "Jour",
+      "HH": "Heure",
+      "mm": "Minute",
+      "ss": "Seconde",
+      "mode": "Mode de capture",
+      "counter": "Compteur"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "Vidéo",
+      "desc": "Qualité et sortie des enregistrements d’écran."
+    },
+    "audio": {
+      "title": "Audio et curseur",
+      "desc": "Ce qui est enregistré avec l’écran."
+    },
+    "fps": "Fréquence d’images",
+    "fpsValue": "{{n}} i/s",
+    "countdown": "Compte à rebours",
+    "countdownOff": "Désactivé",
+    "countdownSeconds": "{{n}} s",
+    "format": "Format",
+    "quality": "Qualité",
+    "qualityHigh": "Haute qualité",
+    "qualitySmall": "Petit fichier",
+    "gifNote": "Les enregistrements GIF n’ont pas de son et utilisent une palette fixe.",
+    "microphone": "Enregistrer le microphone",
+    "microphoneDesc": "Ajoutez votre voix à l’enregistrement.",
+    "systemAudio": "Enregistrer le son du système",
+    "systemAudioDesc": "Capturez les sons émis par votre ordinateur.",
+    "systemAudioLinux": "Sous Linux, le son du système peut être indisponible selon votre bureau et votre serveur audio.",
+    "showCursor": "Afficher le curseur de la souris",
+    "showCursorDesc": "Inclure le pointeur dans les enregistrements."
+  },
+  "hotkeys": {
+    "title": "Raccourcis clavier",
+    "desc": "Les raccourcis globaux fonctionnent partout. Cliquez sur Modifier, puis appuyez sur la nouvelle combinaison.",
+    "action": "Action",
+    "shortcut": "Raccourci",
+    "recording": "Appuyez sur un raccourci…",
+    "escToCancel": "Échap pour annuler",
+    "disabled": "Désactivé",
+    "resetAll": "Tout réinitialiser par défaut",
+    "resetOne": "Réinitialiser par défaut",
+    "errors": {
+      "invalid": "Cette combinaison n’est pas valide.",
+      "taken": "Déjà utilisée par une autre app.",
+      "duplicate": "Déjà attribuée à « {{action}} ».",
+      "needModifier": "Incluez au moins une touche de modification (Ctrl, Alt, Maj ou ⌘)."
+    }
+  },
+  "language": {
+    "title": "Langue",
+    "desc": "Choisissez la langue de l’interface."
+  },
+  "about": {
+    "title": "À propos de Glintshot",
+    "desc": "Captures d’écran, enregistrement d’écran et montage vidéo en open source.",
+    "version": "Version {{version}}",
+    "license": "Licence",
+    "licenseValue": "Licence MIT",
+    "source": "Code source",
+    "github": "Voir sur GitHub",
+    "platform": "Plateforme",
+    "reset": {
+      "title": "Réinitialiser tous les réglages",
+      "desc": "Rétablit tous les réglages, y compris les raccourcis, à leur valeur par défaut. Votre bibliothèque n’est pas affectée.",
+      "button": "Réinitialiser tous les réglages",
+      "confirmTitle": "Réinitialiser tous les réglages ?",
+      "confirmMessage": "Toutes les préférences reprendront leurs valeurs par défaut. Cette action est irréversible.",
+      "confirm": "Réinitialiser",
+      "done": "Les réglages ont été réinitialisés"
+    }
+  }
+}

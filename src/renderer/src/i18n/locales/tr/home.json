@@ -1,0 +1,18 @@
+{
+  "title": "Ana sayfa",
+  "hero": {
+    "title": "Her şeyi yakalayın",
+    "subtitle": "Ekran görüntüsü alın, ekranınızı kaydedin veya video düzenleyin. Hepsi tek bir kısayol uzağınızda."
+  },
+  "tiles": {
+    "region": { "title": "Bölge", "desc": "Ekranınızın istediğiniz alanını seçin" },
+    "window": { "title": "Pencere", "desc": "Tek bir uygulama penceresini yakalayın" },
+    "fullscreen": { "title": "Tam ekran", "desc": "Tüm ekranı yakalayın" },
+    "recordRegion": { "title": "Bölgeyi kaydet", "desc": "Seçtiğiniz alanı video olarak kaydedin" },
+    "recordScreen": { "title": "Ekranı kaydet", "desc": "Tüm ekranı kaydedin" },
+    "videoEditor": { "title": "Video düzenleyici", "desc": "Kayıtları kırpın, kesin ve dışa aktarın" }
+  },
+  "recent": { "title": "Son çekimler", "viewAll": "Tümünü gör", "empty": "Henüz bir şey yakalanmadı", "emptyDesc": "Ekran görüntüleriniz ve kayıtlarınız burada görünecek." },
+  "shortcuts": { "title": "Kısayollar", "desc": "Genel kısayollar Glintshot arka plandayken de çalışır.", "edit": "Kısayolları düzenle", "unassigned": "Atanmadı" },
+  "startError": "Yakalama başlatılamadı."
+}

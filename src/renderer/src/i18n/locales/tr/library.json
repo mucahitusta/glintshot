@@ -1,0 +1,20 @@
+{
+  "title": "Kitaplık",
+  "search": "Dosya adına göre ara",
+  "tabs": { "all": "Tümü", "image": "Ekran görüntüleri", "video": "Kayıtlar", "label": "Kitaplığı filtrele" },
+  "sort": { "label": "Sırala", "newest": "Önce en yeni", "oldest": "Önce en eski", "largest": "Önce en büyük" },
+  "empty": { "title": "Kitaplığınız boş", "desc": "Aldığınız ekran görüntüleri ve kayıtlar burada toplanır.", "action": "Bölge yakala" },
+  "noResults": { "title": "Eşleşme yok", "desc": "Farklı bir arama veya filtre deneyin." },
+  "image": "Ekran görüntüsü",
+  "video": "Kayıt",
+  "copied": "Görüntü panoya kopyalandı",
+  "pathCopied": "Yol panoya kopyalandı",
+  "deleted": "Kitaplıktan kaldırıldı",
+  "delete": {
+    "title": "Bu öğe silinsin mi?",
+    "message": "“{{name}}” kitaplığınızdan kaldırılacak.",
+    "alsoFile": "Dosyayı diskten de sil",
+    "confirm": "Sil"
+  },
+  "actionFailed": "İşlem başarısız oldu. Dosya taşınmış veya silinmiş olabilir."
+}

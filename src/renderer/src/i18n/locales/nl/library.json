@@ -1,0 +1,37 @@
+{
+  "title": "Bibliotheek",
+  "search": "Zoeken op bestandsnaam",
+  "tabs": {
+    "all": "Alles",
+    "image": "Screenshots",
+    "video": "Opnamen",
+    "label": "Bibliotheek filteren"
+  },
+  "sort": {
+    "label": "Sorteren",
+    "newest": "Nieuwste eerst",
+    "oldest": "Oudste eerst",
+    "largest": "Grootste eerst"
+  },
+  "empty": {
+    "title": "Je bibliotheek is leeg",
+    "desc": "Screenshots en opnamen die je maakt, verschijnen hier.",
+    "action": "Gebied vastleggen"
+  },
+  "noResults": {
+    "title": "Geen resultaten",
+    "desc": "Probeer een andere zoekopdracht of een ander filter."
+  },
+  "image": "Screenshot",
+  "video": "Opname",
+  "copied": "Afbeelding gekopieerd naar klembord",
+  "pathCopied": "Pad gekopieerd naar klembord",
+  "deleted": "Verwijderd uit bibliotheek",
+  "delete": {
+    "title": "Dit item verwijderen?",
+    "message": "“{{name}}” wordt uit je bibliotheek verwijderd.",
+    "alsoFile": "Het bestand ook van schijf verwijderen",
+    "confirm": "Verwijderen"
+  },
+  "actionFailed": "Die actie is mislukt. Het bestand is mogelijk verplaatst of verwijderd."
+}

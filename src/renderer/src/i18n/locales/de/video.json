@@ -1,0 +1,117 @@
+{
+  "loading": "Video wird geladen…",
+  "empty": {
+    "title": "Video öffnen, um mit dem Bearbeiten zu beginnen",
+    "description": "Ziehe eine Videodatei hierher oder wähle eine auf deinem Computer aus. Schneiden, beschleunigen, zoomen, weichzeichnen und Text hinzufügen.",
+    "open": "Video öffnen…"
+  },
+  "errors": {
+    "load": "Das Video konnte nicht geladen werden.",
+    "open": "Diese Datei konnte nicht geöffnet werden."
+  },
+  "actions": {
+    "undo": "Rückgängig",
+    "redo": "Wiederholen",
+    "export": "Exportieren"
+  },
+  "viewer": {
+    "editingView": "Bearbeitungsansicht (Zoom-Vorschau aus)"
+  },
+  "controls": {
+    "start": "Zum Anfang",
+    "prevFrame": "Vorheriges Einzelbild",
+    "play": "Wiedergabe",
+    "pause": "Pause",
+    "nextFrame": "Nächstes Einzelbild",
+    "end": "Zum Ende",
+    "loop": "Schleife",
+    "mute": "Ton stummschalten",
+    "unmute": "Ton einschalten"
+  },
+  "timeline": {
+    "toolbar": "Zeitleisten-Werkzeuge",
+    "zoom": "Zoom",
+    "fit": "Zeitleiste an Fenster anpassen"
+  },
+  "tools": {
+    "split": "An Abspielposition teilen",
+    "delete": "Löschen",
+    "zoom": "Zoom hinzufügen",
+    "blur": "Weichzeichner hinzufügen",
+    "pixelate": "Verpixelung hinzufügen",
+    "text": "Text hinzufügen"
+  },
+  "tracks": {
+    "video": "Video",
+    "zoom": "Zoom",
+    "blur": "Weichzeichner",
+    "text": "Text",
+    "blurLabel": "Weichzeichner",
+    "pixelateLabel": "Verpixelung",
+    "textLabel": "Text"
+  },
+  "toast": {
+    "cannotSplit": "Setze die Abspielposition in einen Clip, mindestens 0,1 s vom Rand entfernt, um ihn zu teilen.",
+    "cannotDeleteLast": "Ein Video benötigt mindestens einen Clip, daher kann der letzte nicht gelöscht werden."
+  },
+  "defaults": {
+    "text": "Dein Text"
+  },
+  "inspector": {
+    "title": "Inspektor",
+    "nothingSelected": "Wähle einen Clip oder Effekt auf der Zeitleiste aus, um seine Eigenschaften zu bearbeiten.",
+    "segment": "Clip",
+    "speed": "Geschwindigkeit",
+    "sourceIn": "Start (Quelle, s)",
+    "sourceOut": "Ende (Quelle, s)",
+    "segmentLength": "Länge auf der Zeitleiste: {{time}}",
+    "blur": "Weichzeichner",
+    "pixelate": "Verpixelung",
+    "kind": "Typ",
+    "kindBlur": "Weichzeichner",
+    "kindPixelate": "Verpixelung",
+    "strength": "Stärke",
+    "zoom": "Zoom",
+    "zoomLevel": "Zoomstufe: {{level}}×. Ändere die Größe des Rahmens in der Vorschau, um sie anzupassen.",
+    "ease": "Ein-/Auslauf glätten",
+    "text": "Text",
+    "content": "Inhalt",
+    "fontSize": "Schriftgröße",
+    "color": "Textfarbe",
+    "background": "Hintergrundfeld",
+    "backgroundColor": "Hintergrundfarbe",
+    "start": "Start (s)",
+    "end": "Ende (s)",
+    "inCut": "Dieser Effekt liegt vollständig in einem entfernten Teil des Videos.",
+    "timesHint": "Die Zeiten beziehen sich auf die Ausgabe-Zeitleiste.",
+    "project": "Projekt",
+    "fadeIn": "Einblenden",
+    "fadeOut": "Ausblenden",
+    "muteAudio": "Ton stummschalten",
+    "info": "Quelle: {{w}}×{{h}} bei {{fps}} fps"
+  },
+  "export": {
+    "title": "Video exportieren",
+    "format": "Format",
+    "resolution": "Auflösung",
+    "fps": "Bildrate",
+    "quality": "Qualität",
+    "qualityHigh": "Hoch",
+    "qualitySmall": "Kleine Datei",
+    "source": "Quelle ({{value}})",
+    "summary": "Ausgabelänge: {{seconds}} s",
+    "start": "Exportieren…",
+    "cancel": "Export abbrechen",
+    "close": "Schließen",
+    "done": "Fertig",
+    "reveal": "Im Ordner anzeigen",
+    "openFile": "Öffnen",
+    "progress": "Exportfortschritt",
+    "eta": "Noch etwa {{time}}",
+    "preparing": "Wird vorbereitet…",
+    "complete": "Export abgeschlossen",
+    "failed": "Export fehlgeschlagen: {{message}}",
+    "notInLibrary": "Die exportierte Datei wurde in deiner Mediathek nicht gefunden.",
+    "openFailed": "Die exportierte Datei konnte nicht geöffnet werden."
+  }
+}

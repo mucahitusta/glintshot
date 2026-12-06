@@ -1,0 +1,61 @@
+{
+  "app": { "name": "Glintshot", "tagline": "Yakala, not al, kaydet" },
+  "nav": {
+    "home": "Ana sayfa",
+    "library": "Kitaplık",
+    "videoEditor": "Video düzenleyici",
+    "settings": "Ayarlar",
+    "about": "Hakkında",
+    "main": "Ana gezinme"
+  },
+  "actions": {
+    "copy": "Kopyala",
+    "copyPath": "Yolu kopyala",
+    "save": "Kaydet",
+    "saveAs": "Farklı kaydet…",
+    "open": "Aç",
+    "edit": "Düzenle",
+    "delete": "Sil",
+    "cancel": "İptal",
+    "close": "Kapat",
+    "reveal": "Klasörde göster",
+    "reset": "Sıfırla",
+    "apply": "Uygula",
+    "export": "Dışa aktar",
+    "undo": "Geri al",
+    "redo": "Yinele",
+    "confirm": "Onayla",
+    "change": "Değiştir…",
+    "clear": "Temizle",
+    "retry": "Tekrar dene"
+  },
+  "intents": {
+    "copy": "Panoya kopyala",
+    "copyPath": "Dosya yolunu kopyala",
+    "edit": "Düzenleyicide aç",
+    "save": "Diske kaydet",
+    "record": "Kaydet"
+  },
+  "modes": {
+    "region": "Bölge",
+    "window": "Pencere",
+    "fullscreen": "Tam ekran"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Bölgeyi yakala ve kopyala",
+    "captureRegionCopyPath": "Bölgeyi yakala ve yolu kopyala",
+    "captureRegionEdit": "Bölgeyi yakala ve düzenle",
+    "captureRegionSave": "Bölgeyi yakala ve kaydet",
+    "captureFullscreen": "Tam ekranı yakala",
+    "captureWindow": "Pencereyi yakala",
+    "recordRegion": "Bölgeyi kaydet",
+    "recordFullscreen": "Ekranı kaydet",
+    "recordStop": "Kaydı durdur",
+    "openApp": "Glintshot'ı aç",
+    "registerFailed": "Şu genel kısayollar kaydedilemedi (başka bir uygulama kullanıyor olabilir): {{keys}}"
+  },
+  "quick": { "captureRegion": "Bölge yakala", "recordScreen": "Ekranı kaydet" },
+  "color": { "label": "Renk", "custom": "Özel renk" },
+  "toast": { "region": "Bildirimler" },
+  "error": { "generic": "Bir sorun oluştu. Lütfen tekrar deneyin." }
+}

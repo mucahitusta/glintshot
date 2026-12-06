@@ -1,0 +1,102 @@
+{
+  "title": "Bildeditor",
+  "untitled": "Unbenannt",
+  "loading": "Bild wird geladen…",
+  "tools": {
+    "label": "Werkzeuge",
+    "select": "Auswählen",
+    "rect": "Rechteck",
+    "ellipse": "Ellipse",
+    "arrow": "Pfeil",
+    "line": "Linie",
+    "pen": "Stift",
+    "highlighter": "Textmarker",
+    "text": "Text",
+    "step": "Schrittnummer",
+    "blur": "Weichzeichnen",
+    "pixelate": "Verpixeln",
+    "spotlight": "Spotlight",
+    "crop": "Zuschneiden"
+  },
+  "zoom": {
+    "label": "Zoom",
+    "in": "Vergrößern",
+    "out": "Verkleinern",
+    "fit": "An Fenster anpassen",
+    "actual": "Originalgröße (100 %)"
+  },
+  "actions": {
+    "undo": "Rückgängig",
+    "redo": "Wiederholen",
+    "copy": "Kopieren",
+    "copyTip": "Bild in die Zwischenablage kopieren",
+    "save": "Speichern",
+    "saveAs": "Speichern unter…",
+    "export": "Exportieren als",
+    "open": "Bild öffnen…",
+    "delete": "Löschen",
+    "duplicate": "Duplizieren",
+    "bringForward": "Eine Ebene nach vorne",
+    "sendBackward": "Eine Ebene nach hinten",
+    "bringToFront": "In den Vordergrund",
+    "sendToBack": "In den Hintergrund"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "Eigenschaften",
+    "color": "Farbe",
+    "strokeWidth": "Linienstärke",
+    "fill": "Füllung",
+    "fills": { "none": "Keine", "semi": "Transparent", "solid": "Deckend" },
+    "opacity": "Deckkraft",
+    "shadow": "Schatten",
+    "head": "Pfeilspitze",
+    "heads": { "filled": "Gefüllt", "open": "Offen", "none": "Keine" },
+    "fontSize": "Schriftgröße",
+    "bold": "Fett",
+    "background": "Hintergrundfeld",
+    "strength": "Weichzeichnungsstärke",
+    "blockSize": "Blockgröße",
+    "size": "Größe",
+    "dim": "Abdunkelung",
+    "arrange": "Anordnen",
+    "selected_one": "{{count}} Element ausgewählt",
+    "selected_other": "{{count}} Elemente ausgewählt",
+    "defaults": "Standardwerte für neue Objekte ({{tool}})",
+    "noOptions": "Dieses Werkzeug hat keine Optionen.",
+    "selectHint": "Wähle links ein Werkzeug oder klicke auf eine Anmerkung, um sie zu bearbeiten."
+  },
+  "crop": {
+    "hint": "Ziehe, um den zu behaltenden Bereich auszuwählen. Drücke die Eingabetaste zum Anwenden oder Esc zum Abbrechen.",
+    "apply": "Zuschnitt anwenden",
+    "cancel": "Abbrechen",
+    "reset": "Zuschnitt entfernen",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "Text eingeben…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "zugeschnitten",
+    "unsaved": "Nicht gespeicherte Änderungen"
+  },
+  "empty": {
+    "title": "Kein Bild geöffnet",
+    "description": "Öffne ein Bild, um es zu bearbeiten, oder erfasse einen Screenshot und wähle „Bearbeiten“.",
+    "action": "Bild öffnen…"
+  },
+  "toast": {
+    "copied": "Bild in die Zwischenablage kopiert",
+    "copyFailed": "Das Bild konnte nicht kopiert werden",
+    "saved": "Gespeichert unter {{path}}",
+    "saveFailed": "Das Bild konnte nicht gespeichert werden",
+    "openFailed": "Dieses Bild konnte nicht geöffnet werden",
+    "loadFailed": "Das Bild konnte nicht geladen werden",
+    "exportFailed": "Das Bild konnte nicht gerendert werden"
+  }
+}

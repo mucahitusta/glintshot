@@ -1,0 +1,18 @@
+{
+  "title": "Home",
+  "hero": {
+    "title": "Capture anything",
+    "subtitle": "Take a screenshot, record your screen or edit a video. Everything is one shortcut away."
+  },
+  "tiles": {
+    "region": { "title": "Region", "desc": "Select any area of your screen" },
+    "window": { "title": "Window", "desc": "Capture a single app window" },
+    "fullscreen": { "title": "Fullscreen", "desc": "Grab the whole display" },
+    "recordRegion": { "title": "Record region", "desc": "Record a selected area as video" },
+    "recordScreen": { "title": "Record screen", "desc": "Record the entire display" },
+    "videoEditor": { "title": "Video editor", "desc": "Trim, crop and export recordings" }
+  },
+  "recent": { "title": "Recent", "viewAll": "View all", "empty": "Nothing captured yet", "emptyDesc": "Your screenshots and recordings will show up here." },
+  "shortcuts": { "title": "Shortcuts", "desc": "Global shortcuts work even when Glintshot is in the background.", "edit": "Edit shortcuts", "unassigned": "Not set" },
+  "startError": "Could not start the capture."
+}

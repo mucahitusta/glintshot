@@ -1,0 +1,102 @@
+{
+  "title": "Görsel düzenleyici",
+  "untitled": "Adsız",
+  "loading": "Görsel yükleniyor…",
+  "tools": {
+    "label": "Araçlar",
+    "select": "Seç",
+    "rect": "Dikdörtgen",
+    "ellipse": "Elips",
+    "arrow": "Ok",
+    "line": "Çizgi",
+    "pen": "Kalem",
+    "highlighter": "Vurgulayıcı",
+    "text": "Metin",
+    "step": "Adım numarası",
+    "blur": "Bulanıklaştır",
+    "pixelate": "Pikselleştir",
+    "spotlight": "Odak ışığı",
+    "crop": "Kırp"
+  },
+  "zoom": {
+    "label": "Yakınlaştırma",
+    "in": "Yakınlaştır",
+    "out": "Uzaklaştır",
+    "fit": "Pencereye sığdır",
+    "actual": "Gerçek boyut (%100)"
+  },
+  "actions": {
+    "undo": "Geri al",
+    "redo": "Yinele",
+    "copy": "Kopyala",
+    "copyTip": "Görseli panoya kopyala",
+    "save": "Kaydet",
+    "saveAs": "Farklı kaydet…",
+    "export": "Şu biçimde dışa aktar",
+    "open": "Görsel aç…",
+    "delete": "Sil",
+    "duplicate": "Çoğalt",
+    "bringForward": "Öne getir",
+    "sendBackward": "Geriye gönder",
+    "bringToFront": "En öne getir",
+    "sendToBack": "En arkaya gönder"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "Özellikler",
+    "color": "Renk",
+    "strokeWidth": "Çizgi kalınlığı",
+    "fill": "Dolgu",
+    "fills": { "none": "Yok", "semi": "Yumuşak", "solid": "Düz" },
+    "opacity": "Opaklık",
+    "shadow": "Gölge",
+    "head": "Ok ucu",
+    "heads": { "filled": "Dolu", "open": "Açık", "none": "Yok" },
+    "fontSize": "Yazı boyutu",
+    "bold": "Kalın",
+    "background": "Arka plan kutusu",
+    "strength": "Bulanıklık gücü",
+    "blockSize": "Blok boyutu",
+    "size": "Boyut",
+    "dim": "Karartma",
+    "arrange": "Sıralama",
+    "selected_one": "{{count}} öğe seçili",
+    "selected_other": "{{count}} öğe seçili",
+    "defaults": "Yeni {{tool}} için varsayılanlar",
+    "noOptions": "Bu aracın seçeneği yok.",
+    "selectHint": "Soldan bir araç seçin veya düzenlemek için bir çizime tıklayın."
+  },
+  "crop": {
+    "hint": "Tutulacak alanı sürükleyerek seçin. Uygulamak için Enter, iptal için Esc tuşuna basın.",
+    "apply": "Kırpmayı uygula",
+    "cancel": "Vazgeç",
+    "reset": "Kırpmayı kaldır",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "Metin yazın…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "kırpıldı",
+    "unsaved": "Kaydedilmemiş değişiklikler"
+  },
+  "empty": {
+    "title": "Açık görsel yok",
+    "description": "Üzerine çizim yapmak için bir görsel açın veya ekran görüntüsü alıp Düzenle'yi seçin.",
+    "action": "Görsel aç…"
+  },
+  "toast": {
+    "copied": "Görsel panoya kopyalandı",
+    "copyFailed": "Görsel kopyalanamadı",
+    "saved": "{{path}} konumuna kaydedildi",
+    "saveFailed": "Görsel kaydedilemedi",
+    "openFailed": "Bu görsel açılamadı",
+    "loadFailed": "Görsel yüklenemedi",
+    "exportFailed": "Görsel oluşturulamadı"
+  }
+}

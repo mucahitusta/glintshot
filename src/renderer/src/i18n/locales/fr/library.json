@@ -1,0 +1,37 @@
+{
+  "title": "Bibliothèque",
+  "search": "Rechercher par nom de fichier",
+  "tabs": {
+    "all": "Tout",
+    "image": "Captures d’écran",
+    "video": "Enregistrements",
+    "label": "Filtrer la bibliothèque"
+  },
+  "sort": {
+    "label": "Trier",
+    "newest": "Plus récents d’abord",
+    "oldest": "Plus anciens d’abord",
+    "largest": "Plus volumineux d’abord"
+  },
+  "empty": {
+    "title": "Votre bibliothèque est vide",
+    "desc": "Les captures d’écran et enregistrements que vous réalisez sont rassemblés ici.",
+    "action": "Capturer une zone"
+  },
+  "noResults": {
+    "title": "Aucun résultat",
+    "desc": "Essayez une autre recherche ou un autre filtre."
+  },
+  "image": "Capture d’écran",
+  "video": "Enregistrement",
+  "copied": "Image copiée dans le presse-papiers",
+  "pathCopied": "Chemin copié dans le presse-papiers",
+  "deleted": "Retiré de la bibliothèque",
+  "delete": {
+    "title": "Supprimer cet élément ?",
+    "message": "« {{name}} » sera retiré de votre bibliothèque.",
+    "alsoFile": "Supprimer aussi le fichier du disque",
+    "confirm": "Supprimer"
+  },
+  "actionFailed": "Échec de l’action. Le fichier a peut-être été déplacé ou supprimé."
+}

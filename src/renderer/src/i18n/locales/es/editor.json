@@ -1,0 +1,102 @@
+{
+  "title": "Editor de imágenes",
+  "untitled": "Sin título",
+  "loading": "Cargando imagen…",
+  "tools": {
+    "label": "Herramientas",
+    "select": "Seleccionar",
+    "rect": "Rectángulo",
+    "ellipse": "Elipse",
+    "arrow": "Flecha",
+    "line": "Línea",
+    "pen": "Lápiz",
+    "highlighter": "Resaltador",
+    "text": "Texto",
+    "step": "Número de paso",
+    "blur": "Desenfoque",
+    "pixelate": "Pixelar",
+    "spotlight": "Foco",
+    "crop": "Recortar"
+  },
+  "zoom": {
+    "label": "Zoom",
+    "in": "Acercar",
+    "out": "Alejar",
+    "fit": "Ajustar a la ventana",
+    "actual": "Tamaño real (100 %)"
+  },
+  "actions": {
+    "undo": "Deshacer",
+    "redo": "Rehacer",
+    "copy": "Copiar",
+    "copyTip": "Copiar la imagen al portapapeles",
+    "save": "Guardar",
+    "saveAs": "Guardar como…",
+    "export": "Exportar como",
+    "open": "Abrir imagen…",
+    "delete": "Eliminar",
+    "duplicate": "Duplicar",
+    "bringForward": "Traer adelante",
+    "sendBackward": "Enviar atrás",
+    "bringToFront": "Traer al frente",
+    "sendToBack": "Enviar al fondo"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "Propiedades",
+    "color": "Color",
+    "strokeWidth": "Grosor del trazo",
+    "fill": "Relleno",
+    "fills": { "none": "Ninguno", "semi": "Suave", "solid": "Sólido" },
+    "opacity": "Opacidad",
+    "shadow": "Sombra",
+    "head": "Punta de flecha",
+    "heads": { "filled": "Rellena", "open": "Abierta", "none": "Ninguna" },
+    "fontSize": "Tamaño de fuente",
+    "bold": "Negrita",
+    "background": "Cuadro de fondo",
+    "strength": "Intensidad del desenfoque",
+    "blockSize": "Tamaño de bloque",
+    "size": "Tamaño",
+    "dim": "Atenuación",
+    "arrange": "Organizar",
+    "selected_one": "{{count}} elemento seleccionado",
+    "selected_other": "{{count}} elementos seleccionados",
+    "defaults": "Valores predeterminados para nuevos objetos ({{tool}})",
+    "noOptions": "Esta herramienta no tiene opciones.",
+    "selectHint": "Elige una herramienta a la izquierda o haz clic en una anotación para editarla."
+  },
+  "crop": {
+    "hint": "Arrastra para elegir el área que quieres conservar. Pulsa Intro para aplicar o Esc para cancelar.",
+    "apply": "Aplicar recorte",
+    "cancel": "Cancelar",
+    "reset": "Quitar recorte",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "Escribe texto…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "recortada",
+    "unsaved": "Cambios sin guardar"
+  },
+  "empty": {
+    "title": "Ninguna imagen abierta",
+    "description": "Abre una imagen para anotarla, o haz una captura de pantalla y elige Editar.",
+    "action": "Abrir imagen…"
+  },
+  "toast": {
+    "copied": "Imagen copiada al portapapeles",
+    "copyFailed": "No se pudo copiar la imagen",
+    "saved": "Guardada en {{path}}",
+    "saveFailed": "No se pudo guardar la imagen",
+    "openFailed": "No se pudo abrir esa imagen",
+    "loadFailed": "No se pudo cargar la imagen",
+    "exportFailed": "No se pudo generar la imagen"
+  }
+}

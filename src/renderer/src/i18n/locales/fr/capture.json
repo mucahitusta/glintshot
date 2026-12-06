@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "Faites glisser pour sélectionner une zone. Cliquez pour capturer tout l’écran.",
+    "hintRecord": "Faites glisser pour sélectionner la zone à enregistrer. Cliquez pour enregistrer tout l’écran.",
+    "hintWindow": "Choisissez une fenêtre à capturer",
+    "hintWindowKeys": "Flèches pour naviguer, Entrée pour capturer, Échap pour annuler",
+    "noWindows": "Aucune fenêtre capturable n’a été trouvée.",
+    "untitledWindow": "Fenêtre sans titre",
+    "selection": "Zone sélectionnée",
+    "toolbar": "Actions de capture",
+    "pickColor": "Couleur sous le curseur",
+    "hintEsc": "Appuyez sur Échap pour annuler"
+  },
+  "actions": {
+    "confirm": "Confirmer",
+    "copy": "Copier",
+    "save": "Enregistrer",
+    "edit": "Modifier",
+    "cancel": "Annuler",
+    "startRecording": "Démarrer l’enregistrement",
+    "microphone": "Microphone",
+    "systemAudio": "Son du système"
+  },
+  "tray": {
+    "captureRegion": "Capturer une zone",
+    "captureRegionEdit": "Capturer une zone et modifier",
+    "captureWindow": "Capturer une fenêtre",
+    "captureFullscreen": "Capturer le plein écran",
+    "recordRegion": "Enregistrer une zone",
+    "recordFullscreen": "Enregistrer le plein écran",
+    "stopRecording": "Arrêter l’enregistrement",
+    "videoEditor": "Ouvrir l’éditeur vidéo",
+    "library": "Bibliothèque",
+    "settings": "Réglages",
+    "open": "Ouvrir Glintshot",
+    "quit": "Quitter Glintshot"
+  },
+  "notify": {
+    "copiedTitle": "Capture d’écran copiée",
+    "copiedBody": "{{width}} × {{height}} px copiés dans le presse-papiers.",
+    "copiedSavedBody": "Copié dans le presse-papiers et enregistré dans {{path}}",
+    "pathTitle": "Chemin copié",
+    "savedTitle": "Enregistré sur le disque"
+  },
+  "permission": {
+    "title": "La capture d’écran n’est pas autorisée",
+    "message": "Glintshot ne peut pas encore capturer votre écran.",
+    "detailMac": "Ouvrez Réglages Système > Confidentialité et sécurité > Enregistrement de l’écran, activez Glintshot, puis relancez l’app et réessayez.",
+    "detailOther": "Votre système a renvoyé une image vide. Vérifiez que la capture d’écran est autorisée pour Glintshot, puis réessayez.",
+    "openSettings": "Ouvrir les Réglages Système",
+    "close": "Fermer"
+  },
+  "errors": {
+    "title": "Échec de la capture",
+    "body": "La capture n’a pas pu être terminée : {{message}}",
+    "saveBody": "La capture d’écran n’a pas pu être enregistrée : {{message}}"
+  }
+}

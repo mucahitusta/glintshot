@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "Captura, anota y graba"
+  },
+  "nav": {
+    "home": "Inicio",
+    "library": "Biblioteca",
+    "videoEditor": "Editor de vídeo",
+    "settings": "Ajustes",
+    "about": "Acerca de",
+    "main": "Navegación principal"
+  },
+  "actions": {
+    "copy": "Copiar",
+    "copyPath": "Copiar ruta",
+    "save": "Guardar",
+    "saveAs": "Guardar como…",
+    "open": "Abrir",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "reveal": "Mostrar en la carpeta",
+    "reset": "Restablecer",
+    "apply": "Aplicar",
+    "export": "Exportar",
+    "undo": "Deshacer",
+    "redo": "Rehacer",
+    "confirm": "Confirmar",
+    "change": "Cambiar…",
+    "clear": "Borrar",
+    "retry": "Reintentar"
+  },
+  "intents": {
+    "copy": "Copiar al portapapeles",
+    "copyPath": "Copiar ruta del archivo",
+    "edit": "Abrir en el editor",
+    "save": "Guardar en el disco",
+    "record": "Grabar"
+  },
+  "modes": {
+    "region": "Región",
+    "window": "Ventana",
+    "fullscreen": "Pantalla completa"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Capturar región y copiar",
+    "captureRegionCopyPath": "Capturar región y copiar ruta",
+    "captureRegionEdit": "Capturar región y editar",
+    "captureRegionSave": "Capturar región y guardar",
+    "captureFullscreen": "Capturar pantalla completa",
+    "captureWindow": "Capturar ventana",
+    "recordRegion": "Grabar región",
+    "recordFullscreen": "Grabar pantalla",
+    "recordStop": "Detener grabación",
+    "openApp": "Abrir Glintshot",
+    "registerFailed": "No se pudieron registrar estos atajos globales (¿ya en uso?): {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "Capturar región",
+    "recordScreen": "Grabar pantalla"
+  },
+  "color": {
+    "label": "Color",
+    "custom": "Color personalizado"
+  },
+  "toast": {
+    "region": "Notificaciones"
+  },
+  "error": {
+    "generic": "Algo salió mal. Inténtalo de nuevo."
+  }
+}

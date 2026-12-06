@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "Tangkap, anotasi, rekam"
+  },
+  "nav": {
+    "home": "Beranda",
+    "library": "Pustaka",
+    "videoEditor": "Editor Video",
+    "settings": "Pengaturan",
+    "about": "Tentang",
+    "main": "Navigasi utama"
+  },
+  "actions": {
+    "copy": "Salin",
+    "copyPath": "Salin jalur",
+    "save": "Simpan",
+    "saveAs": "Simpan sebagai…",
+    "open": "Buka",
+    "edit": "Edit",
+    "delete": "Hapus",
+    "cancel": "Batal",
+    "close": "Tutup",
+    "reveal": "Tampilkan di folder",
+    "reset": "Atur ulang",
+    "apply": "Terapkan",
+    "export": "Ekspor",
+    "undo": "Urungkan",
+    "redo": "Ulangi",
+    "confirm": "Konfirmasi",
+    "change": "Ubah…",
+    "clear": "Bersihkan",
+    "retry": "Coba lagi"
+  },
+  "intents": {
+    "copy": "Salin ke papan klip",
+    "copyPath": "Salin jalur file",
+    "edit": "Buka di editor",
+    "save": "Simpan ke disk",
+    "record": "Rekam"
+  },
+  "modes": {
+    "region": "Area",
+    "window": "Jendela",
+    "fullscreen": "Layar penuh"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Tangkap area dan salin",
+    "captureRegionCopyPath": "Tangkap area dan salin jalur",
+    "captureRegionEdit": "Tangkap area dan edit",
+    "captureRegionSave": "Tangkap area dan simpan",
+    "captureFullscreen": "Tangkap layar penuh",
+    "captureWindow": "Tangkap jendela",
+    "recordRegion": "Rekam area",
+    "recordFullscreen": "Rekam layar",
+    "recordStop": "Hentikan perekaman",
+    "openApp": "Buka Glintshot",
+    "registerFailed": "Tidak dapat mendaftarkan pintasan global ini (mungkin sudah digunakan?): {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "Tangkap area",
+    "recordScreen": "Rekam layar"
+  },
+  "color": {
+    "label": "Warna",
+    "custom": "Warna kustom"
+  },
+  "toast": {
+    "region": "Notifikasi"
+  },
+  "error": {
+    "generic": "Terjadi kesalahan. Silakan coba lagi."
+  }
+}

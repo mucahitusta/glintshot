@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "Bediening voor schermopname",
+    "recording": "Opnemen",
+    "paused": "Gepauzeerd",
+    "pause": "Pauzeren",
+    "resume": "Hervatten",
+    "stop": "Stoppen en opslaan",
+    "cancel": "Opname weggooien",
+    "confirmDiscard": "Klik nogmaals om weg te gooien",
+    "saving": "Opslaan…",
+    "startingIn": "Start over {{count}}",
+    "elapsed": "Verstreken tijd {{time}}"
+  },
+  "notify": {
+    "savedTitle": "Opname opgeslagen",
+    "savedBody": "{{name}} staat klaar. Klik om te openen.",
+    "rawBody": "Conversie mislukt, dus de originele opname is bewaard als {{name}}."
+  },
+  "toast": {
+    "saved": "Opname opgeslagen als {{name}}",
+    "savedRaw": "Conversie mislukt. De originele opname is bewaard als {{name}}",
+    "error": "Opnemen mislukt: {{message}}"
+  },
+  "errors": {
+    "crashed": "De recorder is onverwacht gestopt.",
+    "screenAccess": "Toestemming voor schermopname is vereist. Sta Glintshot toe in Systeeminstellingen en probeer het opnieuw.",
+    "noDisplay": "Er is geen scherm beschikbaar om op te nemen.",
+    "notReady": "De recorder is niet op tijd gestart.",
+    "stopTimeout": "De recorder is niet op tijd klaar gekomen.",
+    "noData": "Er is niets opgenomen."
+  }
+}

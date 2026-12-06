@@ -1,0 +1,37 @@
+{
+  "title": "Biblioteka",
+  "search": "Szukaj według nazwy pliku",
+  "tabs": {
+    "all": "Wszystkie",
+    "image": "Zrzuty ekranu",
+    "video": "Nagrania",
+    "label": "Filtruj bibliotekę"
+  },
+  "sort": {
+    "label": "Sortuj",
+    "newest": "Od najnowszych",
+    "oldest": "Od najstarszych",
+    "largest": "Od największych"
+  },
+  "empty": {
+    "title": "Biblioteka jest pusta",
+    "desc": "Tutaj trafiają wykonane zrzuty ekranu i nagrania.",
+    "action": "Przechwyć obszar"
+  },
+  "noResults": {
+    "title": "Brak wyników",
+    "desc": "Spróbuj innego wyszukiwania lub filtra."
+  },
+  "image": "Zrzut ekranu",
+  "video": "Nagranie",
+  "copied": "Skopiowano obraz do schowka",
+  "pathCopied": "Skopiowano ścieżkę do schowka",
+  "deleted": "Usunięto z biblioteki",
+  "delete": {
+    "title": "Usunąć ten element?",
+    "message": "„{{name}}” zostanie usunięty z biblioteki.",
+    "alsoFile": "Usuń także plik z dysku",
+    "confirm": "Usuń"
+  },
+  "actionFailed": "Nie udało się wykonać tej czynności. Plik mógł zostać przeniesiony lub usunięty."
+}

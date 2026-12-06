@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "Drag to select an area. Click to capture the whole screen.",
+    "hintRecord": "Drag to select the area to record. Click to record the whole screen.",
+    "hintWindow": "Choose a window to capture",
+    "hintWindowKeys": "Arrow keys to navigate, Enter to capture, Esc to cancel",
+    "noWindows": "No capturable windows were found.",
+    "untitledWindow": "Untitled window",
+    "selection": "Selected area",
+    "toolbar": "Capture actions",
+    "pickColor": "Color under the cursor",
+    "hintEsc": "Press Esc to cancel"
+  },
+  "actions": {
+    "confirm": "Confirm",
+    "copy": "Copy",
+    "save": "Save",
+    "edit": "Edit",
+    "cancel": "Cancel",
+    "startRecording": "Start recording",
+    "microphone": "Microphone",
+    "systemAudio": "System audio"
+  },
+  "tray": {
+    "captureRegion": "Capture region",
+    "captureRegionEdit": "Capture region and edit",
+    "captureWindow": "Capture window",
+    "captureFullscreen": "Capture full screen",
+    "recordRegion": "Record region",
+    "recordFullscreen": "Record full screen",
+    "stopRecording": "Stop recording",
+    "videoEditor": "Open video editor",
+    "library": "Library",
+    "settings": "Settings",
+    "open": "Open Glintshot",
+    "quit": "Quit Glintshot"
+  },
+  "notify": {
+    "copiedTitle": "Screenshot copied",
+    "copiedBody": "{{width}} × {{height}} px copied to the clipboard.",
+    "copiedSavedBody": "Copied to the clipboard and saved to {{path}}",
+    "pathTitle": "Path copied",
+    "savedTitle": "Saved to disk"
+  },
+  "permission": {
+    "title": "Screen capture is not allowed",
+    "message": "Glintshot cannot capture your screen yet.",
+    "detailMac": "Open System Settings > Privacy & Security > Screen Recording, turn on Glintshot, then restart the app and try again.",
+    "detailOther": "Your system returned an empty image. Check that screen capture is allowed for Glintshot and try again.",
+    "openSettings": "Open System Settings",
+    "close": "Close"
+  },
+  "errors": {
+    "title": "Capture failed",
+    "body": "The capture could not be completed: {{message}}",
+    "saveBody": "The screenshot could not be saved: {{message}}"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "キャプチャ、注釈、録画"
+  },
+  "nav": {
+    "home": "ホーム",
+    "library": "ライブラリ",
+    "videoEditor": "動画エディター",
+    "settings": "設定",
+    "about": "情報",
+    "main": "メインナビゲーション"
+  },
+  "actions": {
+    "copy": "コピー",
+    "copyPath": "パスをコピー",
+    "save": "保存",
+    "saveAs": "名前を付けて保存…",
+    "open": "開く",
+    "edit": "編集",
+    "delete": "削除",
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "reveal": "フォルダーで表示",
+    "reset": "リセット",
+    "apply": "適用",
+    "export": "書き出し",
+    "undo": "元に戻す",
+    "redo": "やり直し",
+    "confirm": "確認",
+    "change": "変更…",
+    "clear": "クリア",
+    "retry": "再試行"
+  },
+  "intents": {
+    "copy": "クリップボードにコピー",
+    "copyPath": "ファイルパスをコピー",
+    "edit": "エディターで開く",
+    "save": "ディスクに保存",
+    "record": "録画"
+  },
+  "modes": {
+    "region": "範囲",
+    "window": "ウィンドウ",
+    "fullscreen": "全画面"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "範囲をキャプチャしてコピー",
+    "captureRegionCopyPath": "範囲をキャプチャしてパスをコピー",
+    "captureRegionEdit": "範囲をキャプチャして編集",
+    "captureRegionSave": "範囲をキャプチャして保存",
+    "captureFullscreen": "全画面をキャプチャ",
+    "captureWindow": "ウィンドウをキャプチャ",
+    "recordRegion": "範囲を録画",
+    "recordFullscreen": "画面を録画",
+    "recordStop": "録画を停止",
+    "openApp": "Glintshot を開く",
+    "registerFailed": "次のグローバルショートカットを登録できませんでした(すでに使用されている可能性があります): {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "範囲をキャプチャ",
+    "recordScreen": "画面を録画"
+  },
+  "color": {
+    "label": "色",
+    "custom": "カスタムカラー"
+  },
+  "toast": {
+    "region": "通知"
+  },
+  "error": {
+    "generic": "問題が発生しました。もう一度お試しください。"
+  }
+}

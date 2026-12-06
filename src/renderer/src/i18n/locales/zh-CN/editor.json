@@ -1,0 +1,101 @@
+{
+  "title": "图片编辑器",
+  "untitled": "未命名",
+  "loading": "正在加载图片…",
+  "tools": {
+    "label": "工具",
+    "select": "选择",
+    "rect": "矩形",
+    "ellipse": "椭圆",
+    "arrow": "箭头",
+    "line": "直线",
+    "pen": "画笔",
+    "highlighter": "荧光笔",
+    "text": "文字",
+    "step": "步骤编号",
+    "blur": "模糊",
+    "pixelate": "马赛克",
+    "spotlight": "聚光灯",
+    "crop": "裁剪"
+  },
+  "zoom": {
+    "label": "缩放",
+    "in": "放大",
+    "out": "缩小",
+    "fit": "适应窗口",
+    "actual": "实际大小（100%）"
+  },
+  "actions": {
+    "undo": "撤销",
+    "redo": "重做",
+    "copy": "复制",
+    "copyTip": "将图片复制到剪贴板",
+    "save": "保存",
+    "saveAs": "另存为…",
+    "export": "导出为",
+    "open": "打开图片…",
+    "delete": "删除",
+    "duplicate": "复制一份",
+    "bringForward": "上移一层",
+    "sendBackward": "下移一层",
+    "bringToFront": "置于顶层",
+    "sendToBack": "置于底层"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "属性",
+    "color": "颜色",
+    "strokeWidth": "线条粗细",
+    "fill": "填充",
+    "fills": { "none": "无", "semi": "半透明", "solid": "实心" },
+    "opacity": "不透明度",
+    "shadow": "阴影",
+    "head": "箭头样式",
+    "heads": { "filled": "实心", "open": "空心", "none": "无" },
+    "fontSize": "字号",
+    "bold": "粗体",
+    "background": "背景框",
+    "strength": "模糊强度",
+    "blockSize": "方块大小",
+    "size": "大小",
+    "dim": "暗化程度",
+    "arrange": "排列",
+    "selected_other": "已选择 {{count}} 项",
+    "defaults": "新建{{tool}}的默认设置",
+    "noOptions": "此工具没有选项。",
+    "selectHint": "在左侧选择工具，或点击标注进行编辑。"
+  },
+  "crop": {
+    "hint": "拖动以选择要保留的区域。按 Enter 应用，按 Esc 取消。",
+    "apply": "应用裁剪",
+    "cancel": "取消",
+    "reset": "移除裁剪",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "输入文字…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "已裁剪",
+    "unsaved": "有未保存的更改"
+  },
+  "empty": {
+    "title": "未打开图片",
+    "description": "打开一张图片进行标注，或先截图再选择“编辑”。",
+    "action": "打开图片…"
+  },
+  "toast": {
+    "copied": "图片已复制到剪贴板",
+    "copyFailed": "无法复制图片",
+    "saved": "已保存到 {{path}}",
+    "saveFailed": "无法保存图片",
+    "openFailed": "无法打开该图片",
+    "loadFailed": "无法加载图片",
+    "exportFailed": "无法渲染图片"
+  }
+}

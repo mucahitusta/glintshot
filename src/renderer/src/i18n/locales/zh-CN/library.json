@@ -1,0 +1,37 @@
+{
+  "title": "图库",
+  "search": "按文件名搜索",
+  "tabs": {
+    "all": "全部",
+    "image": "截图",
+    "video": "录像",
+    "label": "筛选图库"
+  },
+  "sort": {
+    "label": "排序",
+    "newest": "最新优先",
+    "oldest": "最早优先",
+    "largest": "最大优先"
+  },
+  "empty": {
+    "title": "图库为空",
+    "desc": "你的截图和录像会收集在这里。",
+    "action": "截取区域"
+  },
+  "noResults": {
+    "title": "无匹配结果",
+    "desc": "请尝试其他搜索词或筛选条件。"
+  },
+  "image": "截图",
+  "video": "录像",
+  "copied": "图片已复制到剪贴板",
+  "pathCopied": "路径已复制到剪贴板",
+  "deleted": "已从图库中移除",
+  "delete": {
+    "title": "删除此项目？",
+    "message": "“{{name}}”将从图库中移除。",
+    "alsoFile": "同时从磁盘删除文件",
+    "confirm": "删除"
+  },
+  "actionFailed": "操作失败。文件可能已被移动或删除。"
+}

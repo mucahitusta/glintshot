@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "屏幕录制控制",
+    "recording": "正在录制",
+    "paused": "已暂停",
+    "pause": "暂停",
+    "resume": "继续",
+    "stop": "停止并保存",
+    "cancel": "放弃录像",
+    "confirmDiscard": "再次点击以放弃",
+    "saving": "正在保存…",
+    "startingIn": "{{count}} 秒后开始",
+    "elapsed": "已用时 {{time}}"
+  },
+  "notify": {
+    "savedTitle": "录像已保存",
+    "savedBody": "{{name}} 已就绪，点击打开。",
+    "rawBody": "转换失败，已将原始录像保留为 {{name}}。"
+  },
+  "toast": {
+    "saved": "录像已保存为 {{name}}",
+    "savedRaw": "转换失败，已将原始录像保留为 {{name}}",
+    "error": "录制失败：{{message}}"
+  },
+  "errors": {
+    "crashed": "录制器意外停止。",
+    "screenAccess": "需要屏幕录制权限。请在系统设置中允许 Glintshot，然后重试。",
+    "noDisplay": "没有可录制的显示器。",
+    "notReady": "录制器未能及时启动。",
+    "stopTimeout": "录制器未能及时结束。",
+    "noData": "没有录制到任何内容。"
+  }
+}

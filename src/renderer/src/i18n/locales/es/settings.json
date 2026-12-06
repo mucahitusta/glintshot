@@ -1,0 +1,126 @@
+{
+  "title": "Ajustes",
+  "nav": {
+    "general": "General",
+    "capture": "Captura",
+    "recording": "Grabación",
+    "hotkeys": "Atajos",
+    "language": "Idioma",
+    "about": "Acerca de",
+    "label": "Secciones de ajustes"
+  },
+  "general": {
+    "appearance": {
+      "title": "Apariencia",
+      "desc": "Elige el aspecto de Glintshot.",
+      "theme": "Tema",
+      "system": "Sistema",
+      "light": "Claro",
+      "dark": "Oscuro"
+    },
+    "behavior": {
+      "title": "Comportamiento",
+      "desc": "Cómo se inicia Glintshot y cómo te avisa."
+    },
+    "launchAtStartup": "Iniciar con el sistema",
+    "launchAtStartupDesc": "Iniciar Glintshot en segundo plano al iniciar sesión.",
+    "notifications": "Mostrar notificaciones",
+    "notificationsDesc": "Avisar cuando se guarde una captura o grabación.",
+    "sound": "Reproducir sonidos",
+    "soundDesc": "Reproducir un sonido de obturador tras una captura."
+  },
+  "capture": {
+    "saving": {
+      "title": "Guardado",
+      "desc": "Dónde y cómo se almacenan las capturas."
+    },
+    "saveDir": "Carpeta de guardado",
+    "fileName": "Plantilla de nombre de archivo",
+    "fileNameHint": "Haz clic en un elemento para insertarlo.",
+    "preview": "Vista previa",
+    "format": "Formato de imagen",
+    "quality": "Calidad de imagen",
+    "alwaysSave": "Guardar siempre en el disco",
+    "alwaysSaveDesc": "Conservar un archivo aunque solo copies al portapapeles.",
+    "tokens": {
+      "app": "Nombre de la app",
+      "date": "Fecha",
+      "time": "Hora",
+      "yyyy": "Año",
+      "MM": "Mes",
+      "dd": "Día",
+      "HH": "Hora",
+      "mm": "Minuto",
+      "ss": "Segundo",
+      "mode": "Modo de captura",
+      "counter": "Contador"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "Vídeo",
+      "desc": "Calidad y salida de las grabaciones de pantalla."
+    },
+    "audio": {
+      "title": "Audio y cursor",
+      "desc": "Qué se graba junto con la pantalla."
+    },
+    "fps": "Fotogramas por segundo",
+    "fpsValue": "{{n}} fps",
+    "countdown": "Cuenta atrás",
+    "countdownOff": "Desactivada",
+    "countdownSeconds": "{{n}} s",
+    "format": "Formato",
+    "quality": "Calidad",
+    "qualityHigh": "Alta calidad",
+    "qualitySmall": "Archivo pequeño",
+    "gifNote": "Las grabaciones GIF no tienen audio y usan una paleta fija.",
+    "microphone": "Grabar micrófono",
+    "microphoneDesc": "Añade tu voz a la grabación.",
+    "systemAudio": "Grabar audio del sistema",
+    "systemAudioDesc": "Captura el sonido que reproduce tu equipo.",
+    "systemAudioLinux": "En Linux, el audio del sistema puede no estar disponible según tu escritorio y servidor de audio.",
+    "showCursor": "Mostrar el cursor del ratón",
+    "showCursorDesc": "Incluir el puntero en las grabaciones."
+  },
+  "hotkeys": {
+    "title": "Atajos de teclado",
+    "desc": "Los atajos globales funcionan desde cualquier sitio. Haz clic en Cambiar y pulsa la nueva combinación.",
+    "action": "Acción",
+    "shortcut": "Atajo",
+    "recording": "Pulsa un atajo…",
+    "escToCancel": "Esc para cancelar",
+    "disabled": "Desactivado",
+    "resetAll": "Restablecer todo a los valores predeterminados",
+    "resetOne": "Restablecer valor predeterminado",
+    "errors": {
+      "invalid": "Esta combinación no es válida.",
+      "taken": "Ya la usa otra app.",
+      "duplicate": "Ya está asignada a «{{action}}».",
+      "needModifier": "Incluye al menos una tecla modificadora (Ctrl, Alt, Mayús o ⌘)."
+    }
+  },
+  "language": {
+    "title": "Idioma",
+    "desc": "Elige el idioma de la interfaz."
+  },
+  "about": {
+    "title": "Acerca de Glintshot",
+    "desc": "Capturas de pantalla, grabación de pantalla y edición de vídeo de código abierto.",
+    "version": "Versión {{version}}",
+    "license": "Licencia",
+    "licenseValue": "Licencia MIT",
+    "source": "Código fuente",
+    "github": "Ver en GitHub",
+    "platform": "Plataforma",
+    "reset": {
+      "title": "Restablecer todos los ajustes",
+      "desc": "Restaura todos los ajustes, incluidos los atajos, a sus valores predeterminados. Tu biblioteca no se ve afectada.",
+      "button": "Restablecer todos los ajustes",
+      "confirmTitle": "¿Restablecer todos los ajustes?",
+      "confirmMessage": "Todas las preferencias volverán a sus valores predeterminados. Esta acción no se puede deshacer.",
+      "confirm": "Restablecer",
+      "done": "Se restablecieron los ajustes"
+    }
+  }
+}

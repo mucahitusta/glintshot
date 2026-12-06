@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "Arrastra para seleccionar un área. Haz clic para capturar toda la pantalla.",
+    "hintRecord": "Arrastra para seleccionar el área que grabar. Haz clic para grabar toda la pantalla.",
+    "hintWindow": "Elige una ventana para capturar",
+    "hintWindowKeys": "Flechas para moverte, Intro para capturar, Esc para cancelar",
+    "noWindows": "No se encontraron ventanas capturables.",
+    "untitledWindow": "Ventana sin título",
+    "selection": "Área seleccionada",
+    "toolbar": "Acciones de captura",
+    "pickColor": "Color bajo el cursor",
+    "hintEsc": "Pulsa Esc para cancelar"
+  },
+  "actions": {
+    "confirm": "Confirmar",
+    "copy": "Copiar",
+    "save": "Guardar",
+    "edit": "Editar",
+    "cancel": "Cancelar",
+    "startRecording": "Iniciar grabación",
+    "microphone": "Micrófono",
+    "systemAudio": "Audio del sistema"
+  },
+  "tray": {
+    "captureRegion": "Capturar región",
+    "captureRegionEdit": "Capturar región y editar",
+    "captureWindow": "Capturar ventana",
+    "captureFullscreen": "Capturar pantalla completa",
+    "recordRegion": "Grabar región",
+    "recordFullscreen": "Grabar pantalla completa",
+    "stopRecording": "Detener grabación",
+    "videoEditor": "Abrir editor de vídeo",
+    "library": "Biblioteca",
+    "settings": "Ajustes",
+    "open": "Abrir Glintshot",
+    "quit": "Salir de Glintshot"
+  },
+  "notify": {
+    "copiedTitle": "Captura copiada",
+    "copiedBody": "{{width}} × {{height}} px copiados al portapapeles.",
+    "copiedSavedBody": "Copiado al portapapeles y guardado en {{path}}",
+    "pathTitle": "Ruta copiada",
+    "savedTitle": "Guardado en el disco"
+  },
+  "permission": {
+    "title": "La captura de pantalla no está permitida",
+    "message": "Glintshot aún no puede capturar tu pantalla.",
+    "detailMac": "Abre Ajustes del Sistema > Privacidad y seguridad > Grabación de pantalla, activa Glintshot, reinicia la app y vuelve a intentarlo.",
+    "detailOther": "Tu sistema devolvió una imagen vacía. Comprueba que la captura de pantalla esté permitida para Glintshot e inténtalo de nuevo.",
+    "openSettings": "Abrir Ajustes del Sistema",
+    "close": "Cerrar"
+  },
+  "errors": {
+    "title": "Error de captura",
+    "body": "No se pudo completar la captura: {{message}}",
+    "saveBody": "No se pudo guardar la captura de pantalla: {{message}}"
+  }
+}

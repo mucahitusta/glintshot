@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "Capturez, annotez, enregistrez"
+  },
+  "nav": {
+    "home": "Accueil",
+    "library": "Bibliothèque",
+    "videoEditor": "Éditeur vidéo",
+    "settings": "Réglages",
+    "about": "À propos",
+    "main": "Navigation principale"
+  },
+  "actions": {
+    "copy": "Copier",
+    "copyPath": "Copier le chemin",
+    "save": "Enregistrer",
+    "saveAs": "Enregistrer sous…",
+    "open": "Ouvrir",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "reveal": "Afficher dans le dossier",
+    "reset": "Réinitialiser",
+    "apply": "Appliquer",
+    "export": "Exporter",
+    "undo": "Annuler",
+    "redo": "Rétablir",
+    "confirm": "Confirmer",
+    "change": "Modifier…",
+    "clear": "Effacer",
+    "retry": "Réessayer"
+  },
+  "intents": {
+    "copy": "Copier dans le presse-papiers",
+    "copyPath": "Copier le chemin du fichier",
+    "edit": "Ouvrir dans l’éditeur",
+    "save": "Enregistrer sur le disque",
+    "record": "Enregistrer"
+  },
+  "modes": {
+    "region": "Zone",
+    "window": "Fenêtre",
+    "fullscreen": "Plein écran"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Capturer une zone et copier",
+    "captureRegionCopyPath": "Capturer une zone et copier le chemin",
+    "captureRegionEdit": "Capturer une zone et modifier",
+    "captureRegionSave": "Capturer une zone et enregistrer",
+    "captureFullscreen": "Capturer le plein écran",
+    "captureWindow": "Capturer une fenêtre",
+    "recordRegion": "Enregistrer une zone",
+    "recordFullscreen": "Enregistrer l’écran",
+    "recordStop": "Arrêter l’enregistrement",
+    "openApp": "Ouvrir Glintshot",
+    "registerFailed": "Impossible d’enregistrer ces raccourcis globaux (déjà utilisés ?) : {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "Capturer une zone",
+    "recordScreen": "Enregistrer l’écran"
+  },
+  "color": {
+    "label": "Couleur",
+    "custom": "Couleur personnalisée"
+  },
+  "toast": {
+    "region": "Notifications"
+  },
+  "error": {
+    "generic": "Une erreur s’est produite. Veuillez réessayer."
+  }
+}

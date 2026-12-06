@@ -1,0 +1,46 @@
+{
+  "title": "主页",
+  "hero": {
+    "title": "随心截取",
+    "subtitle": "截图、录屏或编辑视频，一个快捷键即可完成。"
+  },
+  "tiles": {
+    "region": {
+      "title": "区域",
+      "desc": "选择屏幕上的任意区域"
+    },
+    "window": {
+      "title": "窗口",
+      "desc": "截取单个应用窗口"
+    },
+    "fullscreen": {
+      "title": "全屏",
+      "desc": "截取整个显示器"
+    },
+    "recordRegion": {
+      "title": "录制区域",
+      "desc": "将所选区域录制为视频"
+    },
+    "recordScreen": {
+      "title": "录制屏幕",
+      "desc": "录制整个显示器"
+    },
+    "videoEditor": {
+      "title": "视频编辑器",
+      "desc": "剪辑、裁剪并导出录像"
+    }
+  },
+  "recent": {
+    "title": "最近",
+    "viewAll": "查看全部",
+    "empty": "尚无截取内容",
+    "emptyDesc": "你的截图和录像将显示在这里。"
+  },
+  "shortcuts": {
+    "title": "快捷键",
+    "desc": "即使 Glintshot 在后台运行，全局快捷键也可使用。",
+    "edit": "编辑快捷键",
+    "unassigned": "未设置"
+  },
+  "startError": "无法开始截取。"
+}

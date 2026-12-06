@@ -1,0 +1,46 @@
+{
+  "title": "Start",
+  "hero": {
+    "title": "Leg alles vast",
+    "subtitle": "Maak een screenshot, neem je scherm op of bewerk een video. Alles is één sneltoets verwijderd."
+  },
+  "tiles": {
+    "region": {
+      "title": "Gebied",
+      "desc": "Selecteer een willekeurig deel van je scherm"
+    },
+    "window": {
+      "title": "Venster",
+      "desc": "Leg één appvenster vast"
+    },
+    "fullscreen": {
+      "title": "Volledig scherm",
+      "desc": "Leg het hele scherm vast"
+    },
+    "recordRegion": {
+      "title": "Gebied opnemen",
+      "desc": "Neem een geselecteerd gebied op als video"
+    },
+    "recordScreen": {
+      "title": "Scherm opnemen",
+      "desc": "Neem het hele scherm op"
+    },
+    "videoEditor": {
+      "title": "Video-editor",
+      "desc": "Opnamen knippen, bijsnijden en exporteren"
+    }
+  },
+  "recent": {
+    "title": "Recent",
+    "viewAll": "Alles tonen",
+    "empty": "Nog niets vastgelegd",
+    "emptyDesc": "Je screenshots en opnamen verschijnen hier."
+  },
+  "shortcuts": {
+    "title": "Sneltoetsen",
+    "desc": "Globale sneltoetsen werken ook als Glintshot op de achtergrond draait.",
+    "edit": "Sneltoetsen bewerken",
+    "unassigned": "Niet ingesteld"
+  },
+  "startError": "Kon het vastleggen niet starten."
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Home",
+  "hero": {
+    "title": "Cattura qualsiasi cosa",
+    "subtitle": "Fai uno screenshot, registra lo schermo o modifica un video. Tutto a una scorciatoia di distanza."
+  },
+  "tiles": {
+    "region": {
+      "title": "Area",
+      "desc": "Seleziona qualsiasi area dello schermo"
+    },
+    "window": {
+      "title": "Finestra",
+      "desc": "Cattura una singola finestra"
+    },
+    "fullscreen": {
+      "title": "Schermo intero",
+      "desc": "Cattura l’intero display"
+    },
+    "recordRegion": {
+      "title": "Registra area",
+      "desc": "Registra in video un’area selezionata"
+    },
+    "recordScreen": {
+      "title": "Registra schermo",
+      "desc": "Registra l’intero display"
+    },
+    "videoEditor": {
+      "title": "Editor video",
+      "desc": "Taglia, ritaglia ed esporta le registrazioni"
+    }
+  },
+  "recent": {
+    "title": "Recenti",
+    "viewAll": "Mostra tutto",
+    "empty": "Ancora nessuna cattura",
+    "emptyDesc": "Qui compariranno i tuoi screenshot e le tue registrazioni."
+  },
+  "shortcuts": {
+    "title": "Scorciatoie",
+    "desc": "Le scorciatoie globali funzionano anche quando Glintshot è in background.",
+    "edit": "Modifica scorciatoie",
+    "unassigned": "Non impostata"
+  },
+  "startError": "Impossibile avviare la cattura."
+}

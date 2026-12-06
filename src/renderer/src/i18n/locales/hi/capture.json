@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "क्षेत्र चुनने के लिए खींचें। पूरी स्क्रीन कैप्चर करने के लिए क्लिक करें।",
+    "hintRecord": "रिकॉर्ड करने का क्षेत्र चुनने के लिए खींचें। पूरी स्क्रीन रिकॉर्ड करने के लिए क्लिक करें।",
+    "hintWindow": "कैप्चर करने के लिए कोई विंडो चुनें",
+    "hintWindowKeys": "नेविगेट करने के लिए ऐरो कुंजियाँ, कैप्चर के लिए Enter, रद्द करने के लिए Esc",
+    "noWindows": "कैप्चर की जा सकने वाली कोई विंडो नहीं मिली।",
+    "untitledWindow": "बिना शीर्षक की विंडो",
+    "selection": "चुना हुआ क्षेत्र",
+    "toolbar": "कैप्चर की कार्रवाइयाँ",
+    "pickColor": "कर्सर के नीचे का रंग",
+    "hintEsc": "रद्द करने के लिए Esc दबाएँ"
+  },
+  "actions": {
+    "confirm": "पुष्टि करें",
+    "copy": "कॉपी करें",
+    "save": "सेव करें",
+    "edit": "संपादित करें",
+    "cancel": "रद्द करें",
+    "startRecording": "रिकॉर्डिंग शुरू करें",
+    "microphone": "माइक्रोफ़ोन",
+    "systemAudio": "सिस्टम ऑडियो"
+  },
+  "tray": {
+    "captureRegion": "क्षेत्र कैप्चर करें",
+    "captureRegionEdit": "क्षेत्र कैप्चर करके संपादित करें",
+    "captureWindow": "विंडो कैप्चर करें",
+    "captureFullscreen": "फ़ुलस्क्रीन कैप्चर करें",
+    "recordRegion": "क्षेत्र रिकॉर्ड करें",
+    "recordFullscreen": "फ़ुलस्क्रीन रिकॉर्ड करें",
+    "stopRecording": "रिकॉर्डिंग रोकें",
+    "videoEditor": "वीडियो एडिटर खोलें",
+    "library": "लाइब्रेरी",
+    "settings": "सेटिंग",
+    "open": "Glintshot खोलें",
+    "quit": "Glintshot बंद करें"
+  },
+  "notify": {
+    "copiedTitle": "स्क्रीनशॉट कॉपी हो गया",
+    "copiedBody": "{{width}} × {{height}} px क्लिपबोर्ड पर कॉपी हो गया।",
+    "copiedSavedBody": "क्लिपबोर्ड पर कॉपी हुआ और {{path}} में सेव हो गया",
+    "pathTitle": "पाथ कॉपी हो गया",
+    "savedTitle": "डिस्क में सेव हो गया"
+  },
+  "permission": {
+    "title": "स्क्रीन कैप्चर की अनुमति नहीं है",
+    "message": "Glintshot अभी आपकी स्क्रीन कैप्चर नहीं कर सकता।",
+    "detailMac": "System Settings > Privacy & Security > Screen Recording खोलें, Glintshot चालू करें, फिर ऐप को रीस्टार्ट करके दोबारा कोशिश करें।",
+    "detailOther": "आपके सिस्टम ने खाली इमेज लौटाई। जाँचें कि Glintshot के लिए स्क्रीन कैप्चर की अनुमति है, फिर दोबारा कोशिश करें।",
+    "openSettings": "सिस्टम सेटिंग खोलें",
+    "close": "बंद करें"
+  },
+  "errors": {
+    "title": "कैप्चर विफल रहा",
+    "body": "कैप्चर पूरा नहीं हो सका: {{message}}",
+    "saveBody": "स्क्रीनशॉट सेव नहीं हो सका: {{message}}"
+  }
+}

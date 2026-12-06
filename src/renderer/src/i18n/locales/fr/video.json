@@ -1,0 +1,117 @@
+{
+  "loading": "Chargement de la vidéo…",
+  "empty": {
+    "title": "Ouvrez une vidéo pour commencer le montage",
+    "description": "Déposez un fichier vidéo ici ou choisissez-en un sur votre ordinateur. Découpez, accélérez, zoomez, floutez et ajoutez du texte.",
+    "open": "Ouvrir une vidéo…"
+  },
+  "errors": {
+    "load": "Impossible de charger la vidéo.",
+    "open": "Impossible d’ouvrir ce fichier."
+  },
+  "actions": {
+    "undo": "Annuler",
+    "redo": "Rétablir",
+    "export": "Exporter"
+  },
+  "viewer": {
+    "editingView": "Vue de montage (aperçu du zoom désactivé)"
+  },
+  "controls": {
+    "start": "Aller au début",
+    "prevFrame": "Image précédente",
+    "play": "Lecture",
+    "pause": "Pause",
+    "nextFrame": "Image suivante",
+    "end": "Aller à la fin",
+    "loop": "Boucle",
+    "mute": "Couper le son",
+    "unmute": "Réactiver le son"
+  },
+  "timeline": {
+    "toolbar": "Outils de la timeline",
+    "zoom": "Zoom",
+    "fit": "Ajuster la timeline à la fenêtre"
+  },
+  "tools": {
+    "split": "Diviser à la tête de lecture",
+    "delete": "Supprimer",
+    "zoom": "Ajouter un zoom",
+    "blur": "Ajouter un flou",
+    "pixelate": "Ajouter une pixellisation",
+    "text": "Ajouter du texte"
+  },
+  "tracks": {
+    "video": "Vidéo",
+    "zoom": "Zoom",
+    "blur": "Flou",
+    "text": "Texte",
+    "blurLabel": "Flou",
+    "pixelateLabel": "Pixellisation",
+    "textLabel": "Texte"
+  },
+  "toast": {
+    "cannotSplit": "Placez la tête de lecture dans un clip, à au moins 0,1 s de ses bords, pour le diviser.",
+    "cannotDeleteLast": "Une vidéo doit contenir au moins un clip : le dernier ne peut pas être supprimé."
+  },
+  "defaults": {
+    "text": "Votre texte"
+  },
+  "inspector": {
+    "title": "Inspecteur",
+    "nothingSelected": "Sélectionnez un clip ou un effet sur la timeline pour modifier ses propriétés.",
+    "segment": "Clip",
+    "speed": "Vitesse",
+    "sourceIn": "Entrée (source, s)",
+    "sourceOut": "Sortie (source, s)",
+    "segmentLength": "Durée sur la timeline : {{time}}",
+    "blur": "Flou",
+    "pixelate": "Pixellisation",
+    "kind": "Type",
+    "kindBlur": "Flou",
+    "kindPixelate": "Pixellisation",
+    "strength": "Intensité",
+    "zoom": "Zoom",
+    "zoomLevel": "Niveau de zoom : {{level}}×. Redimensionnez le cadre dans l’aperçu pour le modifier.",
+    "ease": "Entrée / sortie progressive",
+    "text": "Texte",
+    "content": "Contenu",
+    "fontSize": "Taille de police",
+    "color": "Couleur du texte",
+    "background": "Cadre d’arrière-plan",
+    "backgroundColor": "Couleur d’arrière-plan",
+    "start": "Début (s)",
+    "end": "Fin (s)",
+    "inCut": "Cet effet se trouve entièrement dans une partie supprimée de la vidéo.",
+    "timesHint": "Les durées suivent la timeline de sortie.",
+    "project": "Projet",
+    "fadeIn": "Fondu en entrée",
+    "fadeOut": "Fondu en sortie",
+    "muteAudio": "Couper le son",
+    "info": "Source : {{w}}×{{h}} à {{fps}} fps"
+  },
+  "export": {
+    "title": "Exporter la vidéo",
+    "format": "Format",
+    "resolution": "Résolution",
+    "fps": "Fréquence d’images",
+    "quality": "Qualité",
+    "qualityHigh": "Élevée",
+    "qualitySmall": "Fichier léger",
+    "source": "Source ({{value}})",
+    "summary": "Durée de sortie : {{seconds}} s",
+    "start": "Exporter…",
+    "cancel": "Annuler l’exportation",
+    "close": "Fermer",
+    "done": "Terminé",
+    "reveal": "Afficher dans le dossier",
+    "openFile": "Ouvrir",
+    "progress": "Progression de l’exportation",
+    "eta": "Environ {{time}} restantes",
+    "preparing": "Préparation…",
+    "complete": "Exportation terminée",
+    "failed": "Échec de l’exportation : {{message}}",
+    "notInLibrary": "Le fichier exporté est introuvable dans votre bibliothèque.",
+    "openFailed": "Impossible d’ouvrir le fichier exporté."
+  }
+}

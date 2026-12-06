@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "Screen recording controls",
+    "recording": "Recording",
+    "paused": "Paused",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stop": "Stop and save",
+    "cancel": "Discard recording",
+    "confirmDiscard": "Click again to discard",
+    "saving": "Saving…",
+    "startingIn": "Starting in {{count}}",
+    "elapsed": "Elapsed time {{time}}"
+  },
+  "notify": {
+    "savedTitle": "Recording saved",
+    "savedBody": "{{name}} is ready. Click to open it.",
+    "rawBody": "Conversion failed, so the original recording was kept as {{name}}."
+  },
+  "toast": {
+    "saved": "Recording saved as {{name}}",
+    "savedRaw": "Conversion failed. The original recording was kept as {{name}}",
+    "error": "Recording failed: {{message}}"
+  },
+  "errors": {
+    "crashed": "The recorder stopped unexpectedly.",
+    "screenAccess": "Screen recording permission is required. Allow Glintshot in System Settings, then try again.",
+    "noDisplay": "No display is available to record.",
+    "notReady": "The recorder did not start in time.",
+    "stopTimeout": "The recorder did not finish in time.",
+    "noData": "Nothing was recorded."
+  }
+}

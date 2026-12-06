@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "Steuerung der Bildschirmaufzeichnung",
+    "recording": "Aufzeichnung läuft",
+    "paused": "Pausiert",
+    "pause": "Pausieren",
+    "resume": "Fortsetzen",
+    "stop": "Beenden und speichern",
+    "cancel": "Aufzeichnung verwerfen",
+    "confirmDiscard": "Erneut klicken zum Verwerfen",
+    "saving": "Wird gespeichert…",
+    "startingIn": "Start in {{count}}",
+    "elapsed": "Verstrichene Zeit {{time}}"
+  },
+  "notify": {
+    "savedTitle": "Aufzeichnung gespeichert",
+    "savedBody": "{{name}} ist fertig. Zum Öffnen klicken.",
+    "rawBody": "Die Konvertierung ist fehlgeschlagen, daher wurde die Originalaufzeichnung als {{name}} behalten."
+  },
+  "toast": {
+    "saved": "Aufzeichnung als {{name}} gespeichert",
+    "savedRaw": "Konvertierung fehlgeschlagen. Die Originalaufzeichnung wurde als {{name}} behalten",
+    "error": "Aufzeichnung fehlgeschlagen: {{message}}"
+  },
+  "errors": {
+    "crashed": "Der Rekorder wurde unerwartet beendet.",
+    "screenAccess": "Die Berechtigung zur Bildschirmaufzeichnung ist erforderlich. Erlaube Glintshot in den Systemeinstellungen und versuche es erneut.",
+    "noDisplay": "Kein Bildschirm zum Aufzeichnen verfügbar.",
+    "notReady": "Der Rekorder wurde nicht rechtzeitig gestartet.",
+    "stopTimeout": "Der Rekorder wurde nicht rechtzeitig beendet.",
+    "noData": "Es wurde nichts aufgezeichnet."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Biblioteca",
+  "search": "Pesquisar por nome de arquivo",
+  "tabs": {
+    "all": "Tudo",
+    "image": "Prints",
+    "video": "Gravações",
+    "label": "Filtrar biblioteca"
+  },
+  "sort": {
+    "label": "Ordenar",
+    "newest": "Mais recentes primeiro",
+    "oldest": "Mais antigos primeiro",
+    "largest": "Maiores primeiro"
+  },
+  "empty": {
+    "title": "Sua biblioteca está vazia",
+    "desc": "Os prints e gravações que você fizer ficam reunidos aqui.",
+    "action": "Capturar uma região"
+  },
+  "noResults": {
+    "title": "Nenhum resultado",
+    "desc": "Tente outra pesquisa ou outro filtro."
+  },
+  "image": "Print",
+  "video": "Gravação",
+  "copied": "Imagem copiada para a área de transferência",
+  "pathCopied": "Caminho copiado para a área de transferência",
+  "deleted": "Removido da biblioteca",
+  "delete": {
+    "title": "Excluir este item?",
+    "message": "“{{name}}” será removido da sua biblioteca.",
+    "alsoFile": "Excluir também o arquivo do disco",
+    "confirm": "Excluir"
+  },
+  "actionFailed": "A ação falhou. O arquivo pode ter sido movido ou excluído."
+}

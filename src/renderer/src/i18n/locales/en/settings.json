@@ -1,0 +1,79 @@
+{
+  "title": "Settings",
+  "nav": { "general": "General", "capture": "Capture", "recording": "Recording", "hotkeys": "Hotkeys", "language": "Language", "about": "About", "label": "Settings sections" },
+  "general": {
+    "appearance": { "title": "Appearance", "desc": "Choose how Glintshot looks.", "theme": "Theme", "system": "System", "light": "Light", "dark": "Dark" },
+    "behavior": { "title": "Behavior", "desc": "How Glintshot starts and lets you know things." },
+    "launchAtStartup": "Launch at startup",
+    "launchAtStartupDesc": "Start Glintshot in the background when you sign in.",
+    "notifications": "Show notifications",
+    "notificationsDesc": "Notify when a capture or recording is saved.",
+    "sound": "Play sounds",
+    "soundDesc": "Play a shutter sound after a capture."
+  },
+  "capture": {
+    "saving": { "title": "Saving", "desc": "Where and how screenshots are stored." },
+    "saveDir": "Save folder",
+    "fileName": "File name template",
+    "fileNameHint": "Click a token to insert it.",
+    "preview": "Preview",
+    "format": "Image format",
+    "quality": "Image quality",
+    "alwaysSave": "Always save to disk",
+    "alwaysSaveDesc": "Keep a file copy even when you only copy to the clipboard.",
+    "tokens": {
+      "app": "App name", "date": "Date", "time": "Time", "yyyy": "Year", "MM": "Month", "dd": "Day",
+      "HH": "Hour", "mm": "Minute", "ss": "Second", "mode": "Capture mode", "counter": "Counter"
+    }
+  },
+  "recording": {
+    "video": { "title": "Video", "desc": "Quality and output of screen recordings." },
+    "audio": { "title": "Audio and cursor", "desc": "What gets recorded along with the screen." },
+    "fps": "Frame rate",
+    "fpsValue": "{{n}} fps",
+    "countdown": "Countdown",
+    "countdownOff": "Off",
+    "countdownSeconds": "{{n}} s",
+    "format": "Format",
+    "quality": "Quality",
+    "qualityHigh": "High quality",
+    "qualitySmall": "Small file",
+    "gifNote": "GIF recordings have no audio and a fixed palette.",
+    "microphone": "Record microphone",
+    "microphoneDesc": "Add your voice to the recording.",
+    "systemAudio": "Record system audio",
+    "systemAudioDesc": "Capture sound played by your computer.",
+    "systemAudioLinux": "On Linux, system audio may be unavailable depending on your desktop and audio server.",
+    "showCursor": "Show mouse cursor",
+    "showCursorDesc": "Include the pointer in recordings."
+  },
+  "hotkeys": {
+    "title": "Keyboard shortcuts",
+    "desc": "Global shortcuts work from anywhere. Click Change, then press the new combination.",
+    "action": "Action",
+    "shortcut": "Shortcut",
+    "recording": "Press a shortcut…",
+    "escToCancel": "Esc to cancel",
+    "disabled": "Disabled",
+    "resetAll": "Reset all to defaults",
+    "resetOne": "Reset to default",
+    "errors": {
+      "invalid": "This combination is not valid.",
+      "taken": "Already used by another app.",
+      "duplicate": "Already assigned to “{{action}}”.",
+      "needModifier": "Include at least one modifier key (Ctrl, Alt, Shift or ⌘)."
+    }
+  },
+  "language": { "title": "Language", "desc": "Choose the language of the interface." },
+  "about": {
+    "title": "About Glintshot",
+    "desc": "Open-source screenshots, screen recording and video editing.",
+    "version": "Version {{version}}",
+    "license": "License",
+    "licenseValue": "MIT License",
+    "source": "Source code",
+    "github": "View on GitHub",
+    "platform": "Platform",
+    "reset": { "title": "Reset all settings", "desc": "Restore every setting, including hotkeys, to its default value. Your library is not affected.", "button": "Reset all settings", "confirmTitle": "Reset all settings?", "confirmMessage": "All preferences will return to their defaults. This cannot be undone.", "confirm": "Reset", "done": "Settings were reset" }
+  }
+}

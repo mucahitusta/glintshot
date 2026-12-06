@@ -1,0 +1,102 @@
+{
+  "title": "Editor di immagini",
+  "untitled": "Senza titolo",
+  "loading": "Caricamento dell’immagine…",
+  "tools": {
+    "label": "Strumenti",
+    "select": "Seleziona",
+    "rect": "Rettangolo",
+    "ellipse": "Ellisse",
+    "arrow": "Freccia",
+    "line": "Linea",
+    "pen": "Penna",
+    "highlighter": "Evidenziatore",
+    "text": "Testo",
+    "step": "Numero del passaggio",
+    "blur": "Sfocatura",
+    "pixelate": "Pixelizza",
+    "spotlight": "Riflettore",
+    "crop": "Ritaglia"
+  },
+  "zoom": {
+    "label": "Zoom",
+    "in": "Ingrandisci",
+    "out": "Riduci",
+    "fit": "Adatta alla finestra",
+    "actual": "Dimensione reale (100%)"
+  },
+  "actions": {
+    "undo": "Annulla",
+    "redo": "Ripeti",
+    "copy": "Copia",
+    "copyTip": "Copia l’immagine negli appunti",
+    "save": "Salva",
+    "saveAs": "Salva con nome…",
+    "export": "Esporta come",
+    "open": "Apri immagine…",
+    "delete": "Elimina",
+    "duplicate": "Duplica",
+    "bringForward": "Porta avanti",
+    "sendBackward": "Porta indietro",
+    "bringToFront": "Porta in primo piano",
+    "sendToBack": "Porta in secondo piano"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "Proprietà",
+    "color": "Colore",
+    "strokeWidth": "Spessore del tratto",
+    "fill": "Riempimento",
+    "fills": { "none": "Nessuno", "semi": "Leggero", "solid": "Pieno" },
+    "opacity": "Opacità",
+    "shadow": "Ombra",
+    "head": "Punta della freccia",
+    "heads": { "filled": "Piena", "open": "Aperta", "none": "Nessuna" },
+    "fontSize": "Dimensione carattere",
+    "bold": "Grassetto",
+    "background": "Riquadro di sfondo",
+    "strength": "Intensità della sfocatura",
+    "blockSize": "Dimensione dei blocchi",
+    "size": "Dimensione",
+    "dim": "Oscuramento",
+    "arrange": "Disponi",
+    "selected_one": "{{count}} elemento selezionato",
+    "selected_other": "{{count}} elementi selezionati",
+    "defaults": "Predefiniti per i nuovi oggetti ({{tool}})",
+    "noOptions": "Questo strumento non ha opzioni.",
+    "selectHint": "Scegli uno strumento a sinistra, oppure fai clic su un’annotazione per modificarla."
+  },
+  "crop": {
+    "hint": "Trascina per scegliere l’area da mantenere. Premi Invio per applicare o Esc per annullare.",
+    "apply": "Applica ritaglio",
+    "cancel": "Annulla",
+    "reset": "Rimuovi ritaglio",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "Scrivi del testo…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "ritagliata",
+    "unsaved": "Modifiche non salvate"
+  },
+  "empty": {
+    "title": "Nessuna immagine aperta",
+    "description": "Apri un’immagine per annotarla, oppure acquisisci uno screenshot e scegli Modifica.",
+    "action": "Apri immagine…"
+  },
+  "toast": {
+    "copied": "Immagine copiata negli appunti",
+    "copyFailed": "Impossibile copiare l’immagine",
+    "saved": "Salvata in {{path}}",
+    "saveFailed": "Impossibile salvare l’immagine",
+    "openFailed": "Impossibile aprire questa immagine",
+    "loadFailed": "Impossibile caricare l’immagine",
+    "exportFailed": "Impossibile generare l’immagine"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "اسحب لتحديد منطقة. انقر لالتقاط الشاشة بالكامل.",
+    "hintRecord": "اسحب لتحديد المنطقة المراد تسجيلها. انقر لتسجيل الشاشة بالكامل.",
+    "hintWindow": "اختر نافذة لالتقاطها",
+    "hintWindowKeys": "مفاتيح الأسهم للتنقل، Enter للالتقاط، Esc للإلغاء",
+    "noWindows": "لم يتم العثور على نوافذ يمكن التقاطها.",
+    "untitledWindow": "نافذة بلا عنوان",
+    "selection": "المنطقة المحددة",
+    "toolbar": "إجراءات الالتقاط",
+    "pickColor": "اللون تحت المؤشر",
+    "hintEsc": "اضغط Esc للإلغاء"
+  },
+  "actions": {
+    "confirm": "تأكيد",
+    "copy": "نسخ",
+    "save": "حفظ",
+    "edit": "تحرير",
+    "cancel": "إلغاء",
+    "startRecording": "بدء التسجيل",
+    "microphone": "الميكروفون",
+    "systemAudio": "صوت النظام"
+  },
+  "tray": {
+    "captureRegion": "التقاط منطقة",
+    "captureRegionEdit": "التقاط منطقة وتحريرها",
+    "captureWindow": "التقاط نافذة",
+    "captureFullscreen": "التقاط ملء الشاشة",
+    "recordRegion": "تسجيل منطقة",
+    "recordFullscreen": "تسجيل ملء الشاشة",
+    "stopRecording": "إيقاف التسجيل",
+    "videoEditor": "فتح محرّر الفيديو",
+    "library": "المكتبة",
+    "settings": "الإعدادات",
+    "open": "فتح Glintshot",
+    "quit": "إنهاء Glintshot"
+  },
+  "notify": {
+    "copiedTitle": "تم نسخ لقطة الشاشة",
+    "copiedBody": "تم نسخ {{width}} × {{height}} بكسل إلى الحافظة.",
+    "copiedSavedBody": "تم النسخ إلى الحافظة والحفظ في {{path}}",
+    "pathTitle": "تم نسخ المسار",
+    "savedTitle": "تم الحفظ على القرص"
+  },
+  "permission": {
+    "title": "التقاط الشاشة غير مسموح",
+    "message": "لا يستطيع Glintshot التقاط شاشتك بعد.",
+    "detailMac": "افتح إعدادات النظام > الخصوصية والأمان > تسجيل الشاشة، وفعّل Glintshot، ثم أعد تشغيل التطبيق وحاول مرة أخرى.",
+    "detailOther": "أعاد نظامك صورة فارغة. تأكد من السماح لـ Glintshot بالتقاط الشاشة ثم حاول مرة أخرى.",
+    "openSettings": "فتح إعدادات النظام",
+    "close": "إغلاق"
+  },
+  "errors": {
+    "title": "فشل الالتقاط",
+    "body": "تعذّر إكمال الالتقاط: {{message}}",
+    "saveBody": "تعذّر حفظ لقطة الشاشة: {{message}}"
+  }
+}

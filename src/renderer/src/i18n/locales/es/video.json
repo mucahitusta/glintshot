@@ -1,0 +1,117 @@
+{
+  "loading": "Cargando vídeo…",
+  "empty": {
+    "title": "Abre un vídeo para empezar a editar",
+    "description": "Suelta aquí un archivo de vídeo o elige uno de tu ordenador. Recorta, acelera, haz zoom, desenfoca y añade texto.",
+    "open": "Abrir vídeo…"
+  },
+  "errors": {
+    "load": "No se pudo cargar el vídeo.",
+    "open": "No se pudo abrir ese archivo."
+  },
+  "actions": {
+    "undo": "Deshacer",
+    "redo": "Rehacer",
+    "export": "Exportar"
+  },
+  "viewer": {
+    "editingView": "Vista de edición (vista previa del zoom desactivada)"
+  },
+  "controls": {
+    "start": "Ir al inicio",
+    "prevFrame": "Fotograma anterior",
+    "play": "Reproducir",
+    "pause": "Pausa",
+    "nextFrame": "Fotograma siguiente",
+    "end": "Ir al final",
+    "loop": "Bucle",
+    "mute": "Silenciar audio",
+    "unmute": "Activar audio"
+  },
+  "timeline": {
+    "toolbar": "Herramientas de la línea de tiempo",
+    "zoom": "Zoom",
+    "fit": "Ajustar la línea de tiempo a la ventana"
+  },
+  "tools": {
+    "split": "Dividir en el cabezal",
+    "delete": "Eliminar",
+    "zoom": "Añadir zoom",
+    "blur": "Añadir desenfoque",
+    "pixelate": "Añadir pixelado",
+    "text": "Añadir texto"
+  },
+  "tracks": {
+    "video": "Vídeo",
+    "zoom": "Zoom",
+    "blur": "Desenfoque",
+    "text": "Texto",
+    "blurLabel": "Desenfoque",
+    "pixelateLabel": "Pixelado",
+    "textLabel": "Texto"
+  },
+  "toast": {
+    "cannotSplit": "Coloca el cabezal dentro de un clip, a al menos 0,1 s de sus bordes, para dividirlo.",
+    "cannotDeleteLast": "Un vídeo necesita al menos un clip, por lo que no se puede eliminar el último."
+  },
+  "defaults": {
+    "text": "Tu texto"
+  },
+  "inspector": {
+    "title": "Inspector",
+    "nothingSelected": "Selecciona un clip o efecto en la línea de tiempo para editar sus propiedades.",
+    "segment": "Clip",
+    "speed": "Velocidad",
+    "sourceIn": "Entrada (origen, s)",
+    "sourceOut": "Salida (origen, s)",
+    "segmentLength": "Duración en la línea de tiempo: {{time}}",
+    "blur": "Desenfoque",
+    "pixelate": "Pixelado",
+    "kind": "Tipo",
+    "kindBlur": "Desenfoque",
+    "kindPixelate": "Pixelado",
+    "strength": "Intensidad",
+    "zoom": "Zoom",
+    "zoomLevel": "Nivel de zoom: {{level}}×. Cambia el tamaño del recuadro en la vista previa para modificarlo.",
+    "ease": "Suavizar entrada / salida",
+    "text": "Texto",
+    "content": "Contenido",
+    "fontSize": "Tamaño de fuente",
+    "color": "Color del texto",
+    "background": "Recuadro de fondo",
+    "backgroundColor": "Color de fondo",
+    "start": "Inicio (s)",
+    "end": "Fin (s)",
+    "inCut": "Este efecto está por completo en una parte eliminada del vídeo.",
+    "timesHint": "Los tiempos siguen la línea de tiempo de salida.",
+    "project": "Proyecto",
+    "fadeIn": "Fundido de entrada",
+    "fadeOut": "Fundido de salida",
+    "muteAudio": "Silenciar audio",
+    "info": "Origen: {{w}}×{{h}} a {{fps}} fps"
+  },
+  "export": {
+    "title": "Exportar vídeo",
+    "format": "Formato",
+    "resolution": "Resolución",
+    "fps": "Velocidad de fotogramas",
+    "quality": "Calidad",
+    "qualityHigh": "Alta",
+    "qualitySmall": "Archivo pequeño",
+    "source": "Origen ({{value}})",
+    "summary": "Duración de salida: {{seconds}} s",
+    "start": "Exportar…",
+    "cancel": "Cancelar exportación",
+    "close": "Cerrar",
+    "done": "Hecho",
+    "reveal": "Mostrar en la carpeta",
+    "openFile": "Abrir",
+    "progress": "Progreso de la exportación",
+    "eta": "Quedan unos {{time}}",
+    "preparing": "Preparando…",
+    "complete": "Exportación completada",
+    "failed": "Error al exportar: {{message}}",
+    "notInLibrary": "No se encontró el archivo exportado en tu biblioteca.",
+    "openFailed": "No se pudo abrir el archivo exportado."
+  }
+}

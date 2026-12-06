@@ -1,0 +1,126 @@
+{
+  "title": "Instellingen",
+  "nav": {
+    "general": "Algemeen",
+    "capture": "Vastleggen",
+    "recording": "Opnemen",
+    "hotkeys": "Sneltoetsen",
+    "language": "Taal",
+    "about": "Over",
+    "label": "Instellingensecties"
+  },
+  "general": {
+    "appearance": {
+      "title": "Weergave",
+      "desc": "Kies hoe Glintshot eruitziet.",
+      "theme": "Thema",
+      "system": "Systeem",
+      "light": "Licht",
+      "dark": "Donker"
+    },
+    "behavior": {
+      "title": "Gedrag",
+      "desc": "Hoe Glintshot start en je op de hoogte houdt."
+    },
+    "launchAtStartup": "Starten bij opstarten",
+    "launchAtStartupDesc": "Start Glintshot op de achtergrond zodra je inlogt.",
+    "notifications": "Meldingen tonen",
+    "notificationsDesc": "Een melding geven wanneer een opname of screenshot is opgeslagen.",
+    "sound": "Geluiden afspelen",
+    "soundDesc": "Speel een sluitergeluid af na het vastleggen."
+  },
+  "capture": {
+    "saving": {
+      "title": "Opslaan",
+      "desc": "Waar en hoe screenshots worden opgeslagen."
+    },
+    "saveDir": "Opslagmap",
+    "fileName": "Sjabloon voor bestandsnaam",
+    "fileNameHint": "Klik op een token om het in te voegen.",
+    "preview": "Voorbeeld",
+    "format": "Afbeeldingsindeling",
+    "quality": "Afbeeldingskwaliteit",
+    "alwaysSave": "Altijd op schijf opslaan",
+    "alwaysSaveDesc": "Bewaar een bestandskopie, ook als je alleen naar het klembord kopieert.",
+    "tokens": {
+      "app": "Appnaam",
+      "date": "Datum",
+      "time": "Tijd",
+      "yyyy": "Jaar",
+      "MM": "Maand",
+      "dd": "Dag",
+      "HH": "Uur",
+      "mm": "Minuut",
+      "ss": "Seconde",
+      "mode": "Opnamemodus",
+      "counter": "Teller"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "Video",
+      "desc": "Kwaliteit en uitvoer van schermopnamen."
+    },
+    "audio": {
+      "title": "Audio en cursor",
+      "desc": "Wat er samen met het scherm wordt opgenomen."
+    },
+    "fps": "Framesnelheid",
+    "fpsValue": "{{n}} fps",
+    "countdown": "Aftellen",
+    "countdownOff": "Uit",
+    "countdownSeconds": "{{n}} s",
+    "format": "Indeling",
+    "quality": "Kwaliteit",
+    "qualityHigh": "Hoge kwaliteit",
+    "qualitySmall": "Klein bestand",
+    "gifNote": "GIF-opnamen hebben geen audio en een vast kleurenpalet.",
+    "microphone": "Microfoon opnemen",
+    "microphoneDesc": "Voeg je stem toe aan de opname.",
+    "systemAudio": "Systeemaudio opnemen",
+    "systemAudioDesc": "Neem geluid op dat door je computer wordt afgespeeld.",
+    "systemAudioLinux": "Op Linux is systeemaudio mogelijk niet beschikbaar, afhankelijk van je desktopomgeving en audioserver.",
+    "showCursor": "Muisaanwijzer tonen",
+    "showCursorDesc": "Neem de aanwijzer op in opnamen."
+  },
+  "hotkeys": {
+    "title": "Sneltoetsen",
+    "desc": "Globale sneltoetsen werken overal. Klik op Wijzigen en druk dan op de nieuwe combinatie.",
+    "action": "Actie",
+    "shortcut": "Sneltoets",
+    "recording": "Druk op een sneltoets…",
+    "escToCancel": "Esc om te annuleren",
+    "disabled": "Uitgeschakeld",
+    "resetAll": "Alles terugzetten naar standaard",
+    "resetOne": "Terugzetten naar standaard",
+    "errors": {
+      "invalid": "Deze combinatie is ongeldig.",
+      "taken": "Al in gebruik door een andere app.",
+      "duplicate": "Al toegewezen aan “{{action}}”.",
+      "needModifier": "Gebruik minstens één aanvullende toets (Ctrl, Alt, Shift of ⌘)."
+    }
+  },
+  "language": {
+    "title": "Taal",
+    "desc": "Kies de taal van de interface."
+  },
+  "about": {
+    "title": "Over Glintshot",
+    "desc": "Open-source screenshots, schermopnamen en videobewerking.",
+    "version": "Versie {{version}}",
+    "license": "Licentie",
+    "licenseValue": "MIT-licentie",
+    "source": "Broncode",
+    "github": "Bekijken op GitHub",
+    "platform": "Platform",
+    "reset": {
+      "title": "Alle instellingen resetten",
+      "desc": "Zet alle instellingen, inclusief sneltoetsen, terug naar de standaardwaarden. Je bibliotheek blijft ongewijzigd.",
+      "button": "Alle instellingen resetten",
+      "confirmTitle": "Alle instellingen resetten?",
+      "confirmMessage": "Alle voorkeuren worden teruggezet naar de standaardwaarden. Dit kan niet ongedaan worden gemaakt.",
+      "confirm": "Resetten",
+      "done": "Instellingen zijn gereset"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "title": "Image editor",
+  "untitled": "Untitled",
+  "loading": "Loading image…",
+  "tools": {
+    "label": "Tools",
+    "select": "Select",
+    "rect": "Rectangle",
+    "ellipse": "Ellipse",
+    "arrow": "Arrow",
+    "line": "Line",
+    "pen": "Pen",
+    "highlighter": "Highlighter",
+    "text": "Text",
+    "step": "Step number",
+    "blur": "Blur",
+    "pixelate": "Pixelate",
+    "spotlight": "Spotlight",
+    "crop": "Crop"
+  },
+  "zoom": {
+    "label": "Zoom",
+    "in": "Zoom in",
+    "out": "Zoom out",
+    "fit": "Fit to window",
+    "actual": "Actual size (100%)"
+  },
+  "actions": {
+    "undo": "Undo",
+    "redo": "Redo",
+    "copy": "Copy",
+    "copyTip": "Copy image to clipboard",
+    "save": "Save",
+    "saveAs": "Save as…",
+    "export": "Export as",
+    "open": "Open image…",
+    "delete": "Delete",
+    "duplicate": "Duplicate",
+    "bringForward": "Bring forward",
+    "sendBackward": "Send backward",
+    "bringToFront": "Bring to front",
+    "sendToBack": "Send to back"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "Properties",
+    "color": "Color",
+    "strokeWidth": "Stroke width",
+    "fill": "Fill",
+    "fills": { "none": "None", "semi": "Soft", "solid": "Solid" },
+    "opacity": "Opacity",
+    "shadow": "Shadow",
+    "head": "Arrow head",
+    "heads": { "filled": "Filled", "open": "Open", "none": "None" },
+    "fontSize": "Font size",
+    "bold": "Bold",
+    "background": "Background box",
+    "strength": "Blur strength",
+    "blockSize": "Block size",
+    "size": "Size",
+    "dim": "Dimming",
+    "arrange": "Arrange",
+    "selected_one": "{{count}} item selected",
+    "selected_other": "{{count}} items selected",
+    "defaults": "Defaults for new {{tool}}",
+    "noOptions": "This tool has no options.",
+    "selectHint": "Pick a tool on the left, or click an annotation to edit it."
+  },
+  "crop": {
+    "hint": "Drag to choose the area to keep. Press Enter to apply or Esc to cancel.",
+    "apply": "Apply crop",
+    "cancel": "Cancel",
+    "reset": "Remove crop",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "Type text…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "cropped",
+    "unsaved": "Unsaved changes"
+  },
+  "empty": {
+    "title": "No image open",
+    "description": "Open an image to annotate it, or capture a screenshot and choose Edit.",
+    "action": "Open image…"
+  },
+  "toast": {
+    "copied": "Image copied to clipboard",
+    "copyFailed": "Could not copy the image",
+    "saved": "Saved to {{path}}",
+    "saveFailed": "Could not save the image",
+    "openFailed": "Could not open that image",
+    "loadFailed": "Could not load the image",
+    "exportFailed": "Could not render the image"
+  }
+}

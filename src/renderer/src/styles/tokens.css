@@ -1,0 +1,98 @@
+/* uidesign — design tokens in the ikas.com design language.
+   Pick a world with data-world="<name>" on <html>. Neutrals, type, radius, shadows and
+   motion are shared; each world sets the five colour roles (accent, highlight, positive,
+   deep band, tint). Every accent carries white text at >= 4.5:1. */
+
+@font-face {
+  font-family: "Inter";
+  src: url("./fonts/Inter-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* neutrals (measured on ikas.com) */
+  --ink: #121926;
+  --ink-2: #131318;
+  --body: #364152;
+  --muted: #4b5565;
+  --subtle: #697586;      /* only >= 18px or decorative */
+  --line: #eef2f6;
+  --line-2: #e3e8ef;
+  --white: #ffffff;
+  --ground: #fafafa;
+  --ground-2: #f8fafc;
+  --black: #0a0a0c;
+
+  /* type */
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --fs-h1: 48px;  --lh-h1: 60px;  --ls-h1: -0.02em;
+  --fs-h2: 40px;  --lh-h2: 48px;  --ls-h2: -0.02em;
+  --fs-h2b: 34px; --lh-h2b: 44px; --ls-h2b: -0.05em;   /* promo split heads */
+  --fs-h3: 36px;  --lh-h3: 44px;
+  --fs-card: 18px; --lh-card: 24px; --ls-card: -0.02em;
+  --fs-body: 16px; --lh-body: 24px;
+  --fs-sm: 14px;  --lh-sm: 20px;
+  --fs-xs: 12px;  --lh-xs: 16px;
+
+  /* geometry */
+  --container: 1200px;
+  --gutter: 20px;
+  --r-btn: 8px;
+  --r-card: 12px;
+  --r-lg: 16px;
+  --r-xl: 20px;
+  --btn-h: 46px;
+  --sec-y: 96px;
+
+  /* elevation (ikas signature: inset bottom edges, near-zero outer shadows) */
+  --sh-card: rgba(238, 242, 246, 0.5) 0 -3px 0 0 inset;
+  --sh-card-lift: rgba(238, 242, 246, 0.5) 0 -3px 1px 0 inset, rgba(38, 69, 109, 0.03) 0 1px 1px 0, rgba(38, 69, 109, 0.04) 0 8px 24px -8px;
+  --sh-pop: rgba(0, 0, 0, 0.18) 0 10px 30px -10px;
+  --sh-btn-2: rgba(238, 242, 246, 0.9) 0 -2px 0 0 inset;
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 0.2s;
+  --t: 0.3s;
+  --t-reveal: 0.5s;
+
+  /* default world = electric */
+  --accent: #3034ff;
+  --accent-edge: #383bc7;
+  --accent-hover: #2326e6;
+  --accent-soft: #eef0ff;
+  --accent-tint: #f7f5ff;
+  --hl: #e5fa91;
+  --hl-ink: #2b3a00;
+  --pos: #e9fff2;
+  --pos-ink: #067647;
+  --deep: #211c37;
+  --deep-2: #14141a;
+  --on-accent: #ffffff;
+}
+
+[data-world="electric"] { --accent:#3034ff; --accent-edge:#383bc7; --accent-hover:#2326e6; --accent-soft:#eef0ff; --accent-tint:#f7f5ff; --hl:#e5fa91; --hl-ink:#2b3a00; --pos:#e9fff2; --pos-ink:#067647; --deep:#211c37; --deep-2:#14141a; }
+[data-world="emerald"]  { --accent:#057a55; --accent-edge:#03543b; --accent-hover:#046c4b; --accent-soft:#e7f8f0; --accent-tint:#f3fbf7; --hl:#f5e6b8; --hl-ink:#5b4300; --pos:#e9fff2; --pos-ink:#067647; --deep:#0c2a22; --deep-2:#071a15; }
+[data-world="coral"]    { --accent:#d92d20; --accent-edge:#a51d14; --accent-hover:#c4261a; --accent-soft:#fef0ee; --accent-tint:#fff7f5; --hl:#ffe8b0; --hl-ink:#5c3d00; --pos:#e9fff2; --pos-ink:#067647; --deep:#2b1512; --deep-2:#190c0a; }
+[data-world="violet"]   { --accent:#6938ef; --accent-edge:#4e24c4; --accent-hover:#5b2ee0; --accent-soft:#f1ecfe; --accent-tint:#f8f5ff; --hl:#c9f7e1; --hl-ink:#064e33; --pos:#e9fff2; --pos-ink:#067647; --deep:#1f1640; --deep-2:#120c27; }
+[data-world="ocean"]    { --accent:#0b6bcb; --accent-edge:#08509a; --accent-hover:#095fb4; --accent-soft:#e8f2fc; --accent-tint:#f4f9fe; --hl:#d6f1ff; --hl-ink:#063656; --pos:#e9fff2; --pos-ink:#067647; --deep:#0b1f3a; --deep-2:#061325; }
+[data-world="amber"]    { --accent:#b54708; --accent-edge:#8a3505; --accent-hover:#a13f07; --accent-soft:#fef3e7; --accent-tint:#fffaf3; --hl:#fff1a8; --hl-ink:#5a4400; --pos:#e9fff2; --pos-ink:#067647; --deep:#2a1a0e; --deep-2:#180f08; }
+[data-world="graphite"] { --accent:#18181b; --accent-edge:#000000; --accent-hover:#27272a; --accent-soft:#f1f1f3; --accent-tint:#f8f8fa; --hl:#e5fa91; --hl-ink:#2b3a00; --pos:#e9fff2; --pos-ink:#067647; --deep:#0a0a0c; --deep-2:#000000; }
+[data-world="rose"]     { --accent:#c01048; --accent-edge:#8e0b35; --accent-hover:#a80e3f; --accent-soft:#fdecf1; --accent-tint:#fff6f8; --hl:#ffe1ec; --hl-ink:#6b0a29; --pos:#e9fff2; --pos-ink:#067647; --deep:#2a0f1a; --deep-2:#18080f; }
+
+@media (max-width: 767px) {
+  :root {
+    --fs-h1: 36px; --lh-h1: 44px;
+    --fs-h2: 30px; --lh-h2: 38px;
+    --fs-h2b: 28px; --lh-h2b: 36px;
+    --fs-h3: 28px; --lh-h3: 36px;
+    --gutter: 16px;
+    --sec-y: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-fast: 0s; --t: 0s; --t-reveal: 0s; }
+}

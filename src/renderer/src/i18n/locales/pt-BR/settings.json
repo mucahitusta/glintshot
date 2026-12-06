@@ -1,0 +1,126 @@
+{
+  "title": "Configurações",
+  "nav": {
+    "general": "Geral",
+    "capture": "Captura",
+    "recording": "Gravação",
+    "hotkeys": "Atalhos",
+    "language": "Idioma",
+    "about": "Sobre",
+    "label": "Seções de configurações"
+  },
+  "general": {
+    "appearance": {
+      "title": "Aparência",
+      "desc": "Escolha a aparência do Glintshot.",
+      "theme": "Tema",
+      "system": "Sistema",
+      "light": "Claro",
+      "dark": "Escuro"
+    },
+    "behavior": {
+      "title": "Comportamento",
+      "desc": "Como o Glintshot inicia e avisa você."
+    },
+    "launchAtStartup": "Iniciar com o sistema",
+    "launchAtStartupDesc": "Iniciar o Glintshot em segundo plano ao fazer login.",
+    "notifications": "Mostrar notificações",
+    "notificationsDesc": "Avisar quando uma captura ou gravação for salva.",
+    "sound": "Reproduzir sons",
+    "soundDesc": "Tocar um som de obturador após uma captura."
+  },
+  "capture": {
+    "saving": {
+      "title": "Salvamento",
+      "desc": "Onde e como os prints são armazenados."
+    },
+    "saveDir": "Pasta de destino",
+    "fileName": "Modelo de nome de arquivo",
+    "fileNameHint": "Clique em um item para inseri-lo.",
+    "preview": "Prévia",
+    "format": "Formato da imagem",
+    "quality": "Qualidade da imagem",
+    "alwaysSave": "Sempre salvar no disco",
+    "alwaysSaveDesc": "Manter uma cópia em arquivo mesmo ao copiar apenas para a área de transferência.",
+    "tokens": {
+      "app": "Nome do app",
+      "date": "Data",
+      "time": "Hora",
+      "yyyy": "Ano",
+      "MM": "Mês",
+      "dd": "Dia",
+      "HH": "Hora",
+      "mm": "Minuto",
+      "ss": "Segundo",
+      "mode": "Modo de captura",
+      "counter": "Contador"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "Vídeo",
+      "desc": "Qualidade e saída das gravações de tela."
+    },
+    "audio": {
+      "title": "Áudio e cursor",
+      "desc": "O que é gravado junto com a tela."
+    },
+    "fps": "Taxa de quadros",
+    "fpsValue": "{{n}} fps",
+    "countdown": "Contagem regressiva",
+    "countdownOff": "Desativada",
+    "countdownSeconds": "{{n}} s",
+    "format": "Formato",
+    "quality": "Qualidade",
+    "qualityHigh": "Alta qualidade",
+    "qualitySmall": "Arquivo pequeno",
+    "gifNote": "Gravações em GIF não têm áudio e usam uma paleta fixa.",
+    "microphone": "Gravar microfone",
+    "microphoneDesc": "Adicione sua voz à gravação.",
+    "systemAudio": "Gravar áudio do sistema",
+    "systemAudioDesc": "Capture o som reproduzido pelo computador.",
+    "systemAudioLinux": "No Linux, o áudio do sistema pode não estar disponível, dependendo do ambiente de desktop e do servidor de áudio.",
+    "showCursor": "Mostrar cursor do mouse",
+    "showCursorDesc": "Incluir o ponteiro nas gravações."
+  },
+  "hotkeys": {
+    "title": "Atalhos de teclado",
+    "desc": "Os atalhos globais funcionam em qualquer lugar. Clique em Alterar e pressione a nova combinação.",
+    "action": "Ação",
+    "shortcut": "Atalho",
+    "recording": "Pressione um atalho…",
+    "escToCancel": "Esc para cancelar",
+    "disabled": "Desativado",
+    "resetAll": "Restaurar todos os padrões",
+    "resetOne": "Restaurar padrão",
+    "errors": {
+      "invalid": "Esta combinação não é válida.",
+      "taken": "Já usado por outro app.",
+      "duplicate": "Já atribuído a “{{action}}”.",
+      "needModifier": "Inclua pelo menos uma tecla modificadora (Ctrl, Alt, Shift ou ⌘)."
+    }
+  },
+  "language": {
+    "title": "Idioma",
+    "desc": "Escolha o idioma da interface."
+  },
+  "about": {
+    "title": "Sobre o Glintshot",
+    "desc": "Prints, gravação de tela e edição de vídeo de código aberto.",
+    "version": "Versão {{version}}",
+    "license": "Licença",
+    "licenseValue": "Licença MIT",
+    "source": "Código-fonte",
+    "github": "Ver no GitHub",
+    "platform": "Plataforma",
+    "reset": {
+      "title": "Redefinir todas as configurações",
+      "desc": "Restaura todas as configurações, incluindo atalhos, aos valores padrão. Sua biblioteca não é afetada.",
+      "button": "Redefinir todas as configurações",
+      "confirmTitle": "Redefinir todas as configurações?",
+      "confirmMessage": "Todas as preferências voltarão aos valores padrão. Esta ação não pode ser desfeita.",
+      "confirm": "Redefinir",
+      "done": "As configurações foram redefinidas"
+    }
+  }
+}

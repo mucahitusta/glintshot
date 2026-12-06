@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "Sterowanie nagrywaniem ekranu",
+    "recording": "Nagrywanie",
+    "paused": "Wstrzymano",
+    "pause": "Wstrzymaj",
+    "resume": "Wznów",
+    "stop": "Zatrzymaj i zapisz",
+    "cancel": "Odrzuć nagranie",
+    "confirmDiscard": "Kliknij ponownie, aby odrzucić",
+    "saving": "Zapisywanie…",
+    "startingIn": "Start za {{count}}",
+    "elapsed": "Upłynęło {{time}}"
+  },
+  "notify": {
+    "savedTitle": "Zapisano nagranie",
+    "savedBody": "Plik {{name}} jest gotowy. Kliknij, aby go otworzyć.",
+    "rawBody": "Konwersja się nie powiodła, dlatego oryginalne nagranie zachowano jako {{name}}."
+  },
+  "toast": {
+    "saved": "Zapisano nagranie jako {{name}}",
+    "savedRaw": "Konwersja się nie powiodła. Oryginalne nagranie zachowano jako {{name}}",
+    "error": "Nagrywanie nie powiodło się: {{message}}"
+  },
+  "errors": {
+    "crashed": "Rejestrator nieoczekiwanie przestał działać.",
+    "screenAccess": "Wymagane jest uprawnienie do nagrywania ekranu. Zezwól aplikacji Glintshot w Ustawieniach systemowych i spróbuj ponownie.",
+    "noDisplay": "Brak dostępnego ekranu do nagrywania.",
+    "notReady": "Rejestrator nie uruchomił się na czas.",
+    "stopTimeout": "Rejestrator nie zakończył pracy na czas.",
+    "noData": "Nic nie nagrano."
+  }
+}

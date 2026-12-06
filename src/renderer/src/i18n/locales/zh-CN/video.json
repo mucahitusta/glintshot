@@ -1,0 +1,117 @@
+{
+  "loading": "正在加载视频…",
+  "empty": {
+    "title": "打开视频以开始编辑",
+    "description": "将视频文件拖放到此处，或从电脑中选择。可裁剪、变速、缩放、模糊并添加文字。",
+    "open": "打开视频…"
+  },
+  "errors": {
+    "load": "无法加载视频。",
+    "open": "无法打开该文件。"
+  },
+  "actions": {
+    "undo": "撤销",
+    "redo": "重做",
+    "export": "导出"
+  },
+  "viewer": {
+    "editingView": "编辑视图（缩放预览已关闭）"
+  },
+  "controls": {
+    "start": "转到开头",
+    "prevFrame": "上一帧",
+    "play": "播放",
+    "pause": "暂停",
+    "nextFrame": "下一帧",
+    "end": "转到结尾",
+    "loop": "循环",
+    "mute": "静音",
+    "unmute": "取消静音"
+  },
+  "timeline": {
+    "toolbar": "时间轴工具",
+    "zoom": "缩放",
+    "fit": "使时间轴适应窗口"
+  },
+  "tools": {
+    "split": "在播放头处拆分",
+    "delete": "删除",
+    "zoom": "添加缩放",
+    "blur": "添加模糊",
+    "pixelate": "添加像素化",
+    "text": "添加文字"
+  },
+  "tracks": {
+    "video": "视频",
+    "zoom": "缩放",
+    "blur": "模糊",
+    "text": "文字",
+    "blurLabel": "模糊",
+    "pixelateLabel": "像素化",
+    "textLabel": "文字"
+  },
+  "toast": {
+    "cannotSplit": "请将播放头移到片段内部，且距离片段边缘至少 0.1 秒，才能拆分。",
+    "cannotDeleteLast": "视频至少需要一个片段，因此无法删除最后一个。"
+  },
+  "defaults": {
+    "text": "你的文字"
+  },
+  "inspector": {
+    "title": "检查器",
+    "nothingSelected": "在时间轴上选择片段或效果以编辑其属性。",
+    "segment": "片段",
+    "speed": "速度",
+    "sourceIn": "入点（源，秒）",
+    "sourceOut": "出点（源，秒）",
+    "segmentLength": "时间轴上的长度：{{time}}",
+    "blur": "模糊",
+    "pixelate": "像素化",
+    "kind": "类型",
+    "kindBlur": "模糊",
+    "kindPixelate": "像素化",
+    "strength": "强度",
+    "zoom": "缩放",
+    "zoomLevel": "缩放级别：{{level}}×。在预览中调整框的大小即可更改。",
+    "ease": "缓入 / 缓出",
+    "text": "文字",
+    "content": "内容",
+    "fontSize": "字号",
+    "color": "文字颜色",
+    "background": "背景框",
+    "backgroundColor": "背景颜色",
+    "start": "开始（秒）",
+    "end": "结束（秒）",
+    "inCut": "此效果完全位于视频已移除的部分。",
+    "timesHint": "时间以输出时间轴为准。",
+    "project": "项目",
+    "fadeIn": "淡入",
+    "fadeOut": "淡出",
+    "muteAudio": "静音",
+    "info": "源：{{w}}×{{h}}，{{fps}} fps"
+  },
+  "export": {
+    "title": "导出视频",
+    "format": "格式",
+    "resolution": "分辨率",
+    "fps": "帧率",
+    "quality": "质量",
+    "qualityHigh": "高",
+    "qualitySmall": "小文件",
+    "source": "源（{{value}}）",
+    "summary": "输出时长：{{seconds}} 秒",
+    "start": "导出…",
+    "cancel": "取消导出",
+    "close": "关闭",
+    "done": "完成",
+    "reveal": "在文件夹中显示",
+    "openFile": "打开",
+    "progress": "导出进度",
+    "eta": "大约还需 {{time}}",
+    "preparing": "正在准备…",
+    "complete": "导出完成",
+    "failed": "导出失败：{{message}}",
+    "notInLibrary": "在图库中找不到导出的文件。",
+    "openFailed": "无法打开导出的文件。"
+  }
+}

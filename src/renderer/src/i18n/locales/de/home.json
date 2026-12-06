@@ -1,0 +1,46 @@
+{
+  "title": "Start",
+  "hero": {
+    "title": "Alles erfassen",
+    "subtitle": "Mache einen Screenshot, zeichne deinen Bildschirm auf oder bearbeite ein Video. Alles ist nur ein Tastenkürzel entfernt."
+  },
+  "tiles": {
+    "region": {
+      "title": "Bereich",
+      "desc": "Beliebigen Bildschirmbereich auswählen"
+    },
+    "window": {
+      "title": "Fenster",
+      "desc": "Ein einzelnes App-Fenster erfassen"
+    },
+    "fullscreen": {
+      "title": "Vollbild",
+      "desc": "Den gesamten Bildschirm erfassen"
+    },
+    "recordRegion": {
+      "title": "Bereich aufzeichnen",
+      "desc": "Einen ausgewählten Bereich als Video aufnehmen"
+    },
+    "recordScreen": {
+      "title": "Bildschirm aufzeichnen",
+      "desc": "Den gesamten Bildschirm aufnehmen"
+    },
+    "videoEditor": {
+      "title": "Videoeditor",
+      "desc": "Aufnahmen schneiden, zuschneiden und exportieren"
+    }
+  },
+  "recent": {
+    "title": "Zuletzt",
+    "viewAll": "Alle anzeigen",
+    "empty": "Noch nichts erfasst",
+    "emptyDesc": "Deine Screenshots und Aufnahmen erscheinen hier."
+  },
+  "shortcuts": {
+    "title": "Tastenkürzel",
+    "desc": "Globale Tastenkürzel funktionieren auch, wenn Glintshot im Hintergrund läuft.",
+    "edit": "Tastenkürzel bearbeiten",
+    "unassigned": "Nicht festgelegt"
+  },
+  "startError": "Die Aufnahme konnte nicht gestartet werden."
+}

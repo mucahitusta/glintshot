@@ -1,0 +1,46 @@
+{
+  "title": "Beranda",
+  "hero": {
+    "title": "Tangkap apa saja",
+    "subtitle": "Ambil tangkapan layar, rekam layar, atau edit video. Semuanya hanya satu pintasan jauhnya."
+  },
+  "tiles": {
+    "region": {
+      "title": "Area",
+      "desc": "Pilih bagian mana pun di layar Anda"
+    },
+    "window": {
+      "title": "Jendela",
+      "desc": "Tangkap satu jendela aplikasi"
+    },
+    "fullscreen": {
+      "title": "Layar penuh",
+      "desc": "Tangkap seluruh layar"
+    },
+    "recordRegion": {
+      "title": "Rekam area",
+      "desc": "Rekam area yang dipilih sebagai video"
+    },
+    "recordScreen": {
+      "title": "Rekam layar",
+      "desc": "Rekam seluruh layar"
+    },
+    "videoEditor": {
+      "title": "Editor video",
+      "desc": "Potong, pangkas, dan ekspor rekaman"
+    }
+  },
+  "recent": {
+    "title": "Terbaru",
+    "viewAll": "Lihat semua",
+    "empty": "Belum ada yang ditangkap",
+    "emptyDesc": "Tangkapan layar dan rekaman Anda akan muncul di sini."
+  },
+  "shortcuts": {
+    "title": "Pintasan",
+    "desc": "Pintasan global tetap berfungsi meskipun Glintshot berjalan di latar belakang.",
+    "edit": "Edit pintasan",
+    "unassigned": "Belum diatur"
+  },
+  "startError": "Tidak dapat memulai penangkapan."
+}

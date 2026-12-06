@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "드래그하여 영역을 선택하세요. 클릭하면 전체 화면을 캡처합니다.",
+    "hintRecord": "드래그하여 녹화할 영역을 선택하세요. 클릭하면 전체 화면을 녹화합니다.",
+    "hintWindow": "캡처할 창을 선택하세요",
+    "hintWindowKeys": "방향키로 이동, Enter로 캡처, Esc로 취소",
+    "noWindows": "캡처할 수 있는 창이 없습니다.",
+    "untitledWindow": "제목 없는 창",
+    "selection": "선택한 영역",
+    "toolbar": "캡처 동작",
+    "pickColor": "커서 아래의 색상",
+    "hintEsc": "Esc를 눌러 취소"
+  },
+  "actions": {
+    "confirm": "확인",
+    "copy": "복사",
+    "save": "저장",
+    "edit": "편집",
+    "cancel": "취소",
+    "startRecording": "녹화 시작",
+    "microphone": "마이크",
+    "systemAudio": "시스템 오디오"
+  },
+  "tray": {
+    "captureRegion": "영역 캡처",
+    "captureRegionEdit": "영역 캡처 후 편집",
+    "captureWindow": "창 캡처",
+    "captureFullscreen": "전체 화면 캡처",
+    "recordRegion": "영역 녹화",
+    "recordFullscreen": "전체 화면 녹화",
+    "stopRecording": "녹화 중지",
+    "videoEditor": "동영상 편집기 열기",
+    "library": "보관함",
+    "settings": "설정",
+    "open": "Glintshot 열기",
+    "quit": "Glintshot 종료"
+  },
+  "notify": {
+    "copiedTitle": "스크린샷을 복사했습니다",
+    "copiedBody": "{{width}} × {{height}}px를 클립보드에 복사했습니다.",
+    "copiedSavedBody": "클립보드에 복사하고 {{path}}에 저장했습니다",
+    "pathTitle": "경로를 복사했습니다",
+    "savedTitle": "디스크에 저장했습니다"
+  },
+  "permission": {
+    "title": "화면 캡처가 허용되지 않았습니다",
+    "message": "Glintshot이 아직 화면을 캡처할 수 없습니다.",
+    "detailMac": "시스템 설정 > 개인정보 보호 및 보안 > 화면 녹화를 열어 Glintshot을 켠 다음, 앱을 다시 시작하고 다시 시도하세요.",
+    "detailOther": "시스템에서 빈 이미지를 반환했습니다. Glintshot에 화면 캡처가 허용되어 있는지 확인한 후 다시 시도하세요.",
+    "openSettings": "시스템 설정 열기",
+    "close": "닫기"
+  },
+  "errors": {
+    "title": "캡처 실패",
+    "body": "캡처를 완료할 수 없습니다: {{message}}",
+    "saveBody": "스크린샷을 저장할 수 없습니다: {{message}}"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "Vastleggen, annoteren, opnemen"
+  },
+  "nav": {
+    "home": "Start",
+    "library": "Bibliotheek",
+    "videoEditor": "Video-editor",
+    "settings": "Instellingen",
+    "about": "Over",
+    "main": "Hoofdnavigatie"
+  },
+  "actions": {
+    "copy": "Kopiëren",
+    "copyPath": "Pad kopiëren",
+    "save": "Opslaan",
+    "saveAs": "Opslaan als…",
+    "open": "Openen",
+    "edit": "Bewerken",
+    "delete": "Verwijderen",
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "reveal": "Tonen in map",
+    "reset": "Resetten",
+    "apply": "Toepassen",
+    "export": "Exporteren",
+    "undo": "Ongedaan maken",
+    "redo": "Opnieuw",
+    "confirm": "Bevestigen",
+    "change": "Wijzigen…",
+    "clear": "Wissen",
+    "retry": "Opnieuw proberen"
+  },
+  "intents": {
+    "copy": "Kopiëren naar klembord",
+    "copyPath": "Bestandspad kopiëren",
+    "edit": "Openen in editor",
+    "save": "Opslaan op schijf",
+    "record": "Opnemen"
+  },
+  "modes": {
+    "region": "Gebied",
+    "window": "Venster",
+    "fullscreen": "Volledig scherm"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Gebied vastleggen en kopiëren",
+    "captureRegionCopyPath": "Gebied vastleggen en pad kopiëren",
+    "captureRegionEdit": "Gebied vastleggen en bewerken",
+    "captureRegionSave": "Gebied vastleggen en opslaan",
+    "captureFullscreen": "Volledig scherm vastleggen",
+    "captureWindow": "Venster vastleggen",
+    "recordRegion": "Gebied opnemen",
+    "recordFullscreen": "Scherm opnemen",
+    "recordStop": "Opname stoppen",
+    "openApp": "Glintshot openen",
+    "registerFailed": "Deze globale sneltoetsen konden niet worden geregistreerd (mogelijk al in gebruik): {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "Gebied vastleggen",
+    "recordScreen": "Scherm opnemen"
+  },
+  "color": {
+    "label": "Kleur",
+    "custom": "Eigen kleur"
+  },
+  "toast": {
+    "region": "Meldingen"
+  },
+  "error": {
+    "generic": "Er is iets misgegaan. Probeer het opnieuw."
+  }
+}

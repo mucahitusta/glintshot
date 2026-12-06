@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "画面録画のコントロール",
+    "recording": "録画中",
+    "paused": "一時停止中",
+    "pause": "一時停止",
+    "resume": "再開",
+    "stop": "停止して保存",
+    "cancel": "録画を破棄",
+    "confirmDiscard": "もう一度クリックすると破棄します",
+    "saving": "保存中…",
+    "startingIn": "{{count}} 秒後に開始",
+    "elapsed": "経過時間 {{time}}"
+  },
+  "notify": {
+    "savedTitle": "録画を保存しました",
+    "savedBody": "{{name}} の準備ができました。クリックして開きます。",
+    "rawBody": "変換に失敗したため、元の録画を {{name}} として保持しました。"
+  },
+  "toast": {
+    "saved": "録画を {{name}} として保存しました",
+    "savedRaw": "変換に失敗しました。元の録画を {{name}} として保持しました",
+    "error": "録画に失敗しました: {{message}}"
+  },
+  "errors": {
+    "crashed": "レコーダーが予期せず停止しました。",
+    "screenAccess": "画面収録の許可が必要です。システム設定で Glintshot を許可してから、もう一度お試しください。",
+    "noDisplay": "録画できるディスプレイがありません。",
+    "notReady": "レコーダーが時間内に開始しませんでした。",
+    "stopTimeout": "レコーダーが時間内に終了しませんでした。",
+    "noData": "何も録画されませんでした。"
+  }
+}

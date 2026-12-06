@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "Controlli di registrazione dello schermo",
+    "recording": "Registrazione in corso",
+    "paused": "In pausa",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "stop": "Interrompi e salva",
+    "cancel": "Scarta registrazione",
+    "confirmDiscard": "Fai di nuovo clic per scartare",
+    "saving": "Salvataggio…",
+    "startingIn": "Inizio tra {{count}}",
+    "elapsed": "Tempo trascorso {{time}}"
+  },
+  "notify": {
+    "savedTitle": "Registrazione salvata",
+    "savedBody": "{{name}} è pronto. Fai clic per aprirlo.",
+    "rawBody": "Conversione non riuscita: la registrazione originale è stata conservata come {{name}}."
+  },
+  "toast": {
+    "saved": "Registrazione salvata come {{name}}",
+    "savedRaw": "Conversione non riuscita. La registrazione originale è stata conservata come {{name}}",
+    "error": "Registrazione non riuscita: {{message}}"
+  },
+  "errors": {
+    "crashed": "Il registratore si è interrotto inaspettatamente.",
+    "screenAccess": "È necessaria l’autorizzazione per la registrazione dello schermo. Consenti Glintshot in Impostazioni di Sistema e riprova.",
+    "noDisplay": "Nessun display disponibile per la registrazione.",
+    "notReady": "Il registratore non si è avviato in tempo.",
+    "stopTimeout": "Il registratore non ha terminato in tempo.",
+    "noData": "Non è stato registrato nulla."
+  }
+}

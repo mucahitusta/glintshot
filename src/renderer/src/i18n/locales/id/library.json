@@ -1,0 +1,37 @@
+{
+  "title": "Pustaka",
+  "search": "Cari berdasarkan nama file",
+  "tabs": {
+    "all": "Semua",
+    "image": "Tangkapan layar",
+    "video": "Rekaman",
+    "label": "Filter pustaka"
+  },
+  "sort": {
+    "label": "Urutkan",
+    "newest": "Terbaru dulu",
+    "oldest": "Terlama dulu",
+    "largest": "Terbesar dulu"
+  },
+  "empty": {
+    "title": "Pustaka Anda kosong",
+    "desc": "Tangkapan layar dan rekaman yang Anda buat dikumpulkan di sini.",
+    "action": "Tangkap area"
+  },
+  "noResults": {
+    "title": "Tidak ada yang cocok",
+    "desc": "Coba pencarian atau filter yang berbeda."
+  },
+  "image": "Tangkapan layar",
+  "video": "Rekaman",
+  "copied": "Gambar disalin ke papan klip",
+  "pathCopied": "Jalur disalin ke papan klip",
+  "deleted": "Dihapus dari pustaka",
+  "delete": {
+    "title": "Hapus item ini?",
+    "message": "“{{name}}” akan dihapus dari pustaka Anda.",
+    "alsoFile": "Hapus juga file dari disk",
+    "confirm": "Hapus"
+  },
+  "actionFailed": "Tindakan gagal. File mungkin telah dipindahkan atau dihapus."
+}

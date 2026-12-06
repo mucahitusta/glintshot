@@ -1,0 +1,101 @@
+{
+  "title": "Editor gambar",
+  "untitled": "Tanpa judul",
+  "loading": "Memuat gambar…",
+  "tools": {
+    "label": "Alat",
+    "select": "Pilih",
+    "rect": "Persegi panjang",
+    "ellipse": "Elips",
+    "arrow": "Panah",
+    "line": "Garis",
+    "pen": "Pena",
+    "highlighter": "Stabilo",
+    "text": "Teks",
+    "step": "Nomor langkah",
+    "blur": "Buram",
+    "pixelate": "Piksel",
+    "spotlight": "Sorotan",
+    "crop": "Pangkas"
+  },
+  "zoom": {
+    "label": "Zoom",
+    "in": "Perbesar",
+    "out": "Perkecil",
+    "fit": "Sesuaikan dengan jendela",
+    "actual": "Ukuran sebenarnya (100%)"
+  },
+  "actions": {
+    "undo": "Urungkan",
+    "redo": "Ulangi",
+    "copy": "Salin",
+    "copyTip": "Salin gambar ke papan klip",
+    "save": "Simpan",
+    "saveAs": "Simpan sebagai…",
+    "export": "Ekspor sebagai",
+    "open": "Buka gambar…",
+    "delete": "Hapus",
+    "duplicate": "Duplikat",
+    "bringForward": "Majukan",
+    "sendBackward": "Mundurkan",
+    "bringToFront": "Bawa ke depan",
+    "sendToBack": "Kirim ke belakang"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "Properti",
+    "color": "Warna",
+    "strokeWidth": "Ketebalan garis",
+    "fill": "Isian",
+    "fills": { "none": "Tidak ada", "semi": "Lembut", "solid": "Solid" },
+    "opacity": "Opasitas",
+    "shadow": "Bayangan",
+    "head": "Kepala panah",
+    "heads": { "filled": "Terisi", "open": "Terbuka", "none": "Tidak ada" },
+    "fontSize": "Ukuran font",
+    "bold": "Tebal",
+    "background": "Kotak latar belakang",
+    "strength": "Kekuatan buram",
+    "blockSize": "Ukuran blok",
+    "size": "Ukuran",
+    "dim": "Peredupan",
+    "arrange": "Susun",
+    "selected_other": "{{count}} item dipilih",
+    "defaults": "Bawaan untuk {{tool}} baru",
+    "noOptions": "Alat ini tidak memiliki opsi.",
+    "selectHint": "Pilih alat di sebelah kiri, atau klik anotasi untuk mengeditnya."
+  },
+  "crop": {
+    "hint": "Seret untuk memilih area yang dipertahankan. Tekan Enter untuk menerapkan atau Esc untuk membatalkan.",
+    "apply": "Terapkan pangkasan",
+    "cancel": "Batal",
+    "reset": "Hapus pangkasan",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "Ketik teks…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "dipangkas",
+    "unsaved": "Perubahan belum disimpan"
+  },
+  "empty": {
+    "title": "Tidak ada gambar yang terbuka",
+    "description": "Buka gambar untuk memberinya anotasi, atau tangkap tangkapan layar lalu pilih Edit.",
+    "action": "Buka gambar…"
+  },
+  "toast": {
+    "copied": "Gambar disalin ke papan klip",
+    "copyFailed": "Tidak dapat menyalin gambar",
+    "saved": "Disimpan ke {{path}}",
+    "saveFailed": "Tidak dapat menyimpan gambar",
+    "openFailed": "Tidak dapat membuka gambar tersebut",
+    "loadFailed": "Tidak dapat memuat gambar",
+    "exportFailed": "Tidak dapat merender gambar"
+  }
+}

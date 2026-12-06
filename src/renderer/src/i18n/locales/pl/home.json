@@ -1,0 +1,46 @@
+{
+  "title": "Start",
+  "hero": {
+    "title": "Przechwytuj wszystko",
+    "subtitle": "Zrób zrzut ekranu, nagraj ekran lub edytuj wideo. Wszystko pod jednym skrótem."
+  },
+  "tiles": {
+    "region": {
+      "title": "Obszar",
+      "desc": "Zaznacz dowolny fragment ekranu"
+    },
+    "window": {
+      "title": "Okno",
+      "desc": "Przechwyć pojedyncze okno aplikacji"
+    },
+    "fullscreen": {
+      "title": "Pełny ekran",
+      "desc": "Przechwyć cały ekran"
+    },
+    "recordRegion": {
+      "title": "Nagraj obszar",
+      "desc": "Nagraj zaznaczony fragment jako wideo"
+    },
+    "recordScreen": {
+      "title": "Nagraj ekran",
+      "desc": "Nagraj cały ekran"
+    },
+    "videoEditor": {
+      "title": "Edytor wideo",
+      "desc": "Przycinaj, kadruj i eksportuj nagrania"
+    }
+  },
+  "recent": {
+    "title": "Ostatnie",
+    "viewAll": "Pokaż wszystkie",
+    "empty": "Nic jeszcze nie przechwycono",
+    "emptyDesc": "Tutaj pojawią się Twoje zrzuty ekranu i nagrania."
+  },
+  "shortcuts": {
+    "title": "Skróty",
+    "desc": "Skróty globalne działają nawet wtedy, gdy Glintshot jest w tle.",
+    "edit": "Edytuj skróty",
+    "unassigned": "Nie ustawiono"
+  },
+  "startError": "Nie udało się rozpocząć przechwytywania."
+}

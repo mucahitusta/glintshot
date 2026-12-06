@@ -1,0 +1,126 @@
+{
+  "title": "Einstellungen",
+  "nav": {
+    "general": "Allgemein",
+    "capture": "Erfassung",
+    "recording": "Aufzeichnung",
+    "hotkeys": "Tastenkürzel",
+    "language": "Sprache",
+    "about": "Info",
+    "label": "Einstellungsbereiche"
+  },
+  "general": {
+    "appearance": {
+      "title": "Darstellung",
+      "desc": "Lege fest, wie Glintshot aussieht.",
+      "theme": "Erscheinungsbild",
+      "system": "System",
+      "light": "Hell",
+      "dark": "Dunkel"
+    },
+    "behavior": {
+      "title": "Verhalten",
+      "desc": "Wie Glintshot startet und dich informiert."
+    },
+    "launchAtStartup": "Beim Systemstart öffnen",
+    "launchAtStartupDesc": "Glintshot beim Anmelden im Hintergrund starten.",
+    "notifications": "Mitteilungen anzeigen",
+    "notificationsDesc": "Benachrichtigen, wenn eine Aufnahme oder Aufzeichnung gespeichert wurde.",
+    "sound": "Töne abspielen",
+    "soundDesc": "Nach einer Aufnahme einen Auslöseton abspielen."
+  },
+  "capture": {
+    "saving": {
+      "title": "Speichern",
+      "desc": "Wo und wie Screenshots gespeichert werden."
+    },
+    "saveDir": "Speicherordner",
+    "fileName": "Vorlage für Dateinamen",
+    "fileNameHint": "Klicke auf ein Element, um es einzufügen.",
+    "preview": "Vorschau",
+    "format": "Bildformat",
+    "quality": "Bildqualität",
+    "alwaysSave": "Immer auf Datenträger speichern",
+    "alwaysSaveDesc": "Eine Datei behalten, auch wenn nur in die Zwischenablage kopiert wird.",
+    "tokens": {
+      "app": "App-Name",
+      "date": "Datum",
+      "time": "Uhrzeit",
+      "yyyy": "Jahr",
+      "MM": "Monat",
+      "dd": "Tag",
+      "HH": "Stunde",
+      "mm": "Minute",
+      "ss": "Sekunde",
+      "mode": "Erfassungsmodus",
+      "counter": "Zähler"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "Video",
+      "desc": "Qualität und Ausgabe von Bildschirmaufzeichnungen."
+    },
+    "audio": {
+      "title": "Audio und Mauszeiger",
+      "desc": "Was zusammen mit dem Bildschirm aufgezeichnet wird."
+    },
+    "fps": "Bildrate",
+    "fpsValue": "{{n}} FPS",
+    "countdown": "Countdown",
+    "countdownOff": "Aus",
+    "countdownSeconds": "{{n}} s",
+    "format": "Format",
+    "quality": "Qualität",
+    "qualityHigh": "Hohe Qualität",
+    "qualitySmall": "Kleine Datei",
+    "gifNote": "GIF-Aufzeichnungen haben keinen Ton und eine feste Farbpalette.",
+    "microphone": "Mikrofon aufnehmen",
+    "microphoneDesc": "Deine Stimme zur Aufzeichnung hinzufügen.",
+    "systemAudio": "Systemton aufnehmen",
+    "systemAudioDesc": "Vom Computer wiedergegebene Töne aufnehmen.",
+    "systemAudioLinux": "Unter Linux ist der Systemton je nach Desktop und Audioserver möglicherweise nicht verfügbar.",
+    "showCursor": "Mauszeiger anzeigen",
+    "showCursorDesc": "Zeiger in Aufzeichnungen einbeziehen."
+  },
+  "hotkeys": {
+    "title": "Tastenkürzel",
+    "desc": "Globale Tastenkürzel funktionieren überall. Klicke auf „Ändern“ und drücke dann die neue Tastenkombination.",
+    "action": "Aktion",
+    "shortcut": "Tastenkürzel",
+    "recording": "Tastenkürzel drücken…",
+    "escToCancel": "Esc zum Abbrechen",
+    "disabled": "Deaktiviert",
+    "resetAll": "Alle auf Standard zurücksetzen",
+    "resetOne": "Auf Standard zurücksetzen",
+    "errors": {
+      "invalid": "Diese Tastenkombination ist ungültig.",
+      "taken": "Bereits von einer anderen App belegt.",
+      "duplicate": "Bereits „{{action}}“ zugewiesen.",
+      "needModifier": "Verwende mindestens eine Sondertaste (Strg, Alt, Umschalt oder ⌘)."
+    }
+  },
+  "language": {
+    "title": "Sprache",
+    "desc": "Wähle die Sprache der Benutzeroberfläche."
+  },
+  "about": {
+    "title": "Über Glintshot",
+    "desc": "Open-Source-Lösung für Screenshots, Bildschirmaufzeichnung und Videobearbeitung.",
+    "version": "Version {{version}}",
+    "license": "Lizenz",
+    "licenseValue": "MIT-Lizenz",
+    "source": "Quellcode",
+    "github": "Auf GitHub ansehen",
+    "platform": "Plattform",
+    "reset": {
+      "title": "Alle Einstellungen zurücksetzen",
+      "desc": "Setzt alle Einstellungen, einschließlich der Tastenkürzel, auf die Standardwerte zurück. Deine Mediathek bleibt unberührt.",
+      "button": "Alle Einstellungen zurücksetzen",
+      "confirmTitle": "Alle Einstellungen zurücksetzen?",
+      "confirmMessage": "Alle Einstellungen werden auf die Standardwerte zurückgesetzt. Das kann nicht rückgängig gemacht werden.",
+      "confirm": "Zurücksetzen",
+      "done": "Einstellungen wurden zurückgesetzt"
+    }
+  }
+}

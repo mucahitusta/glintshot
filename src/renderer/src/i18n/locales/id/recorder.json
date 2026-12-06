@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "Kontrol perekaman layar",
+    "recording": "Merekam",
+    "paused": "Dijeda",
+    "pause": "Jeda",
+    "resume": "Lanjutkan",
+    "stop": "Hentikan dan simpan",
+    "cancel": "Buang rekaman",
+    "confirmDiscard": "Klik lagi untuk membuang",
+    "saving": "Menyimpan…",
+    "startingIn": "Dimulai dalam {{count}}",
+    "elapsed": "Waktu berlalu {{time}}"
+  },
+  "notify": {
+    "savedTitle": "Rekaman disimpan",
+    "savedBody": "{{name}} sudah siap. Klik untuk membukanya.",
+    "rawBody": "Konversi gagal, sehingga rekaman asli disimpan sebagai {{name}}."
+  },
+  "toast": {
+    "saved": "Rekaman disimpan sebagai {{name}}",
+    "savedRaw": "Konversi gagal. Rekaman asli disimpan sebagai {{name}}",
+    "error": "Perekaman gagal: {{message}}"
+  },
+  "errors": {
+    "crashed": "Perekam berhenti secara tak terduga.",
+    "screenAccess": "Izin perekaman layar diperlukan. Izinkan Glintshot di Pengaturan Sistem, lalu coba lagi.",
+    "noDisplay": "Tidak ada layar yang tersedia untuk direkam.",
+    "notReady": "Perekam tidak dimulai tepat waktu.",
+    "stopTimeout": "Perekam tidak selesai tepat waktu.",
+    "noData": "Tidak ada yang direkam."
+  }
+}

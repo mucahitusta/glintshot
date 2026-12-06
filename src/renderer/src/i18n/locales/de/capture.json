@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "Ziehe, um einen Bereich auszuwählen. Klicke, um den ganzen Bildschirm zu erfassen.",
+    "hintRecord": "Ziehe, um den aufzuzeichnenden Bereich auszuwählen. Klicke, um den ganzen Bildschirm aufzuzeichnen.",
+    "hintWindow": "Fenster zum Erfassen auswählen",
+    "hintWindowKeys": "Pfeiltasten zum Navigieren, Eingabetaste zum Erfassen, Esc zum Abbrechen",
+    "noWindows": "Keine erfassbaren Fenster gefunden.",
+    "untitledWindow": "Unbenanntes Fenster",
+    "selection": "Ausgewählter Bereich",
+    "toolbar": "Erfassungsaktionen",
+    "pickColor": "Farbe unter dem Mauszeiger",
+    "hintEsc": "Esc zum Abbrechen drücken"
+  },
+  "actions": {
+    "confirm": "Bestätigen",
+    "copy": "Kopieren",
+    "save": "Speichern",
+    "edit": "Bearbeiten",
+    "cancel": "Abbrechen",
+    "startRecording": "Aufzeichnung starten",
+    "microphone": "Mikrofon",
+    "systemAudio": "Systemton"
+  },
+  "tray": {
+    "captureRegion": "Bereich erfassen",
+    "captureRegionEdit": "Bereich erfassen und bearbeiten",
+    "captureWindow": "Fenster erfassen",
+    "captureFullscreen": "Vollbild erfassen",
+    "recordRegion": "Bereich aufzeichnen",
+    "recordFullscreen": "Vollbild aufzeichnen",
+    "stopRecording": "Aufzeichnung beenden",
+    "videoEditor": "Videoeditor öffnen",
+    "library": "Mediathek",
+    "settings": "Einstellungen",
+    "open": "Glintshot öffnen",
+    "quit": "Glintshot beenden"
+  },
+  "notify": {
+    "copiedTitle": "Screenshot kopiert",
+    "copiedBody": "{{width}} × {{height}} px in die Zwischenablage kopiert.",
+    "copiedSavedBody": "In die Zwischenablage kopiert und unter {{path}} gespeichert",
+    "pathTitle": "Pfad kopiert",
+    "savedTitle": "Auf Datenträger gespeichert"
+  },
+  "permission": {
+    "title": "Bildschirmaufnahme nicht erlaubt",
+    "message": "Glintshot kann deinen Bildschirm noch nicht erfassen.",
+    "detailMac": "Öffne Systemeinstellungen > Datenschutz & Sicherheit > Bildschirmaufnahme, aktiviere Glintshot, starte die App neu und versuche es erneut.",
+    "detailOther": "Dein System hat ein leeres Bild zurückgegeben. Prüfe, ob die Bildschirmaufnahme für Glintshot erlaubt ist, und versuche es erneut.",
+    "openSettings": "Systemeinstellungen öffnen",
+    "close": "Schließen"
+  },
+  "errors": {
+    "title": "Erfassung fehlgeschlagen",
+    "body": "Die Erfassung konnte nicht abgeschlossen werden: {{message}}",
+    "saveBody": "Der Screenshot konnte nicht gespeichert werden: {{message}}"
+  }
+}

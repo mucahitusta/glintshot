@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "Przeciągnij, aby zaznaczyć obszar. Kliknij, aby przechwycić cały ekran.",
+    "hintRecord": "Przeciągnij, aby zaznaczyć obszar do nagrania. Kliknij, aby nagrać cały ekran.",
+    "hintWindow": "Wybierz okno do przechwycenia",
+    "hintWindowKeys": "Strzałki – nawigacja, Enter – przechwyć, Esc – anuluj",
+    "noWindows": "Nie znaleziono okien do przechwycenia.",
+    "untitledWindow": "Okno bez tytułu",
+    "selection": "Zaznaczony obszar",
+    "toolbar": "Akcje przechwytywania",
+    "pickColor": "Kolor pod kursorem",
+    "hintEsc": "Naciśnij Esc, aby anulować"
+  },
+  "actions": {
+    "confirm": "Potwierdź",
+    "copy": "Kopiuj",
+    "save": "Zapisz",
+    "edit": "Edytuj",
+    "cancel": "Anuluj",
+    "startRecording": "Rozpocznij nagrywanie",
+    "microphone": "Mikrofon",
+    "systemAudio": "Dźwięk systemowy"
+  },
+  "tray": {
+    "captureRegion": "Przechwyć obszar",
+    "captureRegionEdit": "Przechwyć obszar i edytuj",
+    "captureWindow": "Przechwyć okno",
+    "captureFullscreen": "Przechwyć pełny ekran",
+    "recordRegion": "Nagraj obszar",
+    "recordFullscreen": "Nagraj pełny ekran",
+    "stopRecording": "Zatrzymaj nagrywanie",
+    "videoEditor": "Otwórz edytor wideo",
+    "library": "Biblioteka",
+    "settings": "Ustawienia",
+    "open": "Otwórz Glintshot",
+    "quit": "Zakończ Glintshot"
+  },
+  "notify": {
+    "copiedTitle": "Skopiowano zrzut ekranu",
+    "copiedBody": "Skopiowano do schowka obraz {{width}} × {{height}} px.",
+    "copiedSavedBody": "Skopiowano do schowka i zapisano w {{path}}",
+    "pathTitle": "Skopiowano ścieżkę",
+    "savedTitle": "Zapisano na dysku"
+  },
+  "permission": {
+    "title": "Przechwytywanie ekranu jest niedozwolone",
+    "message": "Glintshot nie może jeszcze przechwytywać ekranu.",
+    "detailMac": "Otwórz Ustawienia systemowe > Prywatność i ochrona > Nagrywanie ekranu, włącz Glintshot, a następnie uruchom aplikację ponownie i spróbuj jeszcze raz.",
+    "detailOther": "System zwrócił pusty obraz. Sprawdź, czy Glintshot ma zgodę na przechwytywanie ekranu, i spróbuj ponownie.",
+    "openSettings": "Otwórz Ustawienia systemowe",
+    "close": "Zamknij"
+  },
+  "errors": {
+    "title": "Przechwytywanie nie powiodło się",
+    "body": "Nie udało się ukończyć przechwytywania: {{message}}",
+    "saveBody": "Nie udało się zapisać zrzutu ekranu: {{message}}"
+  }
+}

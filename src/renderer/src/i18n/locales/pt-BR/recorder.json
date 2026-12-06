@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "Controles de gravação de tela",
+    "recording": "Gravando",
+    "paused": "Pausado",
+    "pause": "Pausar",
+    "resume": "Retomar",
+    "stop": "Parar e salvar",
+    "cancel": "Descartar gravação",
+    "confirmDiscard": "Clique novamente para descartar",
+    "saving": "Salvando…",
+    "startingIn": "Começa em {{count}}",
+    "elapsed": "Tempo decorrido {{time}}"
+  },
+  "notify": {
+    "savedTitle": "Gravação salva",
+    "savedBody": "{{name}} está pronto. Clique para abrir.",
+    "rawBody": "A conversão falhou, então a gravação original foi mantida como {{name}}."
+  },
+  "toast": {
+    "saved": "Gravação salva como {{name}}",
+    "savedRaw": "A conversão falhou. A gravação original foi mantida como {{name}}",
+    "error": "Falha na gravação: {{message}}"
+  },
+  "errors": {
+    "crashed": "O gravador parou inesperadamente.",
+    "screenAccess": "É necessária permissão de gravação de tela. Permita o Glintshot em Ajustes do Sistema e tente novamente.",
+    "noDisplay": "Nenhum monitor disponível para gravar.",
+    "notReady": "O gravador não iniciou a tempo.",
+    "stopTimeout": "O gravador não terminou a tempo.",
+    "noData": "Nada foi gravado."
+  }
+}

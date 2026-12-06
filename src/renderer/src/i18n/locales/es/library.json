@@ -1,0 +1,37 @@
+{
+  "title": "Biblioteca",
+  "search": "Buscar por nombre de archivo",
+  "tabs": {
+    "all": "Todo",
+    "image": "Capturas",
+    "video": "Grabaciones",
+    "label": "Filtrar la biblioteca"
+  },
+  "sort": {
+    "label": "Ordenar",
+    "newest": "Más recientes primero",
+    "oldest": "Más antiguos primero",
+    "largest": "Más grandes primero"
+  },
+  "empty": {
+    "title": "Tu biblioteca está vacía",
+    "desc": "Las capturas y grabaciones que hagas se reúnen aquí.",
+    "action": "Capturar una región"
+  },
+  "noResults": {
+    "title": "Sin resultados",
+    "desc": "Prueba con otra búsqueda u otro filtro."
+  },
+  "image": "Captura de pantalla",
+  "video": "Grabación",
+  "copied": "Imagen copiada al portapapeles",
+  "pathCopied": "Ruta copiada al portapapeles",
+  "deleted": "Eliminado de la biblioteca",
+  "delete": {
+    "title": "¿Eliminar este elemento?",
+    "message": "«{{name}}» se eliminará de tu biblioteca.",
+    "alsoFile": "Eliminar también el archivo del disco",
+    "confirm": "Eliminar"
+  },
+  "actionFailed": "La acción falló. Es posible que el archivo se haya movido o eliminado."
+}

@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "Przechwytuj, adnotuj, nagrywaj"
+  },
+  "nav": {
+    "home": "Start",
+    "library": "Biblioteka",
+    "videoEditor": "Edytor wideo",
+    "settings": "Ustawienia",
+    "about": "Informacje",
+    "main": "Nawigacja główna"
+  },
+  "actions": {
+    "copy": "Kopiuj",
+    "copyPath": "Kopiuj ścieżkę",
+    "save": "Zapisz",
+    "saveAs": "Zapisz jako…",
+    "open": "Otwórz",
+    "edit": "Edytuj",
+    "delete": "Usuń",
+    "cancel": "Anuluj",
+    "close": "Zamknij",
+    "reveal": "Pokaż w folderze",
+    "reset": "Resetuj",
+    "apply": "Zastosuj",
+    "export": "Eksportuj",
+    "undo": "Cofnij",
+    "redo": "Ponów",
+    "confirm": "Potwierdź",
+    "change": "Zmień…",
+    "clear": "Wyczyść",
+    "retry": "Spróbuj ponownie"
+  },
+  "intents": {
+    "copy": "Kopiuj do schowka",
+    "copyPath": "Kopiuj ścieżkę pliku",
+    "edit": "Otwórz w edytorze",
+    "save": "Zapisz na dysku",
+    "record": "Nagrywaj"
+  },
+  "modes": {
+    "region": "Obszar",
+    "window": "Okno",
+    "fullscreen": "Pełny ekran"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Przechwyć obszar i skopiuj",
+    "captureRegionCopyPath": "Przechwyć obszar i skopiuj ścieżkę",
+    "captureRegionEdit": "Przechwyć obszar i edytuj",
+    "captureRegionSave": "Przechwyć obszar i zapisz",
+    "captureFullscreen": "Przechwyć pełny ekran",
+    "captureWindow": "Przechwyć okno",
+    "recordRegion": "Nagraj obszar",
+    "recordFullscreen": "Nagraj ekran",
+    "recordStop": "Zatrzymaj nagrywanie",
+    "openApp": "Otwórz Glintshot",
+    "registerFailed": "Nie udało się zarejestrować tych skrótów globalnych (może są już używane?): {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "Przechwyć obszar",
+    "recordScreen": "Nagraj ekran"
+  },
+  "color": {
+    "label": "Kolor",
+    "custom": "Kolor niestandardowy"
+  },
+  "toast": {
+    "region": "Powiadomienia"
+  },
+  "error": {
+    "generic": "Coś poszło nie tak. Spróbuj ponownie."
+  }
+}

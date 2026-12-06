@@ -1,0 +1,126 @@
+{
+  "title": "Impostazioni",
+  "nav": {
+    "general": "Generali",
+    "capture": "Cattura",
+    "recording": "Registrazione",
+    "hotkeys": "Scorciatoie",
+    "language": "Lingua",
+    "about": "Informazioni",
+    "label": "Sezioni delle impostazioni"
+  },
+  "general": {
+    "appearance": {
+      "title": "Aspetto",
+      "desc": "Scegli l’aspetto di Glintshot.",
+      "theme": "Tema",
+      "system": "Sistema",
+      "light": "Chiaro",
+      "dark": "Scuro"
+    },
+    "behavior": {
+      "title": "Comportamento",
+      "desc": "Come si avvia Glintshot e come ti avvisa."
+    },
+    "launchAtStartup": "Avvia all’accesso",
+    "launchAtStartupDesc": "Avvia Glintshot in background quando accedi.",
+    "notifications": "Mostra notifiche",
+    "notificationsDesc": "Avvisa quando una cattura o una registrazione viene salvata.",
+    "sound": "Riproduci suoni",
+    "soundDesc": "Riproduci un suono di scatto dopo una cattura."
+  },
+  "capture": {
+    "saving": {
+      "title": "Salvataggio",
+      "desc": "Dove e come vengono salvati gli screenshot."
+    },
+    "saveDir": "Cartella di salvataggio",
+    "fileName": "Modello nome file",
+    "fileNameHint": "Fai clic su un elemento per inserirlo.",
+    "preview": "Anteprima",
+    "format": "Formato immagine",
+    "quality": "Qualità immagine",
+    "alwaysSave": "Salva sempre su disco",
+    "alwaysSaveDesc": "Conserva un file anche se copi solo negli appunti.",
+    "tokens": {
+      "app": "Nome app",
+      "date": "Data",
+      "time": "Ora",
+      "yyyy": "Anno",
+      "MM": "Mese",
+      "dd": "Giorno",
+      "HH": "Ora",
+      "mm": "Minuto",
+      "ss": "Secondo",
+      "mode": "Modalità di cattura",
+      "counter": "Contatore"
+    }
+  },
+  "recording": {
+    "video": {
+      "title": "Video",
+      "desc": "Qualità e output delle registrazioni dello schermo."
+    },
+    "audio": {
+      "title": "Audio e cursore",
+      "desc": "Cosa viene registrato insieme allo schermo."
+    },
+    "fps": "Frequenza fotogrammi",
+    "fpsValue": "{{n}} fps",
+    "countdown": "Conto alla rovescia",
+    "countdownOff": "Disattivato",
+    "countdownSeconds": "{{n}} s",
+    "format": "Formato",
+    "quality": "Qualità",
+    "qualityHigh": "Alta qualità",
+    "qualitySmall": "File piccolo",
+    "gifNote": "Le registrazioni GIF non hanno audio e usano una tavolozza fissa.",
+    "microphone": "Registra microfono",
+    "microphoneDesc": "Aggiungi la tua voce alla registrazione.",
+    "systemAudio": "Registra audio di sistema",
+    "systemAudioDesc": "Cattura i suoni riprodotti dal computer.",
+    "systemAudioLinux": "Su Linux l’audio di sistema potrebbe non essere disponibile, a seconda del desktop e del server audio.",
+    "showCursor": "Mostra cursore del mouse",
+    "showCursorDesc": "Includi il puntatore nelle registrazioni."
+  },
+  "hotkeys": {
+    "title": "Scorciatoie da tastiera",
+    "desc": "Le scorciatoie globali funzionano ovunque. Fai clic su Cambia, quindi premi la nuova combinazione.",
+    "action": "Azione",
+    "shortcut": "Scorciatoia",
+    "recording": "Premi una scorciatoia…",
+    "escToCancel": "Esc per annullare",
+    "disabled": "Disattivata",
+    "resetAll": "Ripristina tutte le predefinite",
+    "resetOne": "Ripristina predefinita",
+    "errors": {
+      "invalid": "Questa combinazione non è valida.",
+      "taken": "Già usata da un’altra app.",
+      "duplicate": "Già assegnata a “{{action}}”.",
+      "needModifier": "Includi almeno un tasto modificatore (Ctrl, Alt, Maiusc o ⌘)."
+    }
+  },
+  "language": {
+    "title": "Lingua",
+    "desc": "Scegli la lingua dell’interfaccia."
+  },
+  "about": {
+    "title": "Informazioni su Glintshot",
+    "desc": "Screenshot, registrazione dello schermo e montaggio video open source.",
+    "version": "Versione {{version}}",
+    "license": "Licenza",
+    "licenseValue": "Licenza MIT",
+    "source": "Codice sorgente",
+    "github": "Visualizza su GitHub",
+    "platform": "Piattaforma",
+    "reset": {
+      "title": "Ripristina tutte le impostazioni",
+      "desc": "Ripristina tutte le impostazioni, scorciatoie incluse, ai valori predefiniti. La libreria non viene modificata.",
+      "button": "Ripristina tutte le impostazioni",
+      "confirmTitle": "Ripristinare tutte le impostazioni?",
+      "confirmMessage": "Tutte le preferenze torneranno ai valori predefiniti. L’operazione non può essere annullata.",
+      "confirm": "Ripristina",
+      "done": "Impostazioni ripristinate"
+    }
+  }
+}

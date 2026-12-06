@@ -1,0 +1,37 @@
+{
+  "title": "Mediathek",
+  "search": "Nach Dateinamen suchen",
+  "tabs": {
+    "all": "Alle",
+    "image": "Screenshots",
+    "video": "Aufnahmen",
+    "label": "Mediathek filtern"
+  },
+  "sort": {
+    "label": "Sortieren",
+    "newest": "Neueste zuerst",
+    "oldest": "Älteste zuerst",
+    "largest": "Größte zuerst"
+  },
+  "empty": {
+    "title": "Deine Mediathek ist leer",
+    "desc": "Hier werden deine Screenshots und Aufnahmen gesammelt.",
+    "action": "Bereich erfassen"
+  },
+  "noResults": {
+    "title": "Keine Treffer",
+    "desc": "Versuche eine andere Suche oder einen anderen Filter."
+  },
+  "image": "Screenshot",
+  "video": "Aufnahme",
+  "copied": "Bild in die Zwischenablage kopiert",
+  "pathCopied": "Pfad in die Zwischenablage kopiert",
+  "deleted": "Aus der Mediathek entfernt",
+  "delete": {
+    "title": "Dieses Element löschen?",
+    "message": "„{{name}}“ wird aus deiner Mediathek entfernt.",
+    "alsoFile": "Datei auch vom Datenträger löschen",
+    "confirm": "Löschen"
+  },
+  "actionFailed": "Aktion fehlgeschlagen. Die Datei wurde möglicherweise verschoben oder gelöscht."
+}

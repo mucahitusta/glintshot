@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "화면 녹화 컨트롤",
+    "recording": "녹화 중",
+    "paused": "일시 중지됨",
+    "pause": "일시 중지",
+    "resume": "다시 시작",
+    "stop": "중지 및 저장",
+    "cancel": "녹화 취소",
+    "confirmDiscard": "한 번 더 클릭하면 취소됩니다",
+    "saving": "저장 중…",
+    "startingIn": "{{count}}초 후 시작",
+    "elapsed": "경과 시간 {{time}}"
+  },
+  "notify": {
+    "savedTitle": "녹화본을 저장했습니다",
+    "savedBody": "{{name}}이(가) 준비되었습니다. 클릭하여 엽니다.",
+    "rawBody": "변환에 실패하여 원본 녹화본을 {{name}}(으)로 보관했습니다."
+  },
+  "toast": {
+    "saved": "녹화본을 {{name}}(으)로 저장했습니다",
+    "savedRaw": "변환에 실패했습니다. 원본 녹화본을 {{name}}(으)로 보관했습니다",
+    "error": "녹화 실패: {{message}}"
+  },
+  "errors": {
+    "crashed": "녹화기가 예기치 않게 중지되었습니다.",
+    "screenAccess": "화면 녹화 권한이 필요합니다. 시스템 설정에서 Glintshot을 허용한 후 다시 시도하세요.",
+    "noDisplay": "녹화할 수 있는 디스플레이가 없습니다.",
+    "notReady": "녹화기가 제때 시작되지 않았습니다.",
+    "stopTimeout": "녹화기가 제때 종료되지 않았습니다.",
+    "noData": "녹화된 내용이 없습니다."
+  }
+}

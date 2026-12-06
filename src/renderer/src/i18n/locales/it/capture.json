@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "Trascina per selezionare un’area. Fai clic per catturare l’intero schermo.",
+    "hintRecord": "Trascina per selezionare l’area da registrare. Fai clic per registrare l’intero schermo.",
+    "hintWindow": "Scegli una finestra da catturare",
+    "hintWindowKeys": "Frecce per spostarti, Invio per catturare, Esc per annullare",
+    "noWindows": "Nessuna finestra catturabile trovata.",
+    "untitledWindow": "Finestra senza titolo",
+    "selection": "Area selezionata",
+    "toolbar": "Azioni di cattura",
+    "pickColor": "Colore sotto il cursore",
+    "hintEsc": "Premi Esc per annullare"
+  },
+  "actions": {
+    "confirm": "Conferma",
+    "copy": "Copia",
+    "save": "Salva",
+    "edit": "Modifica",
+    "cancel": "Annulla",
+    "startRecording": "Avvia registrazione",
+    "microphone": "Microfono",
+    "systemAudio": "Audio di sistema"
+  },
+  "tray": {
+    "captureRegion": "Cattura area",
+    "captureRegionEdit": "Cattura area e modifica",
+    "captureWindow": "Cattura finestra",
+    "captureFullscreen": "Cattura schermo intero",
+    "recordRegion": "Registra area",
+    "recordFullscreen": "Registra schermo intero",
+    "stopRecording": "Interrompi registrazione",
+    "videoEditor": "Apri editor video",
+    "library": "Libreria",
+    "settings": "Impostazioni",
+    "open": "Apri Glintshot",
+    "quit": "Esci da Glintshot"
+  },
+  "notify": {
+    "copiedTitle": "Screenshot copiato",
+    "copiedBody": "{{width}} × {{height}} px copiati negli appunti.",
+    "copiedSavedBody": "Copiato negli appunti e salvato in {{path}}",
+    "pathTitle": "Percorso copiato",
+    "savedTitle": "Salvato su disco"
+  },
+  "permission": {
+    "title": "Acquisizione dello schermo non consentita",
+    "message": "Glintshot non può ancora catturare lo schermo.",
+    "detailMac": "Apri Impostazioni di Sistema > Privacy e sicurezza > Registrazione schermo, attiva Glintshot, riavvia l’app e riprova.",
+    "detailOther": "Il sistema ha restituito un’immagine vuota. Verifica che l’acquisizione dello schermo sia consentita per Glintshot e riprova.",
+    "openSettings": "Apri Impostazioni di Sistema",
+    "close": "Chiudi"
+  },
+  "errors": {
+    "title": "Cattura non riuscita",
+    "body": "Impossibile completare la cattura: {{message}}",
+    "saveBody": "Impossibile salvare lo screenshot: {{message}}"
+  }
+}

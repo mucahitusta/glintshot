@@ -1,0 +1,104 @@
+{
+  "title": "Edytor obrazów",
+  "untitled": "Bez tytułu",
+  "loading": "Wczytywanie obrazu…",
+  "tools": {
+    "label": "Narzędzia",
+    "select": "Zaznacz",
+    "rect": "Prostokąt",
+    "ellipse": "Elipsa",
+    "arrow": "Strzałka",
+    "line": "Linia",
+    "pen": "Pióro",
+    "highlighter": "Zakreślacz",
+    "text": "Tekst",
+    "step": "Numer kroku",
+    "blur": "Rozmycie",
+    "pixelate": "Pikselizacja",
+    "spotlight": "Reflektor",
+    "crop": "Przytnij"
+  },
+  "zoom": {
+    "label": "Powiększenie",
+    "in": "Powiększ",
+    "out": "Pomniejsz",
+    "fit": "Dopasuj do okna",
+    "actual": "Rozmiar rzeczywisty (100%)"
+  },
+  "actions": {
+    "undo": "Cofnij",
+    "redo": "Ponów",
+    "copy": "Kopiuj",
+    "copyTip": "Kopiuj obraz do schowka",
+    "save": "Zapisz",
+    "saveAs": "Zapisz jako…",
+    "export": "Eksportuj jako",
+    "open": "Otwórz obraz…",
+    "delete": "Usuń",
+    "duplicate": "Duplikuj",
+    "bringForward": "Przenieś do przodu",
+    "sendBackward": "Przenieś do tyłu",
+    "bringToFront": "Przenieś na wierzch",
+    "sendToBack": "Przenieś na spód"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "Właściwości",
+    "color": "Kolor",
+    "strokeWidth": "Grubość linii",
+    "fill": "Wypełnienie",
+    "fills": { "none": "Brak", "semi": "Delikatne", "solid": "Pełne" },
+    "opacity": "Krycie",
+    "shadow": "Cień",
+    "head": "Grot strzałki",
+    "heads": { "filled": "Wypełniony", "open": "Otwarty", "none": "Brak" },
+    "fontSize": "Rozmiar czcionki",
+    "bold": "Pogrubienie",
+    "background": "Pole tła",
+    "strength": "Siła rozmycia",
+    "blockSize": "Rozmiar bloku",
+    "size": "Rozmiar",
+    "dim": "Przyciemnienie",
+    "arrange": "Kolejność",
+    "selected_one": "Zaznaczono {{count}} element",
+    "selected_few": "Zaznaczono {{count}} elementy",
+    "selected_many": "Zaznaczono {{count}} elementów",
+    "selected_other": "Zaznaczono {{count}} elementu",
+    "defaults": "Ustawienia domyślne dla nowych obiektów: {{tool}}",
+    "noOptions": "To narzędzie nie ma opcji.",
+    "selectHint": "Wybierz narzędzie po lewej lub kliknij adnotację, aby ją edytować."
+  },
+  "crop": {
+    "hint": "Przeciągnij, aby wybrać obszar do zachowania. Naciśnij Enter, aby zastosować, lub Esc, aby anulować.",
+    "apply": "Zastosuj przycięcie",
+    "cancel": "Anuluj",
+    "reset": "Usuń przycięcie",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "Wpisz tekst…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "przycięto",
+    "unsaved": "Niezapisane zmiany"
+  },
+  "empty": {
+    "title": "Brak otwartego obrazu",
+    "description": "Otwórz obraz, aby go opisać, lub zrób zrzut ekranu i wybierz Edytuj.",
+    "action": "Otwórz obraz…"
+  },
+  "toast": {
+    "copied": "Skopiowano obraz do schowka",
+    "copyFailed": "Nie udało się skopiować obrazu",
+    "saved": "Zapisano w {{path}}",
+    "saveFailed": "Nie udało się zapisać obrazu",
+    "openFailed": "Nie udało się otworzyć tego obrazu",
+    "loadFailed": "Nie udało się wczytać obrazu",
+    "exportFailed": "Nie udało się wyrenderować obrazu"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "overlay": {
+    "hintRegion": "Bir alan seçmek için sürükleyin. Tüm ekranı yakalamak için tıklayın.",
+    "hintRecord": "Kaydedilecek alanı seçmek için sürükleyin. Tüm ekranı kaydetmek için tıklayın.",
+    "hintWindow": "Yakalanacak pencereyi seçin",
+    "hintWindowKeys": "Gezinmek için ok tuşları, yakalamak için Enter, iptal için Esc",
+    "noWindows": "Yakalanabilir pencere bulunamadı.",
+    "untitledWindow": "Adsız pencere",
+    "selection": "Seçilen alan",
+    "toolbar": "Yakalama işlemleri",
+    "pickColor": "İmlecin altındaki renk",
+    "hintEsc": "İptal etmek için Esc tuşuna basın"
+  },
+  "actions": {
+    "confirm": "Onayla",
+    "copy": "Kopyala",
+    "save": "Kaydet",
+    "edit": "Düzenle",
+    "cancel": "İptal",
+    "startRecording": "Kaydı başlat",
+    "microphone": "Mikrofon",
+    "systemAudio": "Sistem sesi"
+  },
+  "tray": {
+    "captureRegion": "Alan yakala",
+    "captureRegionEdit": "Alan yakala ve düzenle",
+    "captureWindow": "Pencere yakala",
+    "captureFullscreen": "Tam ekran yakala",
+    "recordRegion": "Alan kaydet",
+    "recordFullscreen": "Tam ekranı kaydet",
+    "stopRecording": "Kaydı durdur",
+    "videoEditor": "Video düzenleyiciyi aç",
+    "library": "Kitaplık",
+    "settings": "Ayarlar",
+    "open": "Glintshot'ı aç",
+    "quit": "Glintshot'tan çık"
+  },
+  "notify": {
+    "copiedTitle": "Ekran görüntüsü kopyalandı",
+    "copiedBody": "{{width}} × {{height}} px panoya kopyalandı.",
+    "copiedSavedBody": "Panoya kopyalandı ve şuraya kaydedildi: {{path}}",
+    "pathTitle": "Yol kopyalandı",
+    "savedTitle": "Diske kaydedildi"
+  },
+  "permission": {
+    "title": "Ekran yakalamaya izin verilmedi",
+    "message": "Glintshot henüz ekranınızı yakalayamıyor.",
+    "detailMac": "Sistem Ayarları > Gizlilik ve Güvenlik > Ekran Kaydı bölümünü açın, Glintshot'ı etkinleştirin, ardından uygulamayı yeniden başlatıp tekrar deneyin.",
+    "detailOther": "Sisteminiz boş bir görüntü döndürdü. Glintshot için ekran yakalamaya izin verildiğinden emin olun ve tekrar deneyin.",
+    "openSettings": "Sistem Ayarlarını aç",
+    "close": "Kapat"
+  },
+  "errors": {
+    "title": "Yakalama başarısız",
+    "body": "Yakalama tamamlanamadı: {{message}}",
+    "saveBody": "Ekran görüntüsü kaydedilemedi: {{message}}"
+  }
+}

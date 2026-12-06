@@ -1,0 +1,102 @@
+{
+  "title": "Afbeeldingseditor",
+  "untitled": "Naamloos",
+  "loading": "Afbeelding laden…",
+  "tools": {
+    "label": "Hulpmiddelen",
+    "select": "Selecteren",
+    "rect": "Rechthoek",
+    "ellipse": "Ellips",
+    "arrow": "Pijl",
+    "line": "Lijn",
+    "pen": "Pen",
+    "highlighter": "Markeerstift",
+    "text": "Tekst",
+    "step": "Stapnummer",
+    "blur": "Vervagen",
+    "pixelate": "Pixeleren",
+    "spotlight": "Spotlight",
+    "crop": "Bijsnijden"
+  },
+  "zoom": {
+    "label": "Zoom",
+    "in": "Inzoomen",
+    "out": "Uitzoomen",
+    "fit": "Passend in venster",
+    "actual": "Werkelijke grootte (100%)"
+  },
+  "actions": {
+    "undo": "Ongedaan maken",
+    "redo": "Opnieuw",
+    "copy": "Kopiëren",
+    "copyTip": "Afbeelding naar klembord kopiëren",
+    "save": "Opslaan",
+    "saveAs": "Opslaan als…",
+    "export": "Exporteren als",
+    "open": "Afbeelding openen…",
+    "delete": "Verwijderen",
+    "duplicate": "Dupliceren",
+    "bringForward": "Naar voren halen",
+    "sendBackward": "Naar achteren sturen",
+    "bringToFront": "Op de voorgrond plaatsen",
+    "sendToBack": "Naar de achtergrond sturen"
+  },
+  "formats": {
+    "png": "PNG",
+    "jpg": "JPEG",
+    "webp": "WebP"
+  },
+  "props": {
+    "title": "Eigenschappen",
+    "color": "Kleur",
+    "strokeWidth": "Lijndikte",
+    "fill": "Vulling",
+    "fills": { "none": "Geen", "semi": "Zacht", "solid": "Effen" },
+    "opacity": "Dekking",
+    "shadow": "Schaduw",
+    "head": "Pijlpunt",
+    "heads": { "filled": "Gevuld", "open": "Open", "none": "Geen" },
+    "fontSize": "Lettergrootte",
+    "bold": "Vet",
+    "background": "Achtergrondvak",
+    "strength": "Vervagingssterkte",
+    "blockSize": "Blokgrootte",
+    "size": "Grootte",
+    "dim": "Verduistering",
+    "arrange": "Rangschikken",
+    "selected_one": "{{count}} item geselecteerd",
+    "selected_other": "{{count}} items geselecteerd",
+    "defaults": "Standaardinstellingen voor nieuwe {{tool}}",
+    "noOptions": "Dit hulpmiddel heeft geen opties.",
+    "selectHint": "Kies links een hulpmiddel of klik op een annotatie om deze te bewerken."
+  },
+  "crop": {
+    "hint": "Sleep om het gedeelte te kiezen dat je wilt behouden. Druk op Enter om toe te passen of op Esc om te annuleren.",
+    "apply": "Bijsnijden toepassen",
+    "cancel": "Annuleren",
+    "reset": "Bijsnijden verwijderen",
+    "size": "{{width}} × {{height}} px"
+  },
+  "text": {
+    "placeholder": "Typ tekst…"
+  },
+  "status": {
+    "size": "{{width}} × {{height}} px",
+    "cropped": "bijgesneden",
+    "unsaved": "Niet-opgeslagen wijzigingen"
+  },
+  "empty": {
+    "title": "Geen afbeelding geopend",
+    "description": "Open een afbeelding om deze te annoteren, of leg een screenshot vast en kies Bewerken.",
+    "action": "Afbeelding openen…"
+  },
+  "toast": {
+    "copied": "Afbeelding gekopieerd naar klembord",
+    "copyFailed": "Kan de afbeelding niet kopiëren",
+    "saved": "Opgeslagen in {{path}}",
+    "saveFailed": "Kan de afbeelding niet opslaan",
+    "openFailed": "Kan die afbeelding niet openen",
+    "loadFailed": "Kan de afbeelding niet laden",
+    "exportFailed": "Kan de afbeelding niet renderen"
+  }
+}

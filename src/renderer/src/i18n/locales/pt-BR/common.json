@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "Capture, anote, grave"
+  },
+  "nav": {
+    "home": "Início",
+    "library": "Biblioteca",
+    "videoEditor": "Editor de vídeo",
+    "settings": "Configurações",
+    "about": "Sobre",
+    "main": "Navegação principal"
+  },
+  "actions": {
+    "copy": "Copiar",
+    "copyPath": "Copiar caminho",
+    "save": "Salvar",
+    "saveAs": "Salvar como…",
+    "open": "Abrir",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "reveal": "Mostrar na pasta",
+    "reset": "Redefinir",
+    "apply": "Aplicar",
+    "export": "Exportar",
+    "undo": "Desfazer",
+    "redo": "Refazer",
+    "confirm": "Confirmar",
+    "change": "Alterar…",
+    "clear": "Limpar",
+    "retry": "Tentar novamente"
+  },
+  "intents": {
+    "copy": "Copiar para a área de transferência",
+    "copyPath": "Copiar caminho do arquivo",
+    "edit": "Abrir no editor",
+    "save": "Salvar no disco",
+    "record": "Gravar"
+  },
+  "modes": {
+    "region": "Região",
+    "window": "Janela",
+    "fullscreen": "Tela inteira"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Capturar região e copiar",
+    "captureRegionCopyPath": "Capturar região e copiar caminho",
+    "captureRegionEdit": "Capturar região e editar",
+    "captureRegionSave": "Capturar região e salvar",
+    "captureFullscreen": "Capturar tela inteira",
+    "captureWindow": "Capturar janela",
+    "recordRegion": "Gravar região",
+    "recordFullscreen": "Gravar tela",
+    "recordStop": "Parar gravação",
+    "openApp": "Abrir o Glintshot",
+    "registerFailed": "Não foi possível registrar estes atalhos globais (já em uso?): {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "Capturar região",
+    "recordScreen": "Gravar tela"
+  },
+  "color": {
+    "label": "Cor",
+    "custom": "Cor personalizada"
+  },
+  "toast": {
+    "region": "Notificações"
+  },
+  "error": {
+    "generic": "Algo deu errado. Tente novamente."
+  }
+}

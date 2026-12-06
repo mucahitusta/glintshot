@@ -1,0 +1,33 @@
+{
+  "hud": {
+    "label": "Commandes d’enregistrement de l’écran",
+    "recording": "Enregistrement",
+    "paused": "En pause",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "stop": "Arrêter et enregistrer",
+    "cancel": "Abandonner l’enregistrement",
+    "confirmDiscard": "Cliquez à nouveau pour abandonner",
+    "saving": "Enregistrement…",
+    "startingIn": "Début dans {{count}}",
+    "elapsed": "Temps écoulé {{time}}"
+  },
+  "notify": {
+    "savedTitle": "Enregistrement sauvegardé",
+    "savedBody": "{{name}} est prêt. Cliquez pour l’ouvrir.",
+    "rawBody": "La conversion a échoué ; l’enregistrement d’origine a été conservé sous {{name}}."
+  },
+  "toast": {
+    "saved": "Enregistrement sauvegardé sous {{name}}",
+    "savedRaw": "La conversion a échoué. L’enregistrement d’origine a été conservé sous {{name}}",
+    "error": "Échec de l’enregistrement : {{message}}"
+  },
+  "errors": {
+    "crashed": "L’enregistreur s’est arrêté de façon inattendue.",
+    "screenAccess": "L’autorisation d’enregistrement de l’écran est requise. Autorisez Glintshot dans les Réglages Système, puis réessayez.",
+    "noDisplay": "Aucun écran n’est disponible pour l’enregistrement.",
+    "notReady": "L’enregistreur n’a pas démarré à temps.",
+    "stopTimeout": "L’enregistreur ne s’est pas terminé à temps.",
+    "noData": "Rien n’a été enregistré."
+  }
+}

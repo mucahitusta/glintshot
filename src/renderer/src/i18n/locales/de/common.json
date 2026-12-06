@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "Glintshot",
+    "tagline": "Aufnehmen, bearbeiten, aufzeichnen"
+  },
+  "nav": {
+    "home": "Start",
+    "library": "Mediathek",
+    "videoEditor": "Videoeditor",
+    "settings": "Einstellungen",
+    "about": "Info",
+    "main": "Hauptnavigation"
+  },
+  "actions": {
+    "copy": "Kopieren",
+    "copyPath": "Pfad kopieren",
+    "save": "Speichern",
+    "saveAs": "Speichern unter…",
+    "open": "Öffnen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "reveal": "Im Ordner anzeigen",
+    "reset": "Zurücksetzen",
+    "apply": "Anwenden",
+    "export": "Exportieren",
+    "undo": "Rückgängig",
+    "redo": "Wiederholen",
+    "confirm": "Bestätigen",
+    "change": "Ändern…",
+    "clear": "Leeren",
+    "retry": "Erneut versuchen"
+  },
+  "intents": {
+    "copy": "In die Zwischenablage kopieren",
+    "copyPath": "Dateipfad kopieren",
+    "edit": "Im Editor öffnen",
+    "save": "Auf Datenträger speichern",
+    "record": "Aufnehmen"
+  },
+  "modes": {
+    "region": "Bereich",
+    "window": "Fenster",
+    "fullscreen": "Vollbild"
+  },
+  "hotkeys": {
+    "captureRegionCopy": "Bereich erfassen und kopieren",
+    "captureRegionCopyPath": "Bereich erfassen und Pfad kopieren",
+    "captureRegionEdit": "Bereich erfassen und bearbeiten",
+    "captureRegionSave": "Bereich erfassen und speichern",
+    "captureFullscreen": "Vollbild erfassen",
+    "captureWindow": "Fenster erfassen",
+    "recordRegion": "Bereich aufzeichnen",
+    "recordFullscreen": "Bildschirm aufzeichnen",
+    "recordStop": "Aufzeichnung beenden",
+    "openApp": "Glintshot öffnen",
+    "registerFailed": "Diese globalen Tastenkürzel konnten nicht registriert werden (bereits belegt?): {{keys}}"
+  },
+  "quick": {
+    "captureRegion": "Bereich erfassen",
+    "recordScreen": "Bildschirm aufzeichnen"
+  },
+  "color": {
+    "label": "Farbe",
+    "custom": "Eigene Farbe"
+  },
+  "toast": {
+    "region": "Mitteilungen"
+  },
+  "error": {
+    "generic": "Ein Fehler ist aufgetreten. Bitte versuche es erneut."
+  }
+}
